@@ -1,0 +1,412 @@
+// LinkedIn, YouTube Shorts in skupni razpored (CSV) iz istih objav kot Instagram in TikTok.
+// Najprej izriši Instagram in TikTok (izdelaj.mjs <mesec> in izdelaj.mjs <mesec> --tiktok), nato:
+//   node scripts/kanali.mjs 2027-01 [2027-02 …]
+// Izhod:
+//   linkedin/<mesec>/  PLAN.md, po-dnevih/<datum>-<dan>/NAVODILA.md in objava/ (dokument.pdf ali 01.jpg, opis.txt)
+//   youtube/<mesec>/   PLAN.md, po-dnevih/<datum>-<dan>/NAVODILA.md (video vzame iz mape TikTok)
+//   razpored.csv       vse objave vseh kanalov za vse izrisane mesece (pregled, preglednica)
+//   razpored/metricool/<mesec>-<n>.csv  uvoz v Metricool (največ 50 vrstic na datoteko, javne povezave do datotek)
+//   razpored/buffer/<kanal>-<mesec>.csv  uvoz v Buffer (samo objave z eno sliko, Buffer ne uvaža videov in carouselov)
+import fs from "node:fs";
+import path from "node:path";
+import { execFileSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
+
+const koren = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const MAR = koren;
+const APP = JSON.parse(fs.readFileSync(path.join(MAR, "instagram/aplikacije.json"), "utf8"));
+const meseci = process.argv.slice(2).length
+  ? process.argv.slice(2)
+  : fs
+      .readdirSync(path.join(MAR, "instagram"))
+      .filter((m) => /^\d{4}-\d{2}$/.test(m))
+      .sort();
+
+// LinkedIn: aplikacije za podjetja in samostojne (brez aplikacij za pare), največ 3 objave na teden.
+const LI_APLIKACIJE = new Set([
+  "optisejv",
+  "studio",
+  "freelancer",
+  "satje",
+  "zidar",
+  "cimer",
+  "torta",
+]);
+const LI_PREDNOST = { "Orodje tedna": 0, "60 sekund": 1, Nasvet: 2, Praznik: 3, "Iz Slovenije": 4 };
+const LI_NA_TEDEN = 3;
+
+const DNI = ["nedelja", "ponedeljek", "torek", "sreda", "četrtek", "petek", "sobota"];
+const datumX = (d) => new Date(d + "T12:00:00Z");
+const imeDneva = (d) => `${d}-${DNI[datumX(d).getUTCDay()]}`;
+const dan = (d) => {
+  const x = datumX(d);
+  return `${DNI[x.getUTCDay()]} ${x.getUTCDate()}. ${x.getUTCMonth() + 1}.`;
+};
+const bezNaslov = (s) => s.replace(/\*/g, "").replace(/\s+/g, " ").trim();
+
+function povezava(o) {
+  const deli = [...(o.strani ?? []), ...(o.prizori ?? [])];
+  const pot = deli.find((s) => s.pot)?.pot;
+  if (pot) return `https://portal.optisejv.si/${pot}`;
+  const cta = deli.map((s) => s.cta ?? "").find((c) => /portal\.optisejv\.si\/\S+/.test(c));
+  if (cta) return "https://" + cta.match(/portal\.optisejv\.si\/\S+/)[0];
+  return "https://" + APP[o.aplikacija].url;
+}
+// »Povezava v profilu« ima smisel na Instagramu in TikToku, drugje povemo, kje je povezava.
+function prevediOpis(opis, nadomestek) {
+  return opis
+    .replace(/[Pp]ovezava v profilu( 👆)?/g, nadomestek)
+    .replace(/\(([^()]*?) v profilu\)/g, (_, a) => `(${a}: ${nadomestek.toLowerCase()})`)
+    .replace(/ v profilu\b/g, "");
+}
+
+function ure(objave, tiktok) {
+  // Ista pravila kot izdelaj.mjs: TikTok zvečer, več objav na dan razporedi čez dan.
+  const naDan = {};
+  for (const o of objave) (naDan[o.datum] ??= []).push(o);
+  return (o) => {
+    if (!tiktok) return o.ura;
+    if (o.tiktok_ura) return o.tiktok_ura;
+    const v = naDan[o.datum];
+    return v.length > 1 ? ["12:00", "16:00", "20:00", "21:00"][v.indexOf(o)] : "19:00";
+  };
+}
+function imeObjaveZa(objave) {
+  const naDan = {};
+  for (const o of objave) (naDan[o.datum] ??= []).push(o);
+  return (o) => (naDan[o.datum].length > 1 ? `objava-${naDan[o.datum].indexOf(o) + 1}` : "objava");
+}
+// Javne povezave do datotek v tem repozitoriju (javen na GitHubu), za uvoz v Metricool in Buffer.
+const JAVNO = "https://raw.githubusercontent.com/LCurk/optisejv-social/main/";
+const javno = (p) => JAVNO + p.split(path.sep).map(encodeURIComponent).join("/");
+// Stolpci predloge Metricool (help.metricool.com, »Annex: Available Fields in the Template«).
+const MC_STOLPCI = [
+  "Text", "Date", "Time", "Draft", "Facebook", "Twitter/X", "LinkedIn", "GBP", "Instagram", "Pinterest", "TikTok",
+  "YouTube", "Threads", "Bluesky",
+  ...Array.from({ length: 10 }, (_, i) => `Picture Url ${i + 1}`),
+  ...Array.from({ length: 10 }, (_, i) => `Alt text picture ${i + 1}`),
+  "Document title", "Shortener", "Video Thumbnail Url", "Video Cover Frame", "Twitter/X Can reply", "Twitter/X Type",
+  "Twitter/X Poll Duration minutes", ...Array.from({ length: 4 }, (_, i) => `Twitter/X Poll Option ${i + 1}`),
+  "Pinterest Board", "Pinterest Pin Title", "Pinterest Pin Link", "Pinterest Pin New Format", "Instagram Post Type",
+  "Instagram Show Reel On Feed", "YouTube Video Title", "YouTube Video Type", "YouTube Video Privacy",
+  "YouTube video for kids", "YouTube Video Category", "YouTube Video Tags", "YouTube Playlist",
+  "YouTube Notify Subscribers", "GBP Post Type", "Facebook Post Type", "Facebook Title", "First Comment Text",
+  "TikTok Title", "TikTok disable comments", "TikTok disable duet", "TikTok disable stitch",
+  "TikTok Post Privacy", "TikTok Branded Content", "TikTok Your Brand", "TikTok Auto Add Music",
+  "TikTok Photo Cover Index", "TikTok musicId", "TikTok music title", "TikTok music author", "TikTok music previewUrl",
+  "TikTok music thumbnailUrl", "TikTok music soundVolume", "TikTok music originalVolume", "TikTok music startMillis",
+  "TikTok music endMillis", "LinkedIn Type", "LinkedIn Poll Question",
+  ...Array.from({ length: 4 }, (_, i) => `LinkedIn Poll Option ${i + 1}`),
+  "LinkedIn Poll Duration", "LinkedIn Show link preview", "LinkedIn Images as Carousel", "Threads Reply Control",
+  "Threads Is Spoiler", "Threads Post Type", "Brand name",
+];
+const MC_OMREZJA = ["Facebook", "Twitter/X", "LinkedIn", "GBP", "Instagram", "Pinterest", "TikTok", "YouTube", "Threads", "Bluesky"];
+const mc = {}; // mesec → vrstice
+const bf = {}; // "kanal-mesec" → vrstice
+function metricool(mesec, r) {
+  const v = Object.fromEntries(MC_STOLPCI.map((k) => [k, ""]));
+  v.Text = r.besedilo;
+  v.Date = r.datum;
+  v.Time = r.ura + ":00";
+  v.Draft = "FALSE";
+  for (const o of MC_OMREZJA) v[o] = o === r.omrezje ? "TRUE" : "FALSE";
+  r.mediji.slice(0, 10).forEach((m, i) => {
+    v[`Picture Url ${i + 1}`] = javno(m);
+    if (r.alt && !m.endsWith(".mp4") && !m.endsWith(".pdf")) v[`Alt text picture ${i + 1}`] = r.alt;
+  });
+  Object.assign(v, r.dodatno ?? {});
+  (mc[mesec] ??= []).push({ k: r.datum + r.ura, vrstica: MC_STOLPCI.map((k) => celica(v[k])).join(",") });
+}
+function buffer(mesec, kanal, besedilo, slika, datum, ura) {
+  (bf[`${kanal}-${mesec}`] ??= []).push(
+    [besedilo, javno(slika), "", `${datum} ${ura}`].map(celica).join(","),
+  );
+}
+const csv = [];
+const celica = (v) => `"${String(v ?? "").replace(/"/g, '""')}"`;
+function vrstica(r) {
+  csv.push(
+    [r.datum, r.ura, r.kanal, r.vrsta, r.aplikacija, r.serija, r.naslov, r.datoteke, r.opis]
+      .map(celica)
+      .join(","),
+  );
+}
+
+for (const mesec of meseci) {
+  const podatki = JSON.parse(
+    fs.readFileSync(path.join(MAR, "instagram", mesec, "objave.json"), "utf8"),
+  );
+  const objave = podatki.objave;
+  const imeObjave = imeObjaveZa(objave);
+  const igUra = ure(objave, false);
+  const ttUra = ure(objave, true);
+  const igMapa = (o) =>
+    path.join("instagram", mesec, "po-dnevih", imeDneva(o.datum), imeObjave(o));
+  const ttMapa = (o) =>
+    path.join("tiktok", mesec, "po-dnevih", imeDneva(o.datum), imeObjave(o));
+  const opisIz = (mapa) => fs.readFileSync(path.join(koren, mapa, "opis.txt"), "utf8").trim();
+  const datotekeIz = (mapa) =>
+    fs.existsSync(path.join(koren, mapa))
+      ? fs
+          .readdirSync(path.join(koren, mapa))
+          .filter((f) => !f.endsWith(".txt"))
+          .map((f) => path.join(mapa, f))
+          .join(" ")
+      : "";
+
+  // Razpored: Instagram, zgodbe in TikTok.
+  for (const o of objave) {
+    const osnova = {
+      datum: o.datum,
+      aplikacija: APP[o.aplikacija].oznaka,
+      serija: o.serija ?? "",
+      naslov: bezNaslov(o.naslov ?? (o.strani?.[0] ?? o.prizori[0]).naslov),
+    };
+    const igDat = datotekeIz(igMapa(o)).split(" ").filter(Boolean);
+    const igMediji = o.vrsta === "reel" ? igDat.filter((f) => f.endsWith(".mp4")) : igDat.filter((f) => f.endsWith(".jpg")).sort();
+    metricool(mesec, {
+      omrezje: "Instagram",
+      besedilo: opisIz(igMapa(o)),
+      datum: o.datum,
+      ura: igUra(o),
+      mediji: igMediji,
+      alt: o.alt,
+      dodatno:
+        o.vrsta === "reel"
+          ? { "Instagram Post Type": "REEL", "Instagram Show Reel On Feed": "TRUE", "Video Thumbnail Url": javno(path.join(igMapa(o), "naslovnica.jpg")) }
+          : { "Instagram Post Type": "POST" },
+    });
+    if (o.vrsta === "slika") buffer(mesec, "instagram", opisIz(igMapa(o)), igMediji[0], o.datum, igUra(o));
+    vrstica({
+      ...osnova,
+      ura: igUra(o),
+      kanal: "Instagram",
+      vrsta: o.vrsta,
+      datoteke: datotekeIz(igMapa(o)),
+      opis: opisIz(igMapa(o)),
+    });
+    if (fs.existsSync(path.join(koren, ttMapa(o)))) {
+      const ttDat = datotekeIz(ttMapa(o)).split(" ").filter(Boolean);
+      metricool(mesec, {
+        omrezje: "TikTok",
+        besedilo: opisIz(ttMapa(o)),
+        datum: o.datum,
+        ura: ttUra(o),
+        mediji: o.vrsta === "reel" ? ttDat.filter((f) => f.endsWith(".mp4")) : ttDat.filter((f) => f.endsWith(".jpg")).sort(),
+        dodatno:
+          o.vrsta === "reel"
+            ? { "Video Thumbnail Url": javno(path.join(ttMapa(o), "naslovnica.jpg")) }
+            : { "TikTok Title": bezNaslov(o.naslov ?? o.strani[0].naslov).slice(0, 90), "TikTok Photo Cover Index": "0" },
+      });
+      vrstica({
+        ...osnova,
+        ura: ttUra(o),
+        kanal: "TikTok",
+        vrsta: o.vrsta === "reel" ? "video" : "foto",
+        datoteke: datotekeIz(ttMapa(o)),
+        opis: opisIz(ttMapa(o)),
+      });
+    }
+  }
+  for (const z of podatki.zgodbe ?? []) {
+    const mapa = path.join("instagram", mesec, "po-dnevih", imeDneva(z.datum));
+    const slike = fs.existsSync(path.join(koren, mapa))
+      ? fs.readdirSync(path.join(koren, mapa)).filter((f) => f.startsWith("zgodba"))
+      : [];
+    vrstica({
+      datum: z.datum,
+      ura: "",
+      kanal: "Instagram zgodba",
+      vrsta: "zgodba",
+      aplikacija: APP[z.aplikacija].oznaka,
+      serija: "",
+      naslov: z.naslov,
+      datoteke: slike.map((f) => path.join(mapa, f)).join(" "),
+      opis: `${z.besedilo} · nalepka: ${z.nalepka}`,
+    });
+  }
+
+  // ---------- LinkedIn ----------
+  const liKoren = path.join(MAR, "linkedin", mesec);
+  fs.rmSync(liKoren, { recursive: true, force: true });
+  const tedni = {};
+  for (const o of objave) {
+    if (!LI_APLIKACIJE.has(o.aplikacija) || o.linkedin === false) continue;
+    const x = datumX(o.datum);
+    const vikend = [0, 6].includes(x.getUTCDay());
+    if (vikend && !o.fiksno) continue;
+    const pon = new Date(x - ((x.getUTCDay() + 6) % 7) * 864e5).toISOString().slice(0, 10);
+    (tedni[pon] ??= []).push(o);
+  }
+  const li = Object.values(tedni)
+    .flatMap((t) =>
+      t
+        .sort((a, b) => (LI_PREDNOST[a.serija] ?? 9) - (LI_PREDNOST[b.serija] ?? 9))
+        .slice(0, LI_NA_TEDEN),
+    )
+    .sort((a, b) => a.datum.localeCompare(b.datum));
+  const liNaDan = {};
+  for (const o of li) (liNaDan[o.datum] ??= []).push(o);
+  const liIme = (o) =>
+    liNaDan[o.datum].length > 1 ? `objava-${liNaDan[o.datum].indexOf(o) + 1}` : "objava";
+  const liUra = (o) =>
+    liNaDan[o.datum].length > 1
+      ? ["08:00", "12:00", "16:00"][liNaDan[o.datum].indexOf(o)]
+      : "08:00";
+  let liPlan = `# LinkedIn · stran podjetja OptiSejv · ${podatki.mesec}\n\nUstvarjeno z \`node scripts/kanali.mjs ${mesec}\` iz istih objav kot Instagram. Ne urejaj ročno.\n\n`;
+  liPlan += `Na LinkedInu so objave za podjetja in samostojne (brez aplikacij za pare), največ ${LI_NA_TEDEN} na teden, ob delavnikih ob 8.00. Carousel je dokument PDF (LinkedIn ga pokaže kot listanje), video je pokončen in brez zvoka (LinkedIn ga predvaja utišanega). Povezava gre v prvi komentar, ker LinkedIn objav s povezavo v besedilu ne pokaže tako široko.\n\n| Dan | Objava | Mapa |\n| --- | --- | --- |\n`;
+  for (const o of li) {
+    const d = path.join(liKoren, "po-dnevih", imeDneva(o.datum));
+    const cilj = path.join(d, liIme(o));
+    fs.mkdirSync(cilj, { recursive: true });
+    const ig = path.join(koren, igMapa(o));
+    let datoteka, koraki;
+    if (o.vrsta === "carousel") {
+      const slike = fs
+        .readdirSync(ig)
+        .filter((f) => f.endsWith(".jpg"))
+        .sort()
+        .map((f) => path.join(ig, f));
+      datoteka = path.join(cilj, "dokument.pdf");
+      execFileSync("python3", [
+        "-c",
+        "import sys;from PIL import Image;s=[Image.open(p).convert('RGB') for p in sys.argv[2:]];s[0].save(sys.argv[1],save_all=True,append_images=s[1:],resolution=150)",
+        datoteka,
+        ...slike,
+      ]);
+      koraki = `1. LinkedIn → stran OptiSejv → **Začni objavo** → **+** → **Dodaj dokument** → \`${liIme(o)}/dokument.pdf\`.\n2. **Naslov dokumenta:** ${bezNaslov(o.strani[0].naslov)}\n`;
+    } else if (o.vrsta === "slika") {
+      datoteka = path.join(cilj, "01.jpg");
+      fs.copyFileSync(path.join(ig, "01.jpg"), datoteka);
+      koraki = `1. LinkedIn → stran OptiSejv → **Začni objavo** → **Fotografija** → \`${liIme(o)}/01.jpg\`.\n2. **Nadomestno besedilo:** ${o.alt}\n`;
+    } else {
+      // Video: predstavitveni video v formatu 4 : 5 (z glasbo), sicer pokončni reel z Instagrama (ga ne kopiramo).
+      const vir = o.video
+        ? path.join("videi", o.video, `${o.video}-4x5.mp4`)
+        : path.join(igMapa(o), "reel.mp4");
+      datoteka = path.join(koren, vir);
+      koraki = `1. LinkedIn → stran OptiSejv → **Začni objavo** → **Video** → \`${vir}\`.\n2. **Sličica:** ${o.video ? `\`videi/${o.video}/naslovnica-4x5.jpg\`` : `\`${path.join(igMapa(o), "naslovnica.jpg")}\``}\n`;
+    }
+    const url = povezava(o);
+    const kljucniki = o.kljucniki.slice(0, 3).join(" ");
+    const opis = `${prevediOpis(o.opis, "Povezava v prvem komentarju 👇")}\n\n${kljucniki}`;
+    fs.writeFileSync(path.join(cilj, "opis.txt"), opis + "\n");
+    fs.writeFileSync(path.join(cilj, "komentar.txt"), url + "\n");
+    const nav = `# LinkedIn · ${dan(o.datum)} ob ${liUra(o)}\n\n**${bezNaslov(o.naslov ?? (o.strani?.[0] ?? o.prizori[0]).naslov)}** · ${APP[o.aplikacija].oznaka}${o.serija ? ` · ${o.serija}` : ""}\n\n${koraki}3. **Besedilo:** kopiraj iz \`${liIme(o)}/opis.txt\` (spodaj je isto).\n4. Objavi ob ${liUra(o)}.\n5. **Takoj prvi komentar** s povezavo iz \`${liIme(o)}/komentar.txt\`: ${url}\n6. Deli objavo še s svojega osebnega profila z enim stavkom, zakaj je uporabna. Osebni profil doseže več ljudi kot stran podjetja.\n\n**Besedilo:**\n\n\`\`\`text\n${opis}\n\`\`\`\n`;
+    fs.appendFileSync(
+      path.join(d, "NAVODILA.md"),
+      (fs.existsSync(path.join(d, "NAVODILA.md")) ? "\n---\n\n" : "") + nav,
+    );
+    liPlan += `| ${dan(o.datum)} ${liUra(o)} | ${o.vrsta === "carousel" ? "dokument" : o.vrsta === "slika" ? "slika" : "video"} ${APP[o.aplikacija].oznaka}: ${bezNaslov(o.naslov ?? (o.strani?.[0] ?? o.prizori[0]).naslov)} | \`po-dnevih/${imeDneva(o.datum)}/\` |\n`;
+    const relDat = path.relative(koren, datoteka);
+    metricool(mesec, {
+      omrezje: "LinkedIn",
+      besedilo: opis,
+      datum: o.datum,
+      ura: liUra(o),
+      mediji: [relDat],
+      alt: o.alt,
+      dodatno: {
+        "First Comment Text": url,
+        ...(o.vrsta === "carousel" ? { "Document title": bezNaslov(o.strani[0].naslov).slice(0, 58) } : {}),
+      },
+    });
+    if (o.vrsta === "slika") buffer(mesec, "linkedin", `${opis}\n\n${url}`, relDat, o.datum, liUra(o));
+    vrstica({
+      datum: o.datum,
+      ura: liUra(o),
+      kanal: "LinkedIn",
+      vrsta: o.vrsta === "carousel" ? "dokument" : o.vrsta === "slika" ? "slika" : "video",
+      aplikacija: APP[o.aplikacija].oznaka,
+      serija: o.serija ?? "",
+      naslov: bezNaslov(o.naslov ?? (o.strani?.[0] ?? o.prizori[0]).naslov),
+      datoteke: path.relative(koren, datoteka),
+      opis: `${opis}\n\nPrvi komentar: ${url}`,
+    });
+  }
+  fs.writeFileSync(path.join(liKoren, "PLAN.md"), liPlan);
+
+  // ---------- YouTube Shorts ----------
+  const ytKoren = path.join(MAR, "youtube", mesec);
+  fs.rmSync(ytKoren, { recursive: true, force: true });
+  const kratki = objave.filter((o) => o.vrsta === "reel");
+  let ytPlan = `# YouTube Shorts · ${podatki.mesec}\n\nUstvarjeno z \`node scripts/kanali.mjs ${mesec}\`. Shorts so isti pokončni videi kot na TikToku (datoteke ostanejo v mapi TikTok, tu so samo navodila, naslov in opis). Objavi isti dan ob 17.00, dve uri pred TikTokom.\n\n| Dan | Naslov | Video |\n| --- | --- | --- |\n`;
+  for (const o of kratki) {
+    const d = path.join(ytKoren, "po-dnevih", imeDneva(o.datum));
+    fs.mkdirSync(d, { recursive: true });
+    const video = path.join(ttMapa(o), "reel.mp4");
+    const naslov = bezNaslov(o.naslov ?? o.prizori[0].naslov).slice(0, 90) + " #shorts";
+    const url = povezava(o);
+    const opis = `${prevediOpis(o.opis, `Več: ${url}`)}\n\n${o.kljucniki.slice(0, 3).join(" ")}`;
+    const nav = `# YouTube Shorts · ${dan(o.datum)} ob 17:00\n\n1. YouTube Studio → **Ustvari** → **Naloži videoposnetke** → \`${video}\`. Pokončen video do 60 s YouTube sam objavi kot Short.\n2. **Naslov:** ${naslov}\n3. **Opis:** spodaj. Povezava v opisu Shorta ni klikljiva, zato v **Povezani videoposnetek** izberi daljši video ali podcast, ko ga imaš.\n4. **Občinstvo:** »Ne, ni za otroke«.\n5. ${o.video ? "Video že ima glasbo." : "Video je brez zvoka: v urejevalniku Shortov dodaj zvok iz knjižnice YouTube (glasnost nizko)."}\n6. Objavi ob 17:00.\n\n**Opis:**\n\n\`\`\`text\n${opis}\n\`\`\`\n`;
+    fs.appendFileSync(
+      path.join(d, "NAVODILA.md"),
+      (fs.existsSync(path.join(d, "NAVODILA.md")) ? "\n---\n\n" : "") + nav,
+    );
+    ytPlan += `| ${dan(o.datum)} | ${naslov} | \`${video}\` |\n`;
+    metricool(mesec, {
+      omrezje: "YouTube",
+      besedilo: opis,
+      datum: o.datum,
+      ura: "17:00",
+      mediji: [video],
+      dodatno: {
+        "YouTube Video Title": naslov.slice(0, 100),
+        "YouTube Video Type": "SHORT",
+        "YouTube Video Privacy": "PUBLIC",
+        "YouTube video for kids": "FALSE",
+        "YouTube Notify Subscribers": "TRUE",
+        "Video Thumbnail Url": javno(path.join(ttMapa(o), "naslovnica.jpg")),
+      },
+    });
+    vrstica({
+      datum: o.datum,
+      ura: "17:00",
+      kanal: "YouTube Shorts",
+      vrsta: "short",
+      aplikacija: APP[o.aplikacija].oznaka,
+      serija: o.serija ?? "",
+      naslov,
+      datoteke: video,
+      opis,
+    });
+  }
+  fs.writeFileSync(path.join(ytKoren, "PLAN.md"), ytPlan);
+  console.log(`✓ ${mesec}: LinkedIn ${li.length}, YouTube Shorts ${kratki.length}`);
+}
+
+// Skupni razpored vseh izrisanih mesecev: prebere obstoječega in zamenja vrstice obdelanih mesecev.
+const datRazpored = path.join(MAR, "razpored.csv");
+const glava = "datum,ura,kanal,vrsta,aplikacija,serija,naslov,datoteke,opis";
+const stare = fs.existsSync(datRazpored)
+  ? fs
+      .readFileSync(datRazpored, "utf8")
+      .split(/\n(?=")/)
+      .slice(1)
+      .filter((r) => r.trim() && !meseci.some((m) => r.startsWith(`"${m}`)))
+  : [];
+const vse = [...stare.map((r) => r.replace(/\n$/, "")), ...csv].sort();
+fs.writeFileSync(datRazpored, "﻿" + glava + "\n" + vse.join("\n") + "\n");
+console.log(`✓ razpored.csv (${vse.length} vrstic)`);
+
+// Uvoz v Metricool (največ 50 objav na datoteko, kot priporoča Metricool) in v Buffer.
+const mcMapa = path.join(MAR, "razpored/metricool");
+const bfMapa = path.join(MAR, "razpored/buffer");
+for (const [mapa, kljuci] of [[mcMapa, meseci], [bfMapa, meseci]]) {
+  fs.mkdirSync(mapa, { recursive: true });
+  for (const f of fs.readdirSync(mapa)) if (kljuci.some((m) => f.includes(m))) fs.rmSync(path.join(mapa, f));
+}
+for (const [mesec, vrstice] of Object.entries(mc)) {
+  vrstice.sort((a, b) => a.k.localeCompare(b.k));
+  for (let i = 0; i < vrstice.length; i += 50)
+    fs.writeFileSync(
+      path.join(mcMapa, `${mesec}-${i / 50 + 1}.csv`),
+      "\uFEFF" + MC_STOLPCI.map(celica).join(",") + "\n" + vrstice.slice(i, i + 50).map((v) => v.vrstica).join("\n") + "\n",
+    );
+}
+for (const [kljuc, vrstice] of Object.entries(bf))
+  fs.writeFileSync(
+    path.join(bfMapa, `${kljuc}.csv`),
+    "\uFEFF" + ["Text", "Image URL", "Tags", "Posting Time"].join(",") + "\n" + vrstice.sort().join("\n") + "\n",
+  );
+console.log(`✓ razpored/metricool (${Object.values(mc).flat().length} objav), razpored/buffer (${Object.values(bf).flat().length})`);

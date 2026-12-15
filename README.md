@@ -1,0 +1,69 @@
+# OptiSejv · družbena omrežja
+
+Objave, videi, podcast in razpored za profile OptiSejv (Instagram, TikTok, LinkedIn, YouTube). Repozitorij je javen, da imajo slike in videi javne povezave, ki jih Metricool in Buffer potrebujeta pri množičnem uvozu.
+
+Vsebina je samo marketinško gradivo: nič zasebnega, nobenih podatkov strank.
+
+## Kaj je kje
+
+| Mapa | Kaj |
+| --- | --- |
+| `instagram/<mesec>/` | `objave.json` (vir resnice), `PLAN.md` in `po-dnevih/<datum>-<dan>/` z `NAVODILA.md`, slikami, reeli in opisi |
+| `tiktok/<mesec>/` | iste objave za TikTok (1080 × 1920) |
+| `linkedin/<mesec>/` | do 3 objave na teden, carouseli kot PDF, povezava za prvi komentar |
+| `youtube/<mesec>/` | navodila za YouTube Shorts (video je v mapi TikTok) |
+| `videi/` | predstavitveni videi aplikacij z glasbo (9 : 16 in 4 : 5) |
+| `podcast/` | scenariji, posnetki (`posnetki/`) in videi epizod in odsekov (`izhod/`) |
+| `glasba/` | lastne glasbene podlage brez avtorskih pravic tretjih |
+| `zasloni/` | posnetki zaslonov aplikacij |
+| `razpored.csv` | vse objave vseh kanalov v eni tabeli (pregled) |
+| `razpored/metricool/` | datoteke za uvoz v Metricool |
+| `razpored/buffer/` | datoteke za uvoz v Buffer |
+| `scripts/` | skripte, ki vse to izrišejo |
+
+## Uvoz v Metricool
+
+1. Metricool → **Planner** → meni s tremi pikami nad koledarjem → **Import CSV**.
+2. Naloži `razpored/metricool/<mesec>-1.csv`, nato `-2.csv` (največ 50 objav na datoteko, kot priporoča Metricool).
+3. V predogledu izberi obliko datuma **YYYY-MM-DD** in časa **HH:mm:ss**.
+4. Preglej opozorila in uvozi.
+
+Vsaka vrstica je ena objava na enem omrežju (Instagram, TikTok, LinkedIn ali YouTube), ker se opis, ura in format med omrežji razlikujejo. Slike, videi in PDF imajo javne povezave na `raw.githubusercontent.com/LCurk/optisejv-social/main/…`, zato morajo biti datoteke na veji `main`.
+
+Za vsak primer prenesi Metricoolovo predlogo (**Import CSV** → **Download template**) in primerjaj prvo vrstico z našo. Imena stolpcev so iz Metricoolove pomoči. Če se razlikujejo, popravi seznam `MC_STOLPCI` v `scripts/kanali.mjs` ali povej Claudu.
+
+**Česa Metricool ne naredi namesto tebe:**
+- Reeli in TikTok videi iz objav so **brez zvoka**. Priljubljene glasbe iz Instagrama in TikToka Metricool ne doda, zato jo dodaš v aplikaciji ali pustiš video tih. Predstavitveni videi in podcast imajo glasbo že vgrajeno.
+- **Zgodbe** z anketami in kvizi niso v uvozu, ker nalepk ni mogoče dodati prek CSV. Objavi jih ročno po `NAVODILA.md`.
+
+## Uvoz v Buffer
+
+Buffer pri množičnem uvozu sprejme samo besedilo in eno sliko (brez videov in carouselov). V `razpored/buffer/` so zato samo objave z eno sliko, po kanalu in mesecu (`instagram-2027-01.csv`, `linkedin-…`). V Bufferju: **Publish** → kanal → **Bulk upload** → naloži datoteko. Čas je v obliki `YYYY-MM-DD HH:mm`.
+
+Za vse ostalo (reeli, carouseli, TikTok, Shorts) je Metricool boljša izbira.
+
+## Ponovni izris
+
+Potrebuješ Node 22, Playwright s Chromiumom, ffmpeg, Python 3 z numpy in Pillow, za podcast še `pip install piper-tts` in glas `sl_SI-artur-medium` (Hugging Face, `rhasspy/piper-voices`).
+
+```bash
+node scripts/izdelaj.mjs 2027-01
+```
+
+```bash
+node scripts/izdelaj.mjs 2027-01 --tiktok
+```
+
+```bash
+node scripts/kanali.mjs
+```
+
+`kanali.mjs` napiše LinkedIn, YouTube Shorts, `razpored.csv` in datoteke za Metricool in Buffer. Predstavitveni videi: `node scripts/predstavitve.mjs`, glasba: `python3 scripts/glasba.py`, podcast: `python3 scripts/podcast_glas.py 1` in `node scripts/podcast.mjs 1`. Podrobnosti so v `podcast/README.md`.
+
+Opis postopka in pravila vsebine so v bazi znanja portala (repozitorij `saas-portal`, stran `docs/knowledge/common/instagram.md`).
+
+## Avtorstvo
+
+- Fotografije narave: Wikimedia Commons (CC0, CC BY); avtor in licenca sta v `instagram/fotografije/fotografije.json` in na koncu opisa objave.
+- Glas podcasta: Artur (Piper TTS, model ppisljar, podatki Artur CC BY 4.0).
+- Glasba: sintetizirana s `scripts/glasba.py`.
