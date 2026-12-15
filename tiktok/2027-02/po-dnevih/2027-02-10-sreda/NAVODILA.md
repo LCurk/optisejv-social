@@ -7,7 +7,7 @@ Danes: video ob 19:00.
 **Prepir uhaja iz rok?** · datoteke v mapi `objava/`
 
 1. TikTok → **+** → **Naloži** → izberi `objava/reel.mp4` (16 s).
-2. **Zvok:** »Dodaj zvok« → izberi priljubljen zvok, ki ustreza: Nežna klavirska glasba. Glasnost nizko, besedilo se bere.
+2. **Zvok:** video ima našo glasbo v ozadju (brez avtorskih pravic). Pri ročni objavi jo lahko utišaš in dodaš priljubljen zvok, ki ustreza: Nežna klavirska glasba.
 3. **Naslovnica:** »Uredi naslovnico« → izberi prvi kader (naslov).
 4. **Opis:** kopiraj besedilo iz `objava/opis.txt` (spodaj je isto).
 5. Objavi ob 19:00.

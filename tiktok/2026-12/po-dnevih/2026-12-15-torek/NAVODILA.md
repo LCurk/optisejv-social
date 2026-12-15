@@ -7,7 +7,7 @@ Danes: foto objava ob 12:00, foto objava ob 16:00, video ob 20:00.
 **Aplikacije, narejene za tvojo dejavnost** · datoteke v mapi `objava-1/`
 
 1. TikTok → **+** → **Naloži** → zavihek **Fotografije** → po vrsti `01.jpg` … `08.jpg` iz `objava-1/` (foto objava, gledalec lista).
-2. **Zvok:** »Dodaj zvok« → izberi priljubljen zvok, ki ustreza: mirna, nevsiljiva glasba. Glasnost nizko, besedilo se bere.
+2. **Zvok:** video ima našo glasbo v ozadju (brez avtorskih pravic). Pri ročni objavi jo lahko utišaš in dodaš priljubljen zvok, ki ustreza: mirna, nevsiljiva glasba.
 3. **Naslov objave:** Aplikacije, narejene za tvojo dejavnost
 4. **Opis:** kopiraj besedilo iz `objava-1/opis.txt` (spodaj je isto).
 5. Objavi ob 12:00, nato na profilu dolgo pritisni na objavo → »Pripni«.
@@ -34,7 +34,7 @@ Napiši v komentar, s čim se ukvarjaš, in ti pokažemo, kaj imamo zate 👇
 **5 brezplačnih kalkulatorjev za tvoj posel** · datoteke v mapi `objava-2/`
 
 1. TikTok → **+** → **Naloži** → zavihek **Fotografije** → po vrsti `01.jpg` … `07.jpg` iz `objava-2/` (foto objava, gledalec lista).
-2. **Zvok:** »Dodaj zvok« → izberi priljubljen zvok, ki ustreza: mirna, nevsiljiva glasba. Glasnost nizko, besedilo se bere.
+2. **Zvok:** video ima našo glasbo v ozadju (brez avtorskih pravic). Pri ročni objavi jo lahko utišaš in dodaš priljubljen zvok, ki ustreza: mirna, nevsiljiva glasba.
 3. **Naslov objave:** 5 brezplačnih kalkulatorjev za tvoj posel
 4. **Opis:** kopiraj besedilo iz `objava-2/opis.txt` (spodaj je isto).
 5. Objavi ob 16:00, nato na profilu dolgo pritisni na objavo → »Pripni«.
@@ -63,7 +63,7 @@ Shrani objavo, da jo najdeš, ko jo boš potreboval 🔖
 **Katera aplikacija je zate?** · datoteke v mapi `objava-3/`
 
 1. TikTok → **+** → **Naloži** → izberi `objava-3/reel.mp4` (17 s).
-2. **Zvok:** »Dodaj zvok« → izberi priljubljen zvok, ki ustreza: Hiter, vesel instrumental iz knjižnice Instagram (trending, brez besedila). Prehodi na udarec. Glasnost nizko, besedilo se bere.
+2. **Zvok:** video ima našo glasbo v ozadju (brez avtorskih pravic). Pri ročni objavi jo lahko utišaš in dodaš priljubljen zvok, ki ustreza: Hiter, vesel instrumental iz knjižnice Instagram (trending, brez besedila). Prehodi na udarec.
 3. **Naslovnica:** »Uredi naslovnico« → izberi prvi kader (naslov).
 4. **Opis:** kopiraj besedilo iz `objava-3/opis.txt` (spodaj je isto).
 5. Objavi ob 20:00, nato na profilu dolgo pritisni na objavo → »Pripni«.

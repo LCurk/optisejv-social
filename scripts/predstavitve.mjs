@@ -236,7 +236,7 @@ try {
         "-c:a",
         "aac",
         "-b:a",
-        "160k",
+        "112k",
         "-movflags",
         "+faststart",
         "-t",

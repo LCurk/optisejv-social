@@ -7,7 +7,7 @@ Danes: video ob 19:00.
 **Dopust za dva brez dolga: *46 € na teden*** · datoteke v mapi `objava/`
 
 1. TikTok → **+** → **Naloži** → izberi `objava/reel.mp4` (12 s).
-2. **Zvok:** »Dodaj zvok« → izberi priljubljen zvok, ki ustreza: Vesela poletna glasba. Glasnost nizko, besedilo se bere.
+2. **Zvok:** video ima našo glasbo v ozadju (brez avtorskih pravic). Pri ročni objavi jo lahko utišaš in dodaš priljubljen zvok, ki ustreza: Vesela poletna glasba.
 3. **Naslovnica:** »Uredi naslovnico« → izberi prvi kader (naslov).
 4. **Opis:** kopiraj besedilo iz `objava/opis.txt` (spodaj je isto).
 5. Objavi ob 19:00.

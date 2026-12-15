@@ -223,6 +223,8 @@ for (const mesec of meseci) {
             : {
                 "TikTok Title": bezNaslov(o.naslov ?? o.strani[0].naslov).slice(0, 90),
                 "TikTok Photo Cover Index": "0",
+                // TikTok sam doda priporočeno glasbo foto objavi (video ima našo glasbo vgrajeno).
+                "TikTok Auto Add Music": "true",
                 "TikTok Post Privacy": "PUBLIC_TO_EVERYONE",
               },
       });
@@ -282,7 +284,7 @@ for (const mesec of meseci) {
       ? ["08:00", "12:00", "16:00"][liNaDan[o.datum].indexOf(o)]
       : "08:00";
   let liPlan = `# LinkedIn · stran podjetja OptiSejv · ${podatki.mesec}\n\nUstvarjeno z \`node scripts/kanali.mjs ${mesec}\` iz istih objav kot Instagram. Ne urejaj ročno.\n\n`;
-  liPlan += `Na LinkedInu so objave za podjetja in samostojne (brez aplikacij za pare), največ ${LI_NA_TEDEN} na teden, ob delavnikih ob 8.00. Carousel je dokument PDF (LinkedIn ga pokaže kot listanje), video je pokončen in brez zvoka (LinkedIn ga predvaja utišanega). Povezava gre v prvi komentar, ker LinkedIn objav s povezavo v besedilu ne pokaže tako široko.\n\n| Dan | Objava | Mapa |\n| --- | --- | --- |\n`;
+  liPlan += `Na LinkedInu so objave za podjetja in samostojne (brez aplikacij za pare), največ ${LI_NA_TEDEN} na teden, ob delavnikih ob 8.00. Carousel je dokument PDF (LinkedIn ga pokaže kot listanje), video je pokončen in ima glasbo v ozadju (LinkedIn ga predvaja utišanega, dokler gledalec ne vklopi zvoka). Povezava gre v prvi komentar, ker LinkedIn objav s povezavo v besedilu ne pokaže tako široko.\n\n| Dan | Objava | Mapa |\n| --- | --- | --- |\n`;
   for (const o of li) {
     const d = path.join(liKoren, "po-dnevih", imeDneva(o.datum));
     const cilj = path.join(d, liIme(o));
@@ -380,7 +382,7 @@ for (const mesec of meseci) {
     const naslov = bezNaslov(o.naslov ?? o.prizori[0].naslov).slice(0, 90) + " #shorts";
     const url = povezava(o);
     const opis = `${prevediOpis(o.opis, `Več: ${url}`)}\n\n${o.kljucniki.slice(0, 3).join(" ")}`;
-    const nav = `# YouTube Shorts · ${dan(o.datum)} ob 17:00\n\n1. YouTube Studio → **Ustvari** → **Naloži videoposnetke** → \`${video}\`. Pokončen video do 60 s YouTube sam objavi kot Short.\n2. **Naslov:** ${naslov}\n3. **Opis:** spodaj. Povezava v opisu Shorta ni klikljiva, zato v **Povezani videoposnetek** izberi daljši video ali podcast, ko ga imaš.\n4. **Občinstvo:** »Ne, ni za otroke«.\n5. ${o.video ? "Video že ima glasbo." : "Video je brez zvoka: v urejevalniku Shortov dodaj zvok iz knjižnice YouTube (glasnost nizko)."}\n6. Objavi ob 17:00.\n\n**Opis:**\n\n\`\`\`text\n${opis}\n\`\`\`\n`;
+    const nav = `# YouTube Shorts · ${dan(o.datum)} ob 17:00\n\n1. YouTube Studio → **Ustvari** → **Naloži videoposnetke** → \`${video}\`. Pokončen video do 60 s YouTube sam objavi kot Short.\n2. **Naslov:** ${naslov}\n3. **Opis:** spodaj. Povezava v opisu Shorta ni klikljiva, zato v **Povezani videoposnetek** izberi daljši video ali podcast, ko ga imaš.\n4. **Občinstvo:** »Ne, ni za otroke«.\n5. Video že ima glasbo v ozadju (brez avtorskih pravic). Lahko jo zamenjaš z zvokom iz knjižnice YouTube.\n6. Objavi ob 17:00.\n\n**Opis:**\n\n\`\`\`text\n${opis}\n\`\`\`\n`;
     fs.appendFileSync(
       path.join(d, "NAVODILA.md"),
       (fs.existsSync(path.join(d, "NAVODILA.md")) ? "\n---\n\n" : "") + nav,

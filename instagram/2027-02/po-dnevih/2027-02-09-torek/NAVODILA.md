@@ -7,7 +7,7 @@ Danes: reel ob 19:00.
 **Shrani si za *naslednji prepir*** · datoteke v mapi `objava/`
 
 1. Instagram → **+** → **Reel** → izberi `objava/reel.mp4` (13 s).
-2. **Glasba:** Mehka, topla glasba. Video je brez zvoka, glasbo dodaš v Instagramu (glasnost nizko, besedilo se bere).
+2. **Glasba:** video ima našo glasbo v ozadju (brez avtorskih pravic). Pri ročni objavi jo lahko utišaš in dodaš priljubljeno: Mehka, topla glasba.
 3. **Naslovnica:** »Uredi naslovnico« → »Dodaj iz galerije« → `objava/naslovnica.jpg`.
 4. **Opis:** kopiraj celotno besedilo iz `objava/opis.txt` (spodaj je isto).
 5. Vključi »Deli tudi v vir«.

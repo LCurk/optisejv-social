@@ -8,6 +8,7 @@
 //
 // TikTok: vse je pokončno 1080×1920; carousel in slika postaneta foto objava (photo mode), reel video.
 // Robovi so večji, ker TikTok zgoraj pokaže zavihke, desno gumbe in spodaj opis z imenom zvoka.
+import { dodajGlasbo, glasbaZa } from "./zvok.mjs";
 import { execFileSync } from "node:child_process";
 import { createRequire } from "node:module";
 import fs from "node:fs";
@@ -412,6 +413,8 @@ for (const o of podatki.objave) {
       path.join(cilj, "naslovnica.jpg"),
     );
     reel(prizori, path.join(cilj, "reel.mp4"), o.kratek);
+    // Uvoz prek Metricoola ne doda zvoka iz knjižnice omrežja, zato ima reel našo glasbo v ozadju.
+    dodajGlasbo(path.join(cilj, "reel.mp4"), o);
     fs.rmSync(tmp, { recursive: true, force: true });
   } else {
     for (const [i, s] of o.strani.entries()) {
@@ -489,7 +492,7 @@ function navodilaDneva(d) {
         : `1. TikTok → **+** → **Naloži** → zavihek **Fotografije** → po vrsti ${n > 1 ? `\`01.jpg\` … \`${String(n).padStart(2, "0")}.jpg\`` : "`01.jpg`"} iz \`${m}/\` (foto objava, gledalec lista).\n`;
       t += o.video
         ? `2. **Zvok:** video že ima svojo glasbo (brez avtorskih pravic). Pusti jo ali jo utišaj in dodaj priljubljen zvok.\n`
-        : `2. **Zvok:** »Dodaj zvok« → izberi priljubljen zvok, ki ustreza: ${o.zvok ?? "mirna, nevsiljiva glasba."} Glasnost nizko, besedilo se bere.\n`;
+        : `2. **Zvok:** video ima našo glasbo v ozadju (brez avtorskih pravic). Pri ročni objavi jo lahko utišaš in dodaš priljubljen zvok, ki ustreza: ${o.zvok ?? "mirna, nevsiljiva glasba."}\n`;
       t += video
         ? `3. **Naslovnica:** »Uredi naslovnico« → izberi prvi kader (naslov).\n`
         : `3. **Naslov objave:** ${naslovObjave(o)}\n`;
@@ -503,7 +506,7 @@ function navodilaDneva(d) {
       t += `1. Instagram → **+** → **Reel** → izberi \`${m}/reel.mp4\` (${trajanje(o).toFixed(0)} s).\n`;
       t += o.video
         ? `2. **Glasba:** video že ima svojo glasbo (brez avtorskih pravic), ne dodajaj druge.\n`
-        : `2. **Glasba:** ${o.zvok} Video je brez zvoka, glasbo dodaš v Instagramu (glasnost nizko, besedilo se bere).\n`;
+        : `2. **Glasba:** video ima našo glasbo v ozadju (brez avtorskih pravic). Pri ročni objavi jo lahko utišaš in dodaš priljubljeno: ${o.zvok}\n`;
       t += `3. **Naslovnica:** »Uredi naslovnico« → »Dodaj iz galerije« → \`${m}/naslovnica.jpg\`.\n`;
       t += `4. **Opis:** kopiraj celotno besedilo iz \`${m}/opis.txt\` (spodaj je isto).\n`;
       t += `5. Vključi »Deli tudi v vir«.\n`;
@@ -566,7 +569,7 @@ for (const o of podatki.objave) {
     o.prizori.forEach((p, i) => {
       md += `${i + 1}. ${p.trajanje} s · ${[p.foto ? `📷 ${FOTO[p.foto].opis}` : null, p.naslov ?? p.vprasanje, p.stevilka, p.odgovor, p.besedilo, p.podnaslov, p.cta].filter(Boolean).join(" · ")}\n`;
     });
-    md += `\n**Zvok:** ${o.zvok} Video je brez zvoka, glasbo izbereš ob objavi.\n\n`;
+    md += `\n**Zvok:** naša glasba v ozadju (\`glasba/${glasbaZa(o)}.m4a\`). Pri ročni objavi jo lahko zamenjaš: ${o.zvok}\n\n`;
   } else {
     md += `**Strani:**\n\n`;
     o.strani.forEach((s, i) => {

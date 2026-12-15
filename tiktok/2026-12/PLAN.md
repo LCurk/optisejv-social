@@ -135,7 +135,7 @@ Steber: Predstavitev · serija »Orodje tedna« · pripni na profil · `po-dnevi
 6. 2.2 s · Z partnerjem delita opravila in stroške? · Ritem
 7. 3 s · Nisi našel svoje? · Napiši dejavnost v komentar
 
-**Zvok:** Hiter, vesel instrumental iz knjižnice Instagram (trending, brez besedila). Prehodi na udarec. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, vesel instrumental iz knjižnice Instagram (trending, brez besedila). Prehodi na udarec.
 
 **Opis** (v `opis.txt`):
 
@@ -199,7 +199,7 @@ Steber: Predstavitev aplikacije · serija »Orodje tedna« · `po-dnevih/2026-12
 5. 3.2 s · Pregled tedna · Zasedenost, paketi in stranke.
 6. 3 s · Preizkusi demo · studio.optisejv.si
 
-**Zvok:** Mirna, topla glasba (lo-fi ali akustična) iz knjižnice Instagram. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/mirna.m4a`). Pri ročni objavi jo lahko zamenjaš: Mirna, topla glasba (lo-fi ali akustična) iz knjižnice Instagram.
 
 **Opis** (v `opis.txt`):
 
@@ -233,7 +233,7 @@ Steber: Nasvet · serija »Nasvet« · `po-dnevih/2026-12-18-petek/objava/`: `re
 5. 3.2 s · Urna postavka · 37,27 € · S 15 % rezerve za mrtve mesece in rast
 6. 3 s · Vpiši svoje številke · Kalkulator urne postavke · povezava v profilu
 
-**Zvok:** Hitra elektronska glasba z utripom; številke se menjajo na udarec. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hitra elektronska glasba z utripom; številke se menjajo na udarec.
 
 **Opis** (v `opis.txt`):
 
@@ -380,7 +380,7 @@ Steber: Nasvet · serija »Nasvet« · `po-dnevih/2026-12-22-torek/objava/`: `re
 8. 2.4 s · Osebni stik · 7 · Po dveh neprihodih se oglasi.
 9. 3 s · Najprej olajšaj odpoved, šele nato kaznuj · Shrani za januar 🔖
 
-**Zvok:** Ritmična glasba z jasnim utripom; vsak ukrep na en udarec. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Ritmična glasba z jasnim utripom; vsak ukrep na en udarec.
 
 **Opis** (v `opis.txt`):
 
@@ -510,7 +510,7 @@ Steber: Nasvet · serija »Nasvet« · `po-dnevih/2026-12-28-ponedeljek/objava/`
 6. 3.2 s · Za plačilo · 20.740 € · Ne 24.400 €, kot bi kdo hitro izračunal.
 7. 3 s · Kalkulator situacije · Brezplačno · povezava v profilu
 
-**Zvok:** Odločna, ritmična glasba; vsaka vrstica obračuna na udarec. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Odločna, ritmična glasba; vsaka vrstica obračuna na udarec.
 
 **Opis** (v `opis.txt`):
 
@@ -547,7 +547,7 @@ Steber: Predstavitev aplikacije · serija »Orodje tedna« · `po-dnevih/2026-12
 4. 3.2 s · Na koncu leta
 5. 3 s · Preizkusi demo · freelancer.optisejv.si
 
-**Zvok:** Sproščen instrumental (lo-fi) iz knjižnice Instagram. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/svetla.m4a`). Pri ročni objavi jo lahko zamenjaš: Sproščen instrumental (lo-fi) iz knjižnice Instagram.
 
 **Opis** (v `opis.txt`):
 

@@ -36,7 +36,7 @@ V datotekah `instagram-facebook-tiktok` gre ista objava hkrati na Instagram in F
 Glava in zapis vrednosti (`true`/`false` brez narekovajev) sta enaka Metricoolovi predlogi (Import CSV → Download template), preverjeno decembra 2026. Če Metricool predlogo spremeni, posodobi `MC_STOLPCI` v `scripts/kanali.mjs`.
 
 **Česa Metricool ne naredi namesto tebe:**
-- Reeli in TikTok videi iz objav so **brez zvoka**. Priljubljene glasbe iz Instagrama in TikToka Metricool ne doda, zato jo dodaš v aplikaciji ali pustiš video tih. Predstavitveni videi in podcast imajo glasbo že vgrajeno.
+- **Glasba:** vsi reeli imajo vgrajeno našo glasbo v ozadju (`glasba/`, brez avtorskih pravic; `scripts/zvok.mjs` izbere skladbo po polju `zvok` v objavi). TikTok foto objave imajo `TikTok Auto Add Music`, zato jim TikTok sam doda glasbo. Priljubljenih zvokov iz knjižnice Instagrama ali TikToka prek uvoza ni mogoče dodati; za to objavo objaviš ročno. Instagram carouseli so brez glasbe.
 - **Zgodbe** z anketami in kvizi niso v uvozu, ker nalepk ni mogoče dodati prek CSV. Objavi jih ročno po `NAVODILA.md`.
 
 ## Uvoz v Buffer

@@ -7,7 +7,7 @@ Danes: reel ob 07:30.
 **Stranke rezervirajo in ne pridejo?** · datoteke v mapi `objava/`
 
 1. Instagram → **+** → **Reel** → izberi `objava/reel.mp4` (23 s).
-2. **Glasba:** Ritmična glasba z jasnim utripom; vsak ukrep na en udarec. Video je brez zvoka, glasbo dodaš v Instagramu (glasnost nizko, besedilo se bere).
+2. **Glasba:** video ima našo glasbo v ozadju (brez avtorskih pravic). Pri ročni objavi jo lahko utišaš in dodaš priljubljeno: Ritmična glasba z jasnim utripom; vsak ukrep na en udarec.
 3. **Naslovnica:** »Uredi naslovnico« → »Dodaj iz galerije« → `objava/naslovnica.jpg`.
 4. **Opis:** kopiraj celotno besedilo iz `objava/opis.txt` (spodaj je isto).
 5. Vključi »Deli tudi v vir«.

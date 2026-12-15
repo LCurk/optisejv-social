@@ -7,7 +7,7 @@ Danes: foto objava ob 19:00.
 **Več kot 150 člankov** · datoteke v mapi `objava/`
 
 1. TikTok → **+** → **Naloži** → zavihek **Fotografije** → po vrsti `01.jpg` iz `objava/` (foto objava, gledalec lista).
-2. **Zvok:** »Dodaj zvok« → izberi priljubljen zvok, ki ustreza: mirna, nevsiljiva glasba. Glasnost nizko, besedilo se bere.
+2. **Zvok:** video ima našo glasbo v ozadju (brez avtorskih pravic). Pri ročni objavi jo lahko utišaš in dodaš priljubljen zvok, ki ustreza: mirna, nevsiljiva glasba.
 3. **Naslov objave:** Več kot 150 člankov
 4. **Opis:** kopiraj besedilo iz `objava/opis.txt` (spodaj je isto).
 5. Objavi ob 19:00.

@@ -90,7 +90,7 @@ Steber: Kratki video · serija »60 sekund« · `po-dnevih/2027-03-02-torek/obja
 4. 2.6 s · Vrsta medu
 5. 2.8 s · Shrani si in *naredi nalepko* · Povezava v profilu
 
-**Zvok:** Topla akustična glasba. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/mirna.m4a`). Pri ročni objavi jo lahko zamenjaš: Topla akustična glasba.
 
 **Opis** (v `opis.txt`):
 
@@ -130,7 +130,7 @@ Steber: Nasvet · serija »Nasvet« · `po-dnevih/2027-03-03-sreda/objava/`: `re
 5. 3 s · Od kod podatki
 6. 3.2 s · Ko napovedana marža pade pod mejo, je še čas za ukrep · zidar.optisejv.si
 
-**Zvok:** Odločna, ritmična glasba. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Odločna, ritmična glasba.
 
 **Opis** (v `opis.txt`):
 
@@ -222,7 +222,7 @@ Steber: Nasvet · serija »Nasvet« · `po-dnevih/2027-03-10-sreda/objava/`: `re
 5. 2.6 s · Razlika · 1.250 € · Toliko bi zaslužil pri 50 € na uro.
 6. 3 s · Brezplačni kalkulator efektivne postavke · Povezava v profilu
 
-**Zvok:** Hitra elektronska glasba. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hitra elektronska glasba.
 
 **Opis** (v `opis.txt`):
 
@@ -341,7 +341,7 @@ Steber: Kratki video · serija »60 sekund« · `po-dnevih/2027-03-16-torek/obja
 4. 2.3 s · Vadbe na napravah · 24 h · In z omejenim številom mest.
 5. 2.8 s · Shrani si in *zapiši pravila* · Pozna odpoved in neprihod porabita obisk s paketa. · studio.optisejv.si
 
-**Zvok:** Hiter, ritmičen zvok, ki je trenutno priljubljen. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, ritmičen zvok, ki je trenutno priljubljen.
 
 **Opis** (v `opis.txt`):
 
@@ -406,7 +406,7 @@ Steber: Predstavitev aplikacije · serija »Orodje tedna« · `po-dnevih/2027-03
 4. 3.2 s · 📷 Čebelar polni kozarce medu · Serija na kozarcu · vodi nazaj do točenja in panjev.
 5. 3 s · Preizkusi demo · satje.optisejv.si
 
-**Zvok:** Topla akustična glasba. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/mirna.m4a`). Pri ročni objavi jo lahko zamenjaš: Topla akustična glasba.
 
 **Opis** (v `opis.txt`):
 
@@ -466,7 +466,7 @@ Steber: Kratki video · serija »60 sekund« · `po-dnevih/2027-03-23-torek/obja
 4. 2.4 s · Zakaj
 5. 2.8 s · Pošlji *svetu doma* 📌 · Cimer: študentski dom brez listkov na vratih. · cimer.optisejv.si
 
-**Zvok:** Hiter, ritmičen zvok, ki je trenutno priljubljen. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, ritmičen zvok, ki je trenutno priljubljen.
 
 **Opis** (v `opis.txt`):
 
@@ -574,7 +574,7 @@ Steber: Nasvet · serija »Nasvet« · `po-dnevih/2027-03-29-ponedeljek/objava/`
 6. 2.6 s · Dokumenti · 5 · Podizvajalca so veljavni.
 7. 3.2 s · Šele nato jo vključi v svojo situacijo investitorju · zidar.optisejv.si
 
-**Zvok:** Odločna glasba. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/svetla.m4a`). Pri ročni objavi jo lahko zamenjaš: Odločna glasba.
 
 **Opis** (v `opis.txt`):
 

@@ -61,7 +61,7 @@ Shrani objavo, da jo najdeš, ko jo boš potreboval 🔖
 **Katera aplikacija je zate?** · datoteke v mapi `objava-3/`
 
 1. Instagram → **+** → **Reel** → izberi `objava-3/reel.mp4` (17 s).
-2. **Glasba:** Hiter, vesel instrumental iz knjižnice Instagram (trending, brez besedila). Prehodi na udarec. Video je brez zvoka, glasbo dodaš v Instagramu (glasnost nizko, besedilo se bere).
+2. **Glasba:** video ima našo glasbo v ozadju (brez avtorskih pravic). Pri ročni objavi jo lahko utišaš in dodaš priljubljeno: Hiter, vesel instrumental iz knjižnice Instagram (trending, brez besedila). Prehodi na udarec.
 3. **Naslovnica:** »Uredi naslovnico« → »Dodaj iz galerije« → `objava-3/naslovnica.jpg`.
 4. **Opis:** kopiraj celotno besedilo iz `objava-3/opis.txt` (spodaj je isto).
 5. Vključi »Deli tudi v vir«.

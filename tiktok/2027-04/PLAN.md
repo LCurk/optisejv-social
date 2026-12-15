@@ -62,7 +62,7 @@ Steber: Znamka · serija »Praznik« · vezano na datum · `po-dnevih/2027-04-01
 5. 2.4 s · Za čebelarje · Pregledi, zdravljenja in serije.
 6. 3.2 s · Izberi aplikacijo in klikni »Odpri demo« · portal.optisejv.si
 
-**Zvok:** Igriva, lahkotna glasba. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Igriva, lahkotna glasba.
 
 **Opis** (v `opis.txt`):
 
@@ -126,7 +126,7 @@ Steber: Kratki video · serija »60 sekund« · `po-dnevih/2027-04-06-torek/obja
 3. 2.8 s · Nato
 4. 2.8 s · Shrani si *vzorec* · Freelancer: od ponudbe do plačila. · freelancer.optisejv.si
 
-**Zvok:** Hiter, ritmičen zvok, ki je trenutno priljubljen. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, ritmičen zvok, ki je trenutno priljubljen.
 
 **Opis** (v `opis.txt`):
 
@@ -159,7 +159,7 @@ Steber: Brezplačna orodja · serija »Orodje tedna« · `po-dnevih/2027-04-07-s
 5. 2.6 s · Pri 110 € za kubik · ≈ 832 € · Cena tvoje betonarne.
 6. 3.2 s · Kalkulator betona · Izračun poteka v brskalniku, podatki se ne shranijo.
 
-**Zvok:** Odločna, ritmična glasba. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Odločna, ritmična glasba.
 
 **Opis** (v `opis.txt`):
 
@@ -216,7 +216,7 @@ Steber: Brezplačna orodja · serija »Orodje tedna« · `po-dnevih/2027-04-09-p
 5. 2.8 s · Tri dni brez prirasta?
 6. 3.2 s · Prirast panja na tehtnici · Vpišeš teže, dobiš dnevni prirast.
 
-**Zvok:** Topla akustična glasba. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/mirna.m4a`). Pri ročni objavi jo lahko zamenjaš: Topla akustična glasba.
 
 **Opis** (v `opis.txt`):
 
@@ -278,7 +278,7 @@ Steber: Kratki video · serija »60 sekund« · `po-dnevih/2027-04-13-torek/obja
 4. 2.4 s · Plus
 5. 2.8 s · Shrani si pred *naslednjo predajo* · Zidar: od dnevnika do končne situacije. · zidar.optisejv.si
 
-**Zvok:** Odločna, ritmična glasba. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Odločna, ritmična glasba.
 
 **Opis** (v `opis.txt`):
 
@@ -317,7 +317,7 @@ Steber: Nasvet · serija »Nasvet« · `po-dnevih/2027-04-14-sreda/objava/`: `re
 7. 2.8 s · Dogovori na enem mestu · Z merilom in tedenskim preverjanjem.
 8. 3 s · Ritem: dogovori v paru, ki zdržijo · ritem.optisejv.si
 
-**Zvok:** Vesela, svetla glasba. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/svetla.m4a`). Pri ročni objavi jo lahko zamenjaš: Vesela, svetla glasba.
 
 **Opis** (v `opis.txt`):
 
@@ -435,7 +435,7 @@ Steber: Nasvet · serija »Nasvet« · `po-dnevih/2027-04-21-sreda/objava/`: `re
 6. 2.2 s · Odpravljeno · 4 · Stanovalec dobi obvestilo.
 7. 3 s · Cimer: študentski dom brez listkov na vratih · cimer.optisejv.si
 
-**Zvok:** Hitra elektronska glasba. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hitra elektronska glasba.
 
 **Opis** (v `opis.txt`):
 
@@ -598,7 +598,7 @@ Steber: Brezplačna orodja · serija »Orodje tedna« · `po-dnevih/2027-04-28-s
 6. 2.8 s · Urnik z rezervacijami · Vidiš, kateri termini so polni.
 7. 3.2 s · Kalkulator zasedenosti urnika · Šteje prihode, ne rezervacij.
 
-**Zvok:** Odločna glasba. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/svetla.m4a`). Pri ročni objavi jo lahko zamenjaš: Odločna glasba.
 
 **Opis** (v `opis.txt`):
 

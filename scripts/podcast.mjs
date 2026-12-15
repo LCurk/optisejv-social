@@ -119,7 +119,7 @@ async function video(w, h, od, dolzina, napis, cilj) {
     "-c:a",
     "aac",
     "-b:a",
-    "160k",
+    "112k",
     "-movflags",
     "+faststart",
     "-t",

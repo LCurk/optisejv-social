@@ -7,7 +7,7 @@ Danes: video ob 19:00.
 **Kakšna naj bo tvoja urna postavka v 2027?** · datoteke v mapi `objava/`
 
 1. TikTok → **+** → **Naloži** → izberi `objava/reel.mp4` (18 s).
-2. **Zvok:** »Dodaj zvok« → izberi priljubljen zvok, ki ustreza: Hitra elektronska glasba z utripom; številke se menjajo na udarec. Glasnost nizko, besedilo se bere.
+2. **Zvok:** video ima našo glasbo v ozadju (brez avtorskih pravic). Pri ročni objavi jo lahko utišaš in dodaš priljubljen zvok, ki ustreza: Hitra elektronska glasba z utripom; številke se menjajo na udarec.
 3. **Naslovnica:** »Uredi naslovnico« → izberi prvi kader (naslov).
 4. **Opis:** kopiraj besedilo iz `objava/opis.txt` (spodaj je isto).
 5. Objavi ob 19:00.

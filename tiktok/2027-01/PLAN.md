@@ -62,7 +62,7 @@ Steber: Nasvet · serija »Praznik« · vezano na datum · `po-dnevih/2027-01-04
 4. 2.6 s · Čebelar: preveri zapise · 3 · Zimski mir je čas za dnevnik panjev in načrt sezone.
 5. 3 s · Nasvete za svoj poklic najdeš na portalu · portal.optisejv.si
 
-**Zvok:** Mirna, optimistična instrumentalna glasba. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/mirna.m4a`). Pri ročni objavi jo lahko zamenjaš: Mirna, optimistična instrumentalna glasba.
 
 **Opis** (v `opis.txt`):
 
@@ -94,7 +94,7 @@ Steber: Kratki video · serija »60 sekund« · `po-dnevih/2027-01-05-torek/obja
 4. 2.3 s · Priporočena postavka · 42,64 € · S 20 % rezerve.
 5. 2.8 s · Shrani si in *izračunaj svojo* · Povezava v profilu
 
-**Zvok:** Hiter, ritmičen zvok, ki je trenutno priljubljen. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, ritmičen zvok, ki je trenutno priljubljen.
 
 **Opis** (v `opis.txt`):
 
@@ -228,7 +228,7 @@ Steber: Kratki video · serija »60 sekund« · `po-dnevih/2027-01-12-torek/obja
 4. 2.8 s · Vmes?
 5. 2.8 s · Shrani si in *spremljaj promet* · Povezava v profilu
 
-**Zvok:** Hiter, ritmičen zvok, ki je trenutno priljubljen. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, ritmičen zvok, ki je trenutno priljubljen.
 
 **Opis** (v `opis.txt`):
 
@@ -353,7 +353,7 @@ Steber: Nasvet · serija »Nasvet« · `po-dnevih/2027-01-18-ponedeljek/objava/`
 6. 3.2 s · Fotografiraj predvsem
 7. 3 s · Hrani jo pri dnevnem zapisu, ne v galeriji · zidar.optisejv.si
 
-**Zvok:** Ritmična, delovna glasba. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Ritmična, delovna glasba.
 
 **Opis** (v `opis.txt`):
 
@@ -450,7 +450,7 @@ Steber: Nasvet · serija »Nasvet« · `po-dnevih/2027-01-25-ponedeljek/objava/`
 5. 2.6 s · Tu obveznosti ni · Potrošniki · Velja samo za račune podjetjem.
 6. 3 s · Do takrat izberi kanal in uredi podatke strank · Vodnik · povezava v profilu
 
-**Zvok:** Hitra, jasna instrumentalna glasba. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hitra, jasna instrumentalna glasba.
 
 **Opis** (v `opis.txt`):
 
@@ -485,7 +485,7 @@ Steber: Kratki video · serija »60 sekund« · `po-dnevih/2027-01-26-torek/obja
 4. 2.8 s · Ko zamuja
 5. 2.8 s · Shrani si za *naslednjo ponudbo* · Freelancer: od ponudbe do plačila. · freelancer.optisejv.si
 
-**Zvok:** Hiter, ritmičen zvok, ki je trenutno priljubljen. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, ritmičen zvok, ki je trenutno priljubljen.
 
 **Opis** (v `opis.txt`):
 

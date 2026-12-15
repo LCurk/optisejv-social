@@ -7,7 +7,7 @@ Danes: reel ob 07:30, zgodba.
 **Pomladno čiščenje tudi za delitev opravil** · datoteke v mapi `objava/`
 
 1. Instagram → **+** → **Reel** → izberi `objava/reel.mp4` (22 s).
-2. **Glasba:** Vesela, svetla glasba. Video je brez zvoka, glasbo dodaš v Instagramu (glasnost nizko, besedilo se bere).
+2. **Glasba:** video ima našo glasbo v ozadju (brez avtorskih pravic). Pri ročni objavi jo lahko utišaš in dodaš priljubljeno: Vesela, svetla glasba.
 3. **Naslovnica:** »Uredi naslovnico« → »Dodaj iz galerije« → `objava/naslovnica.jpg`.
 4. **Opis:** kopiraj celotno besedilo iz `objava/opis.txt` (spodaj je isto).
 5. Vključi »Deli tudi v vir«.

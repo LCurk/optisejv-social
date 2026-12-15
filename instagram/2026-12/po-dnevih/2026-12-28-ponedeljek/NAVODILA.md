@@ -7,7 +7,7 @@ Danes: reel ob 07:00.
 **Zadnja situacija v letu: koliko ti dejansko plačajo?** · datoteke v mapi `objava/`
 
 1. Instagram → **+** → **Reel** → izberi `objava/reel.mp4` (20 s).
-2. **Glasba:** Odločna, ritmična glasba; vsaka vrstica obračuna na udarec. Video je brez zvoka, glasbo dodaš v Instagramu (glasnost nizko, besedilo se bere).
+2. **Glasba:** video ima našo glasbo v ozadju (brez avtorskih pravic). Pri ročni objavi jo lahko utišaš in dodaš priljubljeno: Odločna, ritmična glasba; vsaka vrstica obračuna na udarec.
 3. **Naslovnica:** »Uredi naslovnico« → »Dodaj iz galerije« → `objava/naslovnica.jpg`.
 4. **Opis:** kopiraj celotno besedilo iz `objava/opis.txt` (spodaj je isto).
 5. Vključi »Deli tudi v vir«.

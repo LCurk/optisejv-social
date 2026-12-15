@@ -4,7 +4,7 @@
 2. **Naslov:** Na projektu zaslužiš manj, kot misliš? #shorts
 3. **Opis:** spodaj. Povezava v opisu Shorta ni klikljiva, zato v **Povezani videoposnetek** izberi daljši video ali podcast, ko ga imaš.
 4. **Občinstvo:** »Ne, ni za otroke«.
-5. Video je brez zvoka: v urejevalniku Shortov dodaj zvok iz knjižnice YouTube (glasnost nizko).
+5. Video že ima glasbo v ozadju (brez avtorskih pravic). Lahko jo zamenjaš z zvokom iz knjižnice YouTube.
 6. Objavi ob 17:00.
 
 **Opis:**

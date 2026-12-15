@@ -7,7 +7,7 @@ Danes: reel ob 18:00, zgodba.
 **Ure v enem zvezku, računi v drugem, stranke v tretjem?** · datoteke v mapi `objava/`
 
 1. Instagram → **+** → **Reel** → izberi `objava/reel.mp4` (16 s).
-2. **Glasba:** Sproščen instrumental (lo-fi) iz knjižnice Instagram. Video je brez zvoka, glasbo dodaš v Instagramu (glasnost nizko, besedilo se bere).
+2. **Glasba:** video ima našo glasbo v ozadju (brez avtorskih pravic). Pri ročni objavi jo lahko utišaš in dodaš priljubljeno: Sproščen instrumental (lo-fi) iz knjižnice Instagram.
 3. **Naslovnica:** »Uredi naslovnico« → »Dodaj iz galerije« → `objava/naslovnica.jpg`.
 4. **Opis:** kopiraj celotno besedilo iz `objava/opis.txt` (spodaj je isto).
 5. Vključi »Deli tudi v vir«.

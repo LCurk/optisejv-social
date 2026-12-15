@@ -60,7 +60,7 @@ Steber: Nasvet · serija »Nasvet« · `po-dnevih/2027-02-01-ponedeljek/objava/`
 5. 3 s · Tako je v Cimru · Rezervacija termina na telefonu.
 6. 3 s · Brezplačni kalkulator kvote pralnice · Povezava v profilu
 
-**Zvok:** Igriva, hitra glasba. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Igriva, hitra glasba.
 
 **Opis** (v `opis.txt`):
 
@@ -93,7 +93,7 @@ Steber: Kratki video · serija »60 sekund« · `po-dnevih/2027-02-02-torek/obja
 4. 2.3 s · Na mesec pri 80 % · +1.455 € · Večina studiev cilja 70–85 %.
 5. 2.8 s · Shrani si in *preveri svoj urnik* · Povezava v profilu
 
-**Zvok:** Hiter, ritmičen zvok, ki je trenutno priljubljen. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, ritmičen zvok, ki je trenutno priljubljen.
 
 **Opis** (v `opis.txt`):
 
@@ -216,7 +216,7 @@ Steber: Kratki video · serija »60 sekund« · `po-dnevih/2027-02-09-torek/obja
 5. 2.1 s · »Kaj bi ti zdaj pomagalo?« · Odpre pot k rešitvi.
 6. 2.8 s · Pošlji *partnerju* 💬 · Svoje povej šele, ko partner reče »ja, to je to«. · midva.optisejv.si
 
-**Zvok:** Mehka, topla glasba. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/mirna.m4a`). Pri ročni objavi jo lahko zamenjaš: Mehka, topla glasba.
 
 **Opis** (v `opis.txt`):
 
@@ -254,7 +254,7 @@ Steber: Nasvet · serija »Nasvet« · `po-dnevih/2027-02-10-sreda/objava/`: `re
 5. 2.6 s · Vrni se ob dogovorjenem času · 4 · Tudi če samo dogovorita nov čas.
 6. 3 s · Brezplačni časovnik premora · Povezava v profilu
 
-**Zvok:** Nežna klavirska glasba. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/mirna.m4a`). Pri ročni objavi jo lahko zamenjaš: Nežna klavirska glasba.
 
 **Opis** (v `opis.txt`):
 
@@ -445,7 +445,7 @@ Steber: Nasvet · serija »Nasvet« · `po-dnevih/2027-02-22-ponedeljek/objava/`
 5. 2.6 s · Kdaj ukrepati
 6. 3 s · Brezplačni kalkulator veljavnosti paketa · Povezava v profilu
 
-**Zvok:** Lahkotna glasba z utripom. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Lahkotna glasba z utripom.
 
 **Opis** (v `opis.txt`):
 
@@ -477,7 +477,7 @@ Steber: Kratki video · serija »60 sekund« · `po-dnevih/2027-02-23-torek/obja
 4. 2.3 s · V 9 mesecih · 200 € / mesec · 100 € na osebo.
 5. 2.8 s · Shrani si in *vpišita svoj cilj* · Povezava v profilu
 
-**Zvok:** Vesela poletna glasba. Video je brez zvoka, glasbo izbereš ob objavi.
+**Zvok:** naša glasba v ozadju (`glasba/svetla.m4a`). Pri ročni objavi jo lahko zamenjaš: Vesela poletna glasba.
 
 **Opis** (v `opis.txt`):
 

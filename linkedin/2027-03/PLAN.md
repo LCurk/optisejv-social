@@ -2,7 +2,7 @@
 
 Ustvarjeno z `node scripts/kanali.mjs 2027-03` iz istih objav kot Instagram. Ne urejaj ročno.
 
-Na LinkedInu so objave za podjetja in samostojne (brez aplikacij za pare), največ 3 na teden, ob delavnikih ob 8.00. Carousel je dokument PDF (LinkedIn ga pokaže kot listanje), video je pokončen in brez zvoka (LinkedIn ga predvaja utišanega). Povezava gre v prvi komentar, ker LinkedIn objav s povezavo v besedilu ne pokaže tako široko.
+Na LinkedInu so objave za podjetja in samostojne (brez aplikacij za pare), največ 3 na teden, ob delavnikih ob 8.00. Carousel je dokument PDF (LinkedIn ga pokaže kot listanje), video je pokončen in ima glasbo v ozadju (LinkedIn ga predvaja utišanega, dokler gledalec ne vklopi zvoka). Povezava gre v prvi komentar, ker LinkedIn objav s povezavo v besedilu ne pokaže tako široko.
 
 | Dan | Objava | Mapa |
 | --- | --- | --- |
