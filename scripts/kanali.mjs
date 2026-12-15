@@ -549,7 +549,9 @@ const bfMapa = path.join(MAR, "razpored/buffer");
   }
   for (const f of fs.readdirSync(bfMapa)) if (f.endsWith(".csv")) fs.rmSync(path.join(bfMapa, f)); // stara oblika
   for (const d of [mesMapa, vseMapa]) fs.rmSync(d, { recursive: true, force: true }), fs.mkdirSync(d, { recursive: true });
-  const pisi = (dat, vr) => fs.writeFileSync(dat, "\uFEFF" + [glava, ...vr].map((x) => x.map(celica).join(",")).join("\n") + "\n");
+  // Kot v Bufferjevi predlogi: vrednosti v narekovajih, prazna polja brez.
+  const bfCelica = (v) => (v === "" || v == null ? "" : celica(v));
+  const pisi = (dat, vr) => fs.writeFileSync(dat, "\uFEFF" + [glava, ...vr].map((x) => x.map(bfCelica).join(",")).join("\n") + "\n");
   for (const k of KANALI) {
     po[k] = po[k].filter((x) => x.length === 4 && x[3] > zdaj).sort((x, y) => x[3].localeCompare(y[3]));
     pisi(path.join(vseMapa, `${k}.csv`), po[k]);
