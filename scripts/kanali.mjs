@@ -77,7 +77,8 @@ function imeObjaveZa(objave) {
   return (o) => (naDan[o.datum].length > 1 ? `objava-${naDan[o.datum].indexOf(o) + 1}` : "objava");
 }
 // Javne povezave do datotek v tem repozitoriju (javen na GitHubu), za uvoz v Metricool in Buffer.
-const JAVNO = "https://raw.githubusercontent.com/LCurk/optisejv-social/main/";
+// jsDelivr (CDN za GitHub) vrne pravilno vrsto vsebine (video/mp4, application/pdf), raw.githubusercontent.com pa ne. Meja: 20 MB na datoteko.
+const JAVNO = "https://cdn.jsdelivr.net/gh/LCurk/optisejv-social@main/";
 const javno = (p) => JAVNO + p.split(path.sep).map(encodeURIComponent).join("/");
 // Stolpci predloge Metricool (help.metricool.com, »Annex: Available Fields in the Template«).
 const MC_STOLPCI = [

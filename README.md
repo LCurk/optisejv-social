@@ -28,7 +28,7 @@ Vsebina je samo marketinško gradivo: nič zasebnega, nobenih podatkov strank.
 3. V predogledu izberi obliko datuma **YYYY-MM-DD** in časa **HH:mm:ss**.
 4. Preglej opozorila in uvozi.
 
-Vsaka vrstica je ena objava na enem omrežju (Instagram, TikTok, LinkedIn ali YouTube), ker se opis, ura in format med omrežji razlikujejo. Slike, videi in PDF imajo javne povezave na `raw.githubusercontent.com/LCurk/optisejv-social/main/…`, zato morajo biti datoteke na veji `main`.
+Vsaka vrstica je ena objava na enem omrežju (Instagram, TikTok, LinkedIn ali YouTube), ker se opis, ura in format med omrežji razlikujejo. Slike, videi in PDF imajo javne povezave na `cdn.jsdelivr.net/gh/LCurk/optisejv-social@main/…` (jsDelivr, CDN za javne repozitorije na GitHubu, ki vrne pravilno vrsto datoteke; nove datoteke so tam vidne v nekaj minutah do 12 urah). Datoteke morajo biti na veji `main`.
 
 Za vsak primer prenesi Metricoolovo predlogo (**Import CSV** → **Download template**) in primerjaj prvo vrstico z našo. Imena stolpcev so iz Metricoolove pomoči. Če se razlikujejo, popravi seznam `MC_STOLPCI` v `scripts/kanali.mjs` ali povej Claudu.
 
