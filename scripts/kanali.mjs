@@ -81,27 +81,11 @@ function imeObjaveZa(objave) {
 const JAVNO = "https://cdn.jsdelivr.net/gh/LCurk/optisejv-social@main/";
 const javno = (p) => JAVNO + p.split(path.sep).map(encodeURIComponent).join("/");
 // Stolpci predloge Metricool (help.metricool.com, »Annex: Available Fields in the Template«).
-const MC_STOLPCI = [
-  "Text", "Date", "Time", "Draft", "Facebook", "Twitter/X", "LinkedIn", "GBP", "Instagram", "Pinterest", "TikTok",
-  "YouTube", "Threads", "Bluesky",
-  ...Array.from({ length: 10 }, (_, i) => `Picture Url ${i + 1}`),
-  ...Array.from({ length: 10 }, (_, i) => `Alt text picture ${i + 1}`),
-  "Document title", "Shortener", "Video Thumbnail Url", "Video Cover Frame", "Twitter/X Can reply", "Twitter/X Type",
-  "Twitter/X Poll Duration minutes", ...Array.from({ length: 4 }, (_, i) => `Twitter/X Poll Option ${i + 1}`),
-  "Pinterest Board", "Pinterest Pin Title", "Pinterest Pin Link", "Pinterest Pin New Format", "Instagram Post Type",
-  "Instagram Show Reel On Feed", "YouTube Video Title", "YouTube Video Type", "YouTube Video Privacy",
-  "YouTube video for kids", "YouTube Video Category", "YouTube Video Tags", "YouTube Playlist",
-  "YouTube Notify Subscribers", "GBP Post Type", "Facebook Post Type", "Facebook Title", "First Comment Text",
-  "TikTok Title", "TikTok disable comments", "TikTok disable duet", "TikTok disable stitch",
-  "TikTok Post Privacy", "TikTok Branded Content", "TikTok Your Brand", "TikTok Auto Add Music",
-  "TikTok Photo Cover Index", "TikTok musicId", "TikTok music title", "TikTok music author", "TikTok music previewUrl",
-  "TikTok music thumbnailUrl", "TikTok music soundVolume", "TikTok music originalVolume", "TikTok music startMillis",
-  "TikTok music endMillis", "LinkedIn Type", "LinkedIn Poll Question",
-  ...Array.from({ length: 4 }, (_, i) => `LinkedIn Poll Option ${i + 1}`),
-  "LinkedIn Poll Duration", "LinkedIn Show link preview", "LinkedIn Images as Carousel", "Threads Reply Control",
-  "Threads Is Spoiler", "Threads Post Type", "Brand name",
-];
-const MC_OMREZJA = ["Facebook", "Twitter/X", "LinkedIn", "GBP", "Instagram", "Pinterest", "TikTok", "YouTube", "Threads", "Bluesky"];
+// Glava je prepisana iz Metricoolove predloge (Import CSV → Download template), vrstni red mora biti enak.
+const MC_STOLPCI = (
+  "Text,Date,Time,Draft,Facebook,Twitter/X,LinkedIn,GBP,Instagram,Pinterest,TikTok,Youtube,Threads,Bluesky,Picture Url 1,Picture Url 2,Picture Url 3,Picture Url 4,Picture Url 5,Picture Url 6,Picture Url 7,Picture Url 8,Picture Url 9,Picture Url 10,Alt text picture 1,Alt text picture 2,Alt text picture 3,Alt text picture 4,Alt text picture 5,Alt text picture 6,Alt text picture 7,Alt text picture 8,Alt text picture 9,Alt text picture 10,Document title,Shortener,Video Thumbnail Url,Video Cover Frame,Twitter/X Can reply,Twitter/X Type,Twitter/X Poll Duration minutes,Twitter/X Poll Option 1,Twitter/X Poll Option 2,Twitter/X Poll Option 3,Twitter/X Poll Option 4,Pinterest Board,Pinterest Pin Title,Pinterest Pin Link,Pinterest Pin New Format,Pinterest AI generated content,Pinterest AI generated person,Instagram Post Type,Instagram Show Reel On Feed,Instagram Trial Reel Share Automatically,Instagram Paid Partnership,Instagram Paid Partnership Brands,Youtube Video Title,Youtube Type,Youtube Video Privacy,Youtube video for kids,Youtube AI generated content,Youtube notify subscribers,Youtube Video Category,Youtube Video Tags,Youtube playlist,GBP Post Type,Facebook Post Type,Facebook Title,First Comment Text,TikTok Title,TikTok disable comments,TikTok disable duet,TikTok disable stitch,TikTok Post Privacy,TikTok Branded Content,TikTok Your Brand,TikTok Auto Add Music,TikTok Photo Cover Index,TikTok musicId,TikTok music title,TikTok music author,TikTok music previewUrl,TikTok music thumbnailUrl,TikTok music soundVolume,TikTok music originalVolume,TikTok music startMillis,TikTok music endMillis,TikTok Ai generated content,LinkedIn Type,LinkedIn Poll Question,LinkedIn Poll Option 1,LinkedIn Poll Option 2,LinkedIn Poll Option 3,LinkedIn Poll Option 4,LinkedIn Poll Duration,LinkedIn Show link preview,LinkedIn Images as Carousel,Threads Reply Control,Threads Is Spoiler,Threads Post Type,Threads AI generated,Threads Share As Instagram Story,Threads Instagram Story Theme,Brand name,Tags"
+).split(",");
+const MC_OMREZJA = ["Facebook", "Twitter/X", "LinkedIn", "GBP", "Instagram", "Pinterest", "TikTok", "Youtube", "Threads", "Bluesky"];
 const mc = {}; // mesec → vrstice
 const bf = {}; // "kanal-mesec" → vrstice
 function metricool(mesec, r) {
@@ -109,15 +93,16 @@ function metricool(mesec, r) {
   v.Text = r.besedilo;
   v.Date = r.datum;
   v.Time = r.ura + ":00";
-  v.Draft = "FALSE";
+  v.Draft = "false";
+  v.Shortener = "false";
   const omrezja = [r.omrezje].flat();
-  for (const o of MC_OMREZJA) v[o] = omrezja.includes(o) ? "TRUE" : "FALSE";
+  for (const o of MC_OMREZJA) v[o] = omrezja.includes(o) ? "true" : "false";
   r.mediji.slice(0, 10).forEach((m, i) => {
     v[`Picture Url ${i + 1}`] = javno(m);
     if (r.alt && !m.endsWith(".mp4") && !m.endsWith(".pdf")) v[`Alt text picture ${i + 1}`] = r.alt;
   });
   Object.assign(v, r.dodatno ?? {});
-  (mc[`${r.skupina}/${mesec}`] ??= []).push({ k: r.datum + r.ura, vrstica: MC_STOLPCI.map((k) => celica(v[k])).join(",") });
+  (mc[`${r.skupina}/${mesec}`] ??= []).push({ k: r.datum + r.ura, vrstica: MC_STOLPCI.map((k) => mcCelica(v[k])).join(",") });
 }
 function buffer(mesec, kanal, besedilo, slika, datum, ura) {
   (bf[`${kanal}-${mesec}`] ??= []).push(
@@ -126,6 +111,8 @@ function buffer(mesec, kanal, besedilo, slika, datum, ura) {
 }
 const csv = [];
 const celica = (v) => `"${String(v ?? "").replace(/"/g, '""')}"`;
+// Kot v Metricoolovi predlogi: true/false brez narekovajev, besedilo v narekovajih.
+const mcCelica = (v) => (v === "true" || v === "false" ? v : celica(v));
 function vrstica(r) {
   csv.push(
     [r.datum, r.ura, r.kanal, r.vrsta, r.aplikacija, r.serija, r.naslov, r.datoteke, r.opis]
@@ -179,7 +166,7 @@ for (const mesec of meseci) {
         o.vrsta === "reel"
           ? {
               "Instagram Post Type": "REEL",
-              "Instagram Show Reel On Feed": "TRUE",
+              "Instagram Show Reel On Feed": "true",
               "Facebook Post Type": "REEL",
               "Video Thumbnail Url": javno(path.join(igMapa(o), "naslovnica.jpg")),
             }
@@ -205,8 +192,12 @@ for (const mesec of meseci) {
         mediji: o.vrsta === "reel" ? ttDat.filter((f) => f.endsWith(".mp4")) : ttDat.filter((f) => f.endsWith(".jpg")).sort(),
         dodatno:
           o.vrsta === "reel"
-            ? { "Video Thumbnail Url": javno(path.join(ttMapa(o), "naslovnica.jpg")) }
-            : { "TikTok Title": bezNaslov(o.naslov ?? o.strani[0].naslov).slice(0, 90), "TikTok Photo Cover Index": "0" },
+            ? { "Video Thumbnail Url": javno(path.join(ttMapa(o), "naslovnica.jpg")), "TikTok Post Privacy": "PUBLIC_TO_EVERYONE" }
+            : {
+                "TikTok Title": bezNaslov(o.naslov ?? o.strani[0].naslov).slice(0, 90),
+                "TikTok Photo Cover Index": "0",
+                "TikTok Post Privacy": "PUBLIC_TO_EVERYONE",
+              },
       });
       vrstica({
         ...osnova,
@@ -318,6 +309,7 @@ for (const mesec of meseci) {
       mediji: [relDat],
       alt: o.alt,
       dodatno: {
+        "LinkedIn Type": "POST",
         "First Comment Text": url,
         ...(o.vrsta === "carousel" ? { "Document title": bezNaslov(o.strani[0].naslov).slice(0, 58) } : {}),
       },
@@ -356,18 +348,19 @@ for (const mesec of meseci) {
     );
     ytPlan += `| ${dan(o.datum)} | ${naslov} | \`${video}\` |\n`;
     metricool(mesec, {
-      omrezje: "YouTube",
+      omrezje: "Youtube",
       skupina: "youtube",
       besedilo: opis,
       datum: o.datum,
       ura: "17:00",
       mediji: [video],
       dodatno: {
-        "YouTube Video Title": naslov.slice(0, 100),
-        "YouTube Video Type": "SHORT",
-        "YouTube Video Privacy": "PUBLIC",
-        "YouTube video for kids": "FALSE",
-        "YouTube Notify Subscribers": "TRUE",
+        "Youtube Video Title": naslov.slice(0, 100),
+        "Youtube Type": "SHORT",
+        "Youtube Video Privacy": "PUBLIC",
+        "Youtube video for kids": "false",
+        "Youtube Video Category": "EDUCATION",
+        "Youtube notify subscribers": "true",
         "Video Thumbnail Url": javno(path.join(ttMapa(o), "naslovnica.jpg")),
       },
     });
@@ -485,7 +478,7 @@ for (const [mesec, vrstice] of Object.entries(mc)) {
   for (let i = 0; i < vrstice.length; i += 50)
     fs.writeFileSync(
       path.join(mcMapa, `${mesec}-${i / 50 + 1}.csv`), // mesec = "<skupina>/<YYYY-MM>"
-      "\uFEFF" + MC_STOLPCI.map(celica).join(",") + "\n" + vrstice.slice(i, i + 50).map((v) => v.vrstica).join("\n") + "\n",
+      "\uFEFF" + MC_STOLPCI.join(",") + "\n" + vrstice.slice(i, i + 50).map((v) => v.vrstica).join("\n") + "\n",
     );
 }
 // Zbirne datoteke vseh mesecev za uvoz naenkrat; objave, katerih čas je že mimo, so izpuščene.
@@ -494,7 +487,7 @@ for (const [mesec, vrstice] of Object.entries(mc)) {
   const vseMapa = path.join(mcMapa, "vse");
   fs.rmSync(vseMapa, { recursive: true, force: true });
   fs.mkdirSync(vseMapa, { recursive: true });
-  const glavaMc = MC_STOLPCI.map(celica).join(",");
+  const glavaMc = MC_STOLPCI.join(",");
   const beri = (g) =>
     fs
       .readdirSync(path.join(mcMapa, g))
@@ -505,7 +498,7 @@ for (const [mesec, vrstice] of Object.entries(mc)) {
     vrstice.sort((x, y) => (x[1] + x[2]).localeCompare(y[1] + y[2]));
     fs.writeFileSync(
       path.join(vseMapa, ime),
-      "\uFEFF" + glavaMc + "\n" + vrstice.map((r) => r.map(celica).join(",")).join("\n") + "\n",
+      "\uFEFF" + glavaMc + "\n" + vrstice.map((r) => r.map(mcCelica).join(",")).join("\n") + "\n",
     );
     return vrstice.length;
   };

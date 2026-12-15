@@ -33,7 +33,7 @@ Vsebina je samo marketinško gradivo: nič zasebnega, nobenih podatkov strank.
 
 V mapi `instagram-facebook` gre ista objava hkrati na Instagram in Facebook stran (reel kot reel, carousel kot objava z več slikami). Ostala omrežja imajo svoje vrstice, ker se opis, ura in format razlikujejo. Slike, videi in PDF imajo javne povezave na `cdn.jsdelivr.net/gh/LCurk/optisejv-social@main/…` (jsDelivr, CDN za javne repozitorije na GitHubu, ki vrne pravilno vrsto datoteke; nove datoteke so tam vidne v nekaj minutah do 12 urah). Datoteke morajo biti na veji `main`.
 
-Za vsak primer prenesi Metricoolovo predlogo (**Import CSV** → **Download template**) in primerjaj prvo vrstico z našo. Imena stolpcev so iz Metricoolove pomoči. Če se razlikujejo, popravi seznam `MC_STOLPCI` v `scripts/kanali.mjs` ali povej Claudu.
+Glava in zapis vrednosti (`true`/`false` brez narekovajev) sta enaka Metricoolovi predlogi (Import CSV → Download template), preverjeno decembra 2026. Če Metricool predlogo spremeni, posodobi `MC_STOLPCI` v `scripts/kanali.mjs`.
 
 **Česa Metricool ne naredi namesto tebe:**
 - Reeli in TikTok videi iz objav so **brez zvoka**. Priljubljene glasbe iz Instagrama in TikToka Metricool ne doda, zato jo dodaš v aplikaciji ali pustiš video tih. Predstavitveni videi in podcast imajo glasbo že vgrajeno.
