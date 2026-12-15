@@ -1,0 +1,914 @@
+{
+  "mesec": "Februar 2027",
+  "profil": "@optisejv",
+  "objave": [
+    {
+      "id": "01-cimer-pralnica",
+      "datum": "2027-02-01",
+      "ura": "07:30",
+      "vrsta": "reel",
+      "aplikacija": "cimer",
+      "steber": "Nasvet",
+      "prizori": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "3 pravila",
+          "naslov": "Pralnica v domu brez sporov",
+          "podnaslov": "",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Termini po urah",
+          "besedilo": "Vsak stroj ima svoje termine.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Dnevna omejitev",
+          "besedilo": "Vsak stanovalec ima omejeno število terminov.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Potrditev s kodo QR",
+          "besedilo": "Ob stroju. Brez potrditve se termin po nekaj minutah sprosti.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "zaslon",
+          "slika": "cimer-pralnica",
+          "naslov": "Tako je v Cimru",
+          "besedilo": "Rezervacija termina na telefonu.",
+          "trajanje": 3
+        },
+        {
+          "tip": "konec",
+          "naslov": "Brezplačni kalkulator kvote pralnice",
+          "cta": "Povezava v profilu",
+          "trajanje": 3
+        }
+      ],
+      "zvok": "Igriva, hitra glasba.",
+      "opis": "Pralnica je najpogostejši razlog za spor v študentskem domu 🧺\n\nDeluje s tremi pravili:\n1. vsak stroj ima termine po urah\n2. vsak stanovalec ima dnevno omejitev terminov\n3. prihod potrdiš s kodo QR ob stroju; če ga ne v nekaj minutah, se termin sprosti\n\nKoliko terminov na teden si zasluži vsak? Izračunaj v brezplačnem kalkulatorju kvote pralnice (povezava v profilu).",
+      "kljucniki": [
+        "#optisejv",
+        "#študentskidom",
+        "#študenti",
+        "#pralnica",
+        "#cimer"
+      ],
+      "alt": "Reel s tremi pravili za pralnico v študentskem domu in zaslonom aplikacije Cimer.",
+      "serija": "Nasvet"
+    },
+    {
+      "id": "k4-prazne-blazine",
+      "datum": "2027-02-02",
+      "ura": "19:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "aplikacija": "studio",
+      "steber": "Kratki video",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Pilates in joga studii",
+          "naslov": "Prazne blazine: *4.365 €* na mesec",
+          "podnaslov": "primer: 24 vadb po 10 mest",
+          "trajanje": 1.9
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "70 %",
+          "naslov": "Zasedenost",
+          "besedilo": "Povprečno pride 7 od 10.",
+          "trajanje": 2.3
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "72",
+          "naslov": "Prostih mest na teden",
+          "besedilo": "Pri 14 € na obisk.",
+          "trajanje": 2.3
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "+1.455 €",
+          "naslov": "Na mesec pri 80 %",
+          "besedilo": "Večina studiev cilja 70–85 %.",
+          "trajanje": 2.3
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani si in *preveri svoj urnik*",
+          "pot": "studio/orodja/kalkulator-zasedenosti-urnika",
+          "cta": "Povezava v profilu",
+          "trajanje": 2.8
+        }
+      ],
+      "zvok": "Hiter, ritmičen zvok, ki je trenutno priljubljen.",
+      "opis": "Koliko te stanejo prazne blazine? 🧘\n\nPrimer: 24 vadb na teden po 10 mest, povprečno pride 7. To je 70 % zasedenosti in 72 prostih mest na teden. Pri 14 € na obisk ostane na mesec neizkoriščenih okoli 4.365 €. Pri 80 % bi bilo okoli 1.455 € več.\n\n🔖 Shrani si in izračunaj za svoj studio (štej prihode, ne rezervacij).\n\nKoliko imaš ti zasedenost? 👇\n\nKalkulator: portal.optisejv.si/studio/orodja/kalkulator-zasedenosti-urnika",
+      "kljucniki": [
+        "#optisejv",
+        "#pilatesslovenija",
+        "#jogaslovenija",
+        "#vodenjestudia",
+        "#pilates"
+      ],
+      "alt": "Kratek video z izračunom neizkoriščenih mest v studiu.",
+      "serija": "60 sekund"
+    },
+    {
+      "id": "02-studio-zadrzevanje",
+      "datum": "2027-02-03",
+      "ura": "07:30",
+      "vrsta": "carousel",
+      "aplikacija": "studio",
+      "steber": "Nasvet",
+      "strani": [
+        {
+          "tip": "foto-kartica",
+          "foto": "instruktorica-stranka",
+          "naslov": "Stranka redko odide nenadoma",
+          "besedilo": "Znaki se pokažejo tedne prej.",
+          "nadnaslov": "Za studie"
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Opozorilni znaki",
+          "tocke": [
+            "hodi redkeje",
+            "ne podaljša paketa",
+            "pogosto odpoveduje"
+          ]
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Kaj pomaga",
+          "tocke": [
+            "Stalni termin.",
+            "Opomnik pred iztekom paketa.",
+            "Osebni stik inštruktorja.",
+            "Jasen cilj vadbe."
+          ]
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "2 tedna",
+          "naslov": "Pravilo za klic",
+          "besedilo": "Stranko, ki je ni bilo dva tedna, pokličite."
+        },
+        {
+          "tip": "zaslon",
+          "slika": "studio-pregled",
+          "naslov": "V Studiu",
+          "besedilo": "Paketi, obiski in prisotnost vsake stranke na enem mestu.",
+          "aplikacija": "studio"
+        },
+        {
+          "tip": "konec",
+          "naslov": "Preizkusi demo",
+          "cta": "studio.optisejv.si"
+        }
+      ],
+      "opis": "Februar je mesec, ko januarske stranke tiho odnehajo 📉\n\nZnaki so vidni prej: stranka hodi redkeje, ne podaljša paketa ali pogosto odpoveduje.\n\nOdhode najbolj zmanjšajo stalni termin, opomnik pred iztekom paketa, osebni stik inštruktorja in jasen cilj vadbe. Stranko, ki je ni bilo dva tedna, pokličite.\n\nCel vodnik je na portalu, povezava v profilu.",
+      "kljucniki": [
+        "#optisejv",
+        "#pilatesslovenija",
+        "#jogaslovenija",
+        "#vodenjestudia",
+        "#zvestoba"
+      ],
+      "alt": "Inštruktorica se pogovarja s stranko; znaki, da stranka odhaja, in kaj pomaga.",
+      "serija": "Nasvet"
+    },
+    {
+      "id": "03-freelancer-dodatne-zahteve",
+      "datum": "2027-02-05",
+      "ura": "07:30",
+      "vrsta": "carousel",
+      "aplikacija": "freelancer",
+      "steber": "Nasvet",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Freelancer",
+          "naslov": "»Samo še to malenkost …«",
+          "podnaslov": "Kako ostati prijazen in plačan"
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Težava ni zahteva",
+          "tocke": [
+            "Dodatne zahteve so naravne.",
+            "Težava je delo brez dogovora."
+          ]
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Obseg zapiši v ponudbo",
+          "besedilo": "Brez tega se ni s čim primerjati."
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Novo zahtevo ovrednoti",
+          "besedilo": "Preden začneš, ne potem."
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Stranki ponudi izbiro",
+          "tocke": [
+            "dodatek za ceno",
+            "zamenjavo za drug del",
+            "prestavitev v naslednjo fazo"
+          ]
+        },
+        {
+          "tip": "konec",
+          "naslov": "Generator povzetka pogovora: dogovor črno na belem",
+          "cta": "Povezava v profilu"
+        }
+      ],
+      "opis": "»Samo še to malenkost …« 🙃\n\nDodatne zahteve so naravne, problem nastane, ko jih opraviš brez dogovora.\n\n1. obseg zapiši v ponudbo\n2. vsako novo zahtevo primerjaj z njim in jo ovrednoti, preden začneš\n3. stranki ponudi izbiro: dodatek za ceno, zamenjavo za drug del ali prestavitev v naslednjo fazo\n\nTako ostaneš prijazen in plačan. Oznaci kolega, ki to potrebuje 👇",
+      "kljucniki": [
+        "#optisejv",
+        "#freelancer",
+        "#samostojnipodjetnik",
+        "#stranke",
+        "#sp"
+      ],
+      "alt": "Carousel o dodatnih zahtevah strank in treh možnostih, ki jih ponudiš.",
+      "serija": "Nasvet"
+    },
+    {
+      "id": "04-kulturni-praznik",
+      "datum": "2027-02-08",
+      "ura": "10:00",
+      "vrsta": "slika",
+      "aplikacija": "optisejv",
+      "steber": "Znamka",
+      "strani": [
+        {
+          "tip": "foto",
+          "foto": "preseren-ljubljana",
+          "naslov": "Vse naše aplikacije govorijo slovensko.",
+          "besedilo": "Lep slovenski kulturni praznik.",
+          "nadnaslov": "",
+          "velik": true
+        }
+      ],
+      "opis": "Lep slovenski kulturni praznik 📖\n\nVse naše aplikacije, vodniki in članki so v slovenščini. Ne kot prevod, ampak napisani za slovenske poklice, z izrazi, ki jih uporabljate vsak dan.\n\nKatero slovensko besedo bi rad videl namesto angleške v aplikacijah, ki jih uporabljaš? 👇",
+      "kljucniki": [
+        "#optisejv",
+        "#prešernovdan",
+        "#kulturnipraznik",
+        "#slovenščina",
+        "#ljubljana"
+      ],
+      "alt": "Prešernov spomenik v Ljubljani in voščilo za slovenski kulturni praznik.",
+      "serija": "Praznik",
+      "fiksno": true
+    },
+    {
+      "id": "k5-stirje-stavki",
+      "datum": "2027-02-09",
+      "ura": "19:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "aplikacija": "midva",
+      "steber": "Kratki video",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Za pare",
+          "naslov": "Shrani si za *naslednji prepir*",
+          "podnaslov": "4 stavki, da se partner počuti slišanega",
+          "trajanje": 1.9
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "»Slišim, da …«",
+          "odgovor": "Pokaže, da si poslušal.",
+          "trajanje": 2.1
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "»Ali sem prav razumel?«",
+          "odgovor": "Da možnost popravka.",
+          "trajanje": 2.1
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "»Razumem, da si se počutil …«",
+          "odgovor": "Prizna občutek.",
+          "trajanje": 2.1
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "»Kaj bi ti zdaj pomagalo?«",
+          "odgovor": "Odpre pot k rešitvi.",
+          "trajanje": 2.1
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Pošlji *partnerju* 💬",
+          "besedilo": "Svoje povej šele, ko partner reče »ja, to je to«.",
+          "cta": "midva.optisejv.si",
+          "trajanje": 2.8
+        }
+      ],
+      "zvok": "Mehka, topla glasba.",
+      "opis": "Shrani si za naslednji prepir 💬\n\n1. »Slišim, da …«\n2. »Ali sem prav razumel?«\n3. »Razumem, da si se počutil …«\n4. »Kaj bi ti zdaj pomagalo?«\n\nRazumeti ne pomeni strinjati se. Svoje povej šele, ko partner reče »ja, to je to«.\n\nPošlji osebi, s katero bi to rad preizkusil 👇\n\nTo ni terapija. Če si v stiski, pokliči 116 123.",
+      "kljucniki": [
+        "#optisejv",
+        "#par",
+        "#odnosi",
+        "#komunikacija",
+        "#valentinovo"
+      ],
+      "alt": "Kratek video s štirimi stavki za poslušanje partnerja.",
+      "serija": "60 sekund"
+    },
+    {
+      "id": "05-midva-premor",
+      "datum": "2027-02-10",
+      "ura": "07:30",
+      "vrsta": "reel",
+      "aplikacija": "midva",
+      "steber": "Nasvet",
+      "prizori": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Za pare",
+          "naslov": "Prepir uhaja iz rok?",
+          "podnaslov": "Premor, ki deluje",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Napovej ga",
+          "besedilo": "Ko eden ne more več poslušati.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Povej razlog in čas",
+          "besedilo": "»Potrebujem 30 minut, potem nadaljujeva.«",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Umiri se",
+          "besedilo": "Ne pripravljaj argumentov.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "korak",
+          "stevilka": "4",
+          "naslov": "Vrni se ob dogovorjenem času",
+          "besedilo": "Tudi če samo dogovorita nov čas.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "konec",
+          "naslov": "Brezplačni časovnik premora",
+          "cta": "Povezava v profilu",
+          "trajanje": 3
+        }
+      ],
+      "zvok": "Nežna klavirska glasba.",
+      "opis": "Premor v prepiru ni beg. Je dogovor ⏸️\n\nVzemi ga, ko eden od vaju ne more več poslušati, ker so čustva previsoka. Napovej ga z razlogom in časom vrnitve: »potrebujem 30 minut, potem nadaljujeva«.\n\nMed premorom se umiri, ne pripravljaj argumentov. In se vrni ob dogovorjenem času.\n\nShrani za težke dni 🤍",
+      "kljucniki": [
+        "#optisejv",
+        "#odnosi",
+        "#par",
+        "#komunikacija",
+        "#valentinovo"
+      ],
+      "alt": "Reel s štirimi koraki za premor v prepiru.",
+      "serija": "Nasvet"
+    },
+    {
+      "id": "06-ritem-valentinovo",
+      "datum": "2027-02-12",
+      "ura": "18:00",
+      "vrsta": "carousel",
+      "aplikacija": "ritem",
+      "steber": "Nasvet",
+      "strani": [
+        {
+          "tip": "foto-kartica",
+          "foto": "par-kuhanje",
+          "naslov": "Letos za valentinovo: en dogovor, ki res drži",
+          "besedilo": "",
+          "nadnaslov": "Za pare"
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Dogovor zdrži, ko je",
+          "tocke": [
+            "konkreten",
+            "ima pogostost",
+            "ima merilo »deluje, ko«",
+            "ga potrdita oba"
+          ]
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Primer",
+          "tocke": [
+            "»Vsak četrtek kuhava skupaj.«",
+            "Deluje, ko: vsaj trikrat na mesec."
+          ]
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Kdo opominja?",
+          "tocke": [
+            "Koledar, ne partner.",
+            "Enkrat na mesec skupaj odločita: ohraniva, spremeniva ali opustiva."
+          ]
+        },
+        {
+          "tip": "konec",
+          "naslov": "Brezplačni generator dogovora",
+          "cta": "Povezava v profilu"
+        }
+      ],
+      "opis": "Rože ovenijo, dober dogovor ostane 💐\n\nDogovor v paru zdrži, ko je konkreten, ima pogostost, merilo »deluje, ko« in ga potrdita oba.\n\nPrimer: »Vsak četrtek kuhava skupaj. Deluje, ko je to vsaj trikrat na mesec.«\n\nOpominja koledar, ne partner. Enkrat na mesec skupaj odločita, ali ga ohranita, spremenita ali opustita.\n\nKaj bi bil vajin dogovor? 👇",
+      "kljucniki": [
+        "#optisejv",
+        "#valentinovo",
+        "#par",
+        "#odnosi",
+        "#ljubezen"
+      ],
+      "alt": "Par skupaj kuha; štiri lastnosti dogovora, ki zdrži.",
+      "serija": "Praznik",
+      "fiksno": true
+    },
+    {
+      "id": "p-midva",
+      "datum": "2027-02-14",
+      "ura": "12:00",
+      "vrsta": "reel",
+      "video": "midva",
+      "aplikacija": "midva",
+      "steber": "Predstavitev aplikacije",
+      "naslov": "Midva za valentinovo",
+      "opis": "Vesel valentinov 💛\n\nNajlepše darilo je pogovor, po katerem se oba počutita slišana. Midva je vajin skupni prostor za dogodke, ki vaju zbodejo, in dogovore, ki jih rešujeta skupaj.\n\nZa par brezplačno. Povezava v profilu 👆",
+      "kljucniki": [
+        "#optisejv",
+        "#valentinovo",
+        "#par",
+        "#odnosi"
+      ],
+      "alt": "Video s posnetki zaslonov aplikacije Midva ob valentinovem.",
+      "serija": "Praznik",
+      "fiksno": true
+    },
+    {
+      "id": "07-satje-zapis-pregleda",
+      "datum": "2027-02-15",
+      "ura": "07:30",
+      "vrsta": "carousel",
+      "aplikacija": "satje",
+      "steber": "Nasvet",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Čebelarji",
+          "naslov": "Prvi pomladni pregled se bliža",
+          "podnaslov": "Pripravi zapis zdaj"
+        },
+        {
+          "tip": "seznam",
+          "naslov": "7 polj za vsak pregled",
+          "tocke": [
+            "datum",
+            "moč družine",
+            "matica ali sveža zalega",
+            "zaloga hrane",
+            "mirnost",
+            "znaki rojenja ali bolezni",
+            "kaj si naredil"
+          ]
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Zakaj vedno ista polja",
+          "tocke": [
+            "Primerjaš preglede in družine.",
+            "Pravočasno odločiš o rojenju, krmljenju in zdravljenju."
+          ]
+        },
+        {
+          "tip": "zaslon",
+          "slika": "satje-zaslon",
+          "naslov": "V Satju",
+          "besedilo": "Zapis ob panju, tudi brez papirja.",
+          "aplikacija": "satje"
+        },
+        {
+          "tip": "konec",
+          "naslov": "Preizkusi Satje",
+          "cta": "satje.optisejv.si"
+        }
+      ],
+      "opis": "Prvi pomladni pregled bo hitro tu 🐝\n\nPripravi si zapis z vedno istimi polji: datum, moč družine, matica ali sveža zalega, zaloga hrane, mirnost, znaki rojenja ali bolezni ter kaj si naredil.\n\nEnak zapis omogoči primerjavo med pregledi in družinami ter pravočasne odločitve. Satje ga ima pripravljenega za vsak panj.",
+      "kljucniki": [
+        "#optisejv",
+        "#čebelarstvo",
+        "#čebelar",
+        "#čebele",
+        "#pomlad"
+      ],
+      "alt": "Carousel s sedmimi polji zapisa pregleda panja.",
+      "serija": "Nasvet"
+    },
+    {
+      "id": "08-zidar-dnevnik",
+      "datum": "2027-02-17",
+      "ura": "07:30",
+      "vrsta": "carousel",
+      "aplikacija": "zidar",
+      "steber": "Nasvet",
+      "strani": [
+        {
+          "tip": "foto-kartica",
+          "foto": "vodja-gradbisca",
+          "naslov": "Kaj mora biti v dnevnem zapisu gradbenega dnevnika?",
+          "besedilo": "",
+          "nadnaslov": "Gradbinci"
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Vsak dan",
+          "tocke": [
+            "datum in vreme",
+            "delovna sila po poklicih",
+            "stroji",
+            "opravljena dela po postavkah s količinami",
+            "ovire in zastoji",
+            "navodila nadzornika",
+            "fotografije"
+          ]
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Pravilo",
+          "tocke": [
+            "Zapis naredi isti dan, na gradbišču.",
+            "Nadzornik ga potrdi ali vrne s pripombo."
+          ]
+        },
+        {
+          "tip": "zaslon",
+          "slika": "zidar-zaslon",
+          "naslov": "V Zidarju",
+          "besedilo": "Dnevnik, postavke in situacije na enem mestu.",
+          "aplikacija": "zidar"
+        },
+        {
+          "tip": "konec",
+          "naslov": "Preizkusi Zidar",
+          "cta": "zidar.optisejv.si"
+        }
+      ],
+      "opis": "Gradbeni dnevnik, ki ga pišeš v petek za cel teden, ne pomaga nikomur 🏗️\n\nDnevni zapis ima: datum, vreme, delovno silo po poklicih, stroje, opravljena dela po postavkah s količinami, ovire in zastoje, navodila nadzornika in fotografije.\n\nZapiši ga isti dan, na gradbišču. Nadzornik ga potrdi ali vrne s pripombo.",
+      "kljucniki": [
+        "#optisejv",
+        "#gradbeništvo",
+        "#gradbenidnevnik",
+        "#gradbinci",
+        "#gradbišče"
+      ],
+      "alt": "Vodja gradbišča s tablico in kaj vsebuje dnevni zapis gradbenega dnevnika.",
+      "serija": "Nasvet"
+    },
+    {
+      "id": "p-studio",
+      "datum": "2027-02-18",
+      "ura": "12:00",
+      "vrsta": "reel",
+      "video": "studio",
+      "aplikacija": "studio",
+      "steber": "Predstavitev aplikacije",
+      "naslov": "Studio v 13 sekundah",
+      "opis": "Urnik, rezervacije in paketi na enem mestu 🧘\n\nZjutraj vidiš današnje vadbe in zasedenost, stranke same rezervirajo na telefonu in vidijo, do kdaj lahko brezplačno odpovejo.\n\nPreizkusi brez prijave. Povezava v profilu 👆",
+      "kljucniki": [
+        "#optisejv",
+        "#pilatesstudio",
+        "#jogastudio",
+        "#rezervacije"
+      ],
+      "alt": "Video s posnetki zaslonov aplikacije Studio: pregled, urnik in rezervacije na telefonu.",
+      "serija": "Orodje tedna"
+    },
+    {
+      "id": "09-velika-planina-demo",
+      "datum": "2027-02-19",
+      "ura": "18:00",
+      "vrsta": "carousel",
+      "aplikacija": "optisejv",
+      "steber": "Znamka",
+      "strani": [
+        {
+          "tip": "foto",
+          "foto": "velika-planina",
+          "naslov": "Preizkusi, preden se odločiš",
+          "besedilo": "Vsaka aplikacija ima demo brez prijave.",
+          "nadnaslov": "OptiSejv",
+          "velik": true
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Kako deluje demo",
+          "tocke": [
+            "Odpreš ga brez e-pošte in gesla.",
+            "Podatki so izmišljeni.",
+            "Klikaš, kolikor želiš."
+          ]
+        },
+        {
+          "tip": "konec",
+          "naslov": "Izberi aplikacijo in klikni »Odpri demo«",
+          "cta": "portal.optisejv.si"
+        }
+      ],
+      "opis": "Nič registracije, nič kartice, nič e-pošte 🏔️\n\nVsaka aplikacija OptiSejv ima demo z izmišljenimi podatki. Odpreš ga, klikaš in vidiš, ali je za tvoj poklic.\n\nportal.optisejv.si → izberi aplikacijo → Odpri demo.",
+      "kljucniki": [
+        "#optisejv",
+        "#velikaplanina",
+        "#slovenija",
+        "#ifeelslovenia",
+        "#demo"
+      ],
+      "alt": "Pastirske koče na Veliki planini in besedilo o demu brez prijave.",
+      "serija": "Iz Slovenije"
+    },
+    {
+      "id": "10-studio-veljavnost-paketa",
+      "datum": "2027-02-22",
+      "ura": "07:30",
+      "vrsta": "reel",
+      "aplikacija": "studio",
+      "steber": "Nasvet",
+      "prizori": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Studio",
+          "naslov": "Bo stranka paket porabila pravočasno?",
+          "podnaslov": "Primer: karta za 10 obiskov, 12 tednov",
+          "trajanje": 3
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "4",
+          "naslov": "Porabljeni obiski",
+          "besedilo": "Po 5 tednih.",
+          "korak": "1",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "6",
+          "naslov": "Ostane obiskov",
+          "besedilo": "Ostane še 7 tednov.",
+          "korak": "2",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "0,86",
+          "naslov": "Obiskov na teden",
+          "besedilo": "Da porabi paket. Realno.",
+          "korak": "3",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Kdaj ukrepati",
+          "tocke": [
+            "Ko bi morala priti več kot trikrat na teden.",
+            "Takrat ji predlagaj podaljšanje."
+          ],
+          "trajanje": 2.6
+        },
+        {
+          "tip": "konec",
+          "naslov": "Brezplačni kalkulator veljavnosti paketa",
+          "cta": "Povezava v profilu",
+          "trajanje": 3
+        }
+      ],
+      "zvok": "Lahkotna glasba z utripom.",
+      "opis": "Stranka ima kartico za 10 obiskov, veljavno 12 tednov. Po 5 tednih je porabila 4 obiske 🤔\n\nOstane ji 6 obiskov in 7 tednov, torej 0,86 obiska na teden. Realno.\n\nČe bi morala priti več kot trikrat na teden, ji predlagaj podaljšanje, preden paket poteče. Stranka bo hvaležna, ti pa je ne izgubiš.\n\nKalkulator veljavnosti paketa je brezplačen (povezava v profilu).",
+      "kljucniki": [
+        "#optisejv",
+        "#pilatesslovenija",
+        "#jogaslovenija",
+        "#paketi",
+        "#vodenjestudia"
+      ],
+      "alt": "Reel z izračunom, ali bo stranka porabila paket obiskov pred iztekom.",
+      "serija": "Nasvet"
+    },
+    {
+      "id": "k6-dopust-za-dva",
+      "datum": "2027-02-23",
+      "ura": "19:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "aplikacija": "ritem",
+      "steber": "Kratki video",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Za pare",
+          "naslov": "Dopust za dva brez dolga: *46 € na teden*",
+          "trajanje": 1.9
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "2.400 €",
+          "naslov": "Skupni cilj",
+          "besedilo": "Teden na morju za dva.",
+          "trajanje": 2.3
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "600 €",
+          "naslov": "Že prihranjeno",
+          "besedilo": "Ostane 1.800 €.",
+          "trajanje": 2.3
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "200 € / mesec",
+          "naslov": "V 9 mesecih",
+          "besedilo": "100 € na osebo.",
+          "trajanje": 2.3
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani si in *vpišita svoj cilj*",
+          "pot": "ritem/orodja/kalkulator-varcevalnega-cilja",
+          "cta": "Povezava v profilu",
+          "trajanje": 2.8
+        }
+      ],
+      "zvok": "Vesela poletna glasba.",
+      "opis": "Dopust za dva brez dolga 🏖️\n\nCilj 2.400 €, prihranjeno 600 €, rok 9 mesecev:\n→ 200 € na mesec skupaj\n→ 100 € na osebo\n→ približno 46 € na teden\n\nNastavita trajni nalog na dan plače in enkrat na mesec preverita, kje sta.\n\n🔖 Shrani in označi osebo, s katero greš na dopust 👇\n\nKalkulator varčevalnega cilja: portal.optisejv.si/ritem/orodja/kalkulator-varcevalnega-cilja",
+      "kljucniki": [
+        "#optisejv",
+        "#par",
+        "#varčevanje",
+        "#dopust",
+        "#financevparu"
+      ],
+      "alt": "Kratek video z izračunom varčevanja za dopust v paru.",
+      "serija": "60 sekund"
+    },
+    {
+      "id": "11-torta-cena",
+      "datum": "2027-02-24",
+      "ura": "12:00",
+      "vrsta": "carousel",
+      "aplikacija": "torta",
+      "steber": "Predstavitev aplikacije",
+      "strani": [
+        {
+          "tip": "foto-kartica",
+          "foto": "slascicarka",
+          "naslov": "Koliko te res stane ena torta?",
+          "besedilo": "Od recepta do cene brez ročnega računanja.",
+          "nadnaslov": "Arhitekt torte"
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Brez Excela",
+          "tocke": [
+            "Torta iz plasti se sama preračuna za izbrani pekač.",
+            "Cena in food cost sta vidna, ko sestavljaš torto."
+          ]
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Surovine",
+          "tocke": [
+            "S cenami na enem mestu.",
+            "Uvoziš jih lahko tudi iz Excela."
+          ]
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Za koga",
+          "tocke": [
+            "Slaščičarne.",
+            "Domače peke po naročilu.",
+            "Peke z več recepti."
+          ]
+        },
+        {
+          "tip": "konec",
+          "naslov": "Preizkusi Arhitekta torte",
+          "cta": "torta.optisejv.si"
+        }
+      ],
+      "opis": "Torta za 12 oseb v drugem pekaču. Koliko moke, koliko masla in koliko jo zaračunati? 🎂\n\nArhitekt torte sestavi torto iz plasti in jo sam preračuna za izbrani pekač. Cena in food cost sta vidna, ko torto sestavljaš, surovine s cenami pa so na enem mestu, tudi uvožene iz Excela.\n\nZa slaščičarne in domače peke po naročilu. Povezava v profilu.",
+      "kljucniki": [
+        "#optisejv",
+        "#torte",
+        "#slaščičarna",
+        "#peka",
+        "#torteponaročilu"
+      ],
+      "alt": "Slaščičarka okrašuje torto; predstavitev aplikacije Arhitekt torte.",
+      "serija": "Orodje tedna"
+    },
+    {
+      "id": "12-kako-izberemo",
+      "datum": "2027-02-26",
+      "ura": "18:00",
+      "vrsta": "carousel",
+      "aplikacija": "optisejv",
+      "steber": "Zgodbe",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Za zaodrjem",
+          "naslov": "Kako izberemo, katero aplikacijo izdelamo naslednjo?",
+          "podnaslov": ""
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Poklic z veliko administracije",
+          "besedilo": "In brez orodja v slovenščini."
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Prvi uporabniki",
+          "besedilo": "Orodje gradimo skupaj z ljudmi iz poklica."
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Resnično delo",
+          "besedilo": "Preizkusimo ga na pravem delu, ne v predstavitvi."
+        },
+        {
+          "tip": "konec",
+          "naslov": "Kateri poklic naj bo naslednji?",
+          "cta": "Napiši v komentar"
+        }
+      ],
+      "opis": "Kako nastane nova aplikacija OptiSejv? 🛠️\n\nIzberemo poklic, ki ima veliko administracije in nima orodja v slovenščini. Orodje gradimo skupaj s prvimi uporabniki iz tega poklica in ga preizkusimo na resničnem delu.\n\nTvoj poklic potrebuje svoje orodje? Napiši ga v komentar. Najbolj zanimive predloge preverimo z vami 👇",
+      "kljucniki": [
+        "#optisejv",
+        "#zazaodrjem",
+        "#startup",
+        "#slovenskopodjetje",
+        "#razvoj"
+      ],
+      "alt": "Carousel o tem, kako OptiSejv izbere poklic za novo aplikacijo.",
+      "serija": "Iz Slovenije"
+    }
+  ],
+  "zgodbe": [
+    {
+      "id": "z01-kulturni",
+      "datum": "2027-02-08",
+      "naslov": "Kulturni praznik",
+      "besedilo": "Najljubši slovenski verz?",
+      "nalepka": "Polje za vprašanje",
+      "aplikacija": "optisejv"
+    },
+    {
+      "id": "z02-valentinovo",
+      "datum": "2027-02-14",
+      "naslov": "Valentinovo",
+      "besedilo": "Kdo pri vas pospravi kuhinjo?",
+      "nalepka": "Anketa: Jaz · Partner · Kdor jo umaže",
+      "aplikacija": "ritem"
+    },
+    {
+      "id": "z03-torta",
+      "datum": "2027-02-23",
+      "naslov": "Za slaščičarje",
+      "besedilo": "Ceno torte izračunaš …",
+      "nalepka": "Kviz: Na oko · V Excelu · Na papirju",
+      "aplikacija": "torta"
+    }
+  ]
+}

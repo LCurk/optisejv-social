@@ -1,0 +1,1077 @@
+{
+  "mesec": "April 2027",
+  "profil": "@optisejv",
+  "objave": [
+    {
+      "id": "01-prvi-april",
+      "datum": "2027-04-01",
+      "ura": "18:00",
+      "vrsta": "reel",
+      "aplikacija": "optisejv",
+      "steber": "Znamka",
+      "prizori": [
+        {
+          "tip": "foto",
+          "foto": "ljubljana-grad",
+          "nadnaslov": "1. april",
+          "naslov": "To ni šala",
+          "besedilo": "Aplikacijo preizkusiš brez registracije.",
+          "velik": true,
+          "trajanje": 3.2
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Demo brez prijave",
+          "tocke": [
+            "Brez e-pošte in gesla.",
+            "Z izmišljenimi podatki.",
+            "Klikaš, kolikor želiš."
+          ],
+          "trajanje": 3.4
+        },
+        {
+          "tip": "zaslon",
+          "slika": "studio-zaslon",
+          "aplikacija": "studio",
+          "naslov": "Za studie",
+          "besedilo": "Urnik, rezervacije in paketi.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "zaslon",
+          "slika": "zidar-zaslon",
+          "aplikacija": "zidar",
+          "naslov": "Za gradbince",
+          "besedilo": "Dnevnik, situacije in marža.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "zaslon",
+          "slika": "satje-zaslon",
+          "aplikacija": "satje",
+          "naslov": "Za čebelarje",
+          "besedilo": "Pregledi, zdravljenja in serije.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "konec",
+          "naslov": "Izberi aplikacijo in klikni »Odpri demo«",
+          "cta": "portal.optisejv.si",
+          "trajanje": 3.2
+        }
+      ],
+      "zvok": "Igriva, lahkotna glasba.",
+      "opis": "Prvoaprilska novica, ki ni šala 😄\n\nVsako aplikacijo OptiSejv lahko preizkusiš brez registracije: brez e-pošte, brez gesla, z izmišljenimi podatki. Klikaš, kolikor želiš, in vidiš, ali je za tvoj poklic.\n\nportal.optisejv.si → izberi aplikacijo → Odpri demo.",
+      "kljucniki": [
+        "#optisejv",
+        "#prviapril",
+        "#ljubljana",
+        "#slovenija",
+        "#malipodjetniki"
+      ],
+      "alt": "Ljubljanski grad in zasloni aplikacij OptiSejv z demom brez prijave.",
+      "serija": "Praznik",
+      "fiksno": true
+    },
+    {
+      "id": "03-studio-odpoved",
+      "datum": "2027-04-05",
+      "ura": "07:30",
+      "vrsta": "carousel",
+      "aplikacija": "studio",
+      "steber": "Nasvet",
+      "strani": [
+        {
+          "tip": "foto-kartica",
+          "foto": "studio-instruktorica",
+          "nadnaslov": "Za studie",
+          "naslov": "Do kdaj je odpoved vadbe brezplačna?",
+          "besedilo": "Pravila, ki jih stranke razumejo"
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2–4 h",
+          "naslov": "Majhne skupine",
+          "besedilo": "Veliko čakajočih, stranke iz bližine."
+        },
+        {
+          "tip": "korak",
+          "stevilka": "12 h",
+          "naslov": "Večina skupinskih vadb",
+          "besedilo": "Pri jutranjih vadbah to pomeni prejšnji večer."
+        },
+        {
+          "tip": "korak",
+          "stevilka": "24 h",
+          "naslov": "Vadbe na napravah",
+          "besedilo": "In vadbe z omejenim številom mest."
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Pozno ali sploh ne?",
+          "tocke": [
+            "Pozna odpoved: obisk se porabi s paketa.",
+            "Neprihod: enako, ob ponavljanju omejiš rezervacije."
+          ]
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Čakalna lista",
+          "tocke": [
+            "Sproščeno mesto dobi prvi na listi.",
+            "Dobi obvestilo, brez tvojega klicanja."
+          ]
+        },
+        {
+          "tip": "konec",
+          "naslov": "Studio: rezervacije s pravili in čakalno listo",
+          "cta": "studio.optisejv.si"
+        }
+      ],
+      "opis": "Do kdaj naj bo odpoved vadbe brezplačna? 🧘\n\nRok določi glede na to, kako hitro lahko mesto zapolniš:\n• 2 do 4 ure: majhne skupine z veliko čakajočimi\n• 12 ur: večina skupinskih vadb\n• 24 ur: vadbe na napravah in z omejenim številom mest\n\nPozna odpoved in neprihod porabita obisk s paketa. Ko nekdo odpove, mesto dobi prvi na čakalni listi in o tem dobi obvestilo.\n\nPravila zapiši na spletni strani in ob vsaki rezervaciji.",
+      "kljucniki": [
+        "#optisejv",
+        "#pilatesslovenija",
+        "#jogaslovenija",
+        "#vodenjestudia",
+        "#rezervacije"
+      ],
+      "alt": "Roki za brezplačno odpoved vadbe in čakalna lista.",
+      "serija": "Nasvet"
+    },
+    {
+      "id": "k10-opomnik",
+      "datum": "2027-04-06",
+      "ura": "19:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "aplikacija": "freelancer",
+      "steber": "Kratki video",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Stranka ne plača?",
+          "naslov": "Pošlji *ta* opomnik",
+          "podnaslov": "dan po roku, ne čez mesec",
+          "trajanje": 1.9
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Vzorec",
+          "tocke": [
+            "»Račun 2026-014 je zapadel 10. 11.",
+            "Če ste ga že plačali, sporočilo prezrite.",
+            "Sicer prosim za plačilo do 17. 11.«"
+          ],
+          "trajanje": 3.4
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Nato",
+          "tocke": [
+            "teden po roku: opomin z novim rokom",
+            "po novem roku: ustavitev dela"
+          ],
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani si *vzorec*",
+          "besedilo": "Freelancer: od ponudbe do plačila.",
+          "cta": "freelancer.optisejv.si",
+          "trajanje": 2.8
+        }
+      ],
+      "zvok": "Hiter, ritmičen zvok, ki je trenutno priljubljen.",
+      "opis": "Stranka ne plača? Pošlji ta opomnik dan po roku, ne čez mesec 📩\n\n»Pozdravljeni, račun 2026-014 za oblikovanje spletne strani je zapadel 10. 11. Če ste ga že plačali, se zahvaljujem in sporočilo prezrite. Sicer vas prosim za plačilo do 17. 11. Lep pozdrav«\n\nNato: teden po roku opomin z novim rokom, po novem roku ustavitev dela.\n\n🔖 Shrani si vzorec in ga prilagodi.",
+      "kljucniki": [
+        "#optisejv",
+        "#freelancer",
+        "#sp",
+        "#neplačaniračuni",
+        "#plačila"
+      ],
+      "alt": "Kratek video z vzorcem opomnika za neplačan račun.",
+      "serija": "60 sekund"
+    },
+    {
+      "id": "02-zidar-beton",
+      "datum": "2027-04-07",
+      "ura": "12:00",
+      "vrsta": "reel",
+      "aplikacija": "zidar",
+      "steber": "Brezplačna orodja",
+      "prizori": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Gradbinci",
+          "naslov": "Koliko kubikov betona naročiti?",
+          "podnaslov": "Plošča 8 × 6 m, debela 15 cm",
+          "trajanje": 3
+        },
+        {
+          "tip": "stevilka",
+          "korak": "1",
+          "stevilka": "7,2 m³",
+          "naslov": "Neto prostornina",
+          "besedilo": "8 × 6 × 0,15 m",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "stevilka",
+          "korak": "2",
+          "stevilka": "7,56 m³",
+          "naslov": "Z rezervo 5 %",
+          "besedilo": "Za neravno podlago in izgube pri črpanju.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "stevilka",
+          "korak": "3",
+          "stevilka": "2 vožnji",
+          "naslov": "Mešalec s 7 m³",
+          "besedilo": "Zaokroži navzgor.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "stevilka",
+          "korak": "4",
+          "stevilka": "≈ 832 €",
+          "naslov": "Pri 110 € za kubik",
+          "besedilo": "Cena tvoje betonarne.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "orodje",
+          "nadnaslov": "Brezplačno orodje",
+          "naslov": "Kalkulator betona",
+          "besedilo": "Izračun poteka v brskalniku, podatki se ne shranijo.",
+          "pot": "zidar/orodja/kalkulator-betona",
+          "trajanje": 3.2
+        }
+      ],
+      "zvok": "Odločna, ritmična glasba.",
+      "opis": "Sezona betoniranja se začenja 🏗️\n\nPremalo betona ustavi delo, preveč ga ostane v mešalcu. Primer za ploščo 8 × 6 m, debelo 15 cm:\n1. neto 7,2 m³\n2. z rezervo 5 % 7,56 m³\n3. mešalec s 7 m³ → 2 vožnji\n4. pri 110 €/m³ okoli 832 €\n\nRezerva: pri ravni podlagi in opaži 3 do 5 %, pri neravni podlagi ali črpanju do 10 %. Brezplačni kalkulator betona je v povezavi v profilu.",
+      "kljucniki": [
+        "#optisejv",
+        "#gradbeništvo",
+        "#beton",
+        "#gradbinci",
+        "#gradbišče"
+      ],
+      "alt": "Reel z izračunom količine betona za ploščo.",
+      "serija": "Orodje tedna"
+    },
+    {
+      "id": "p-zidar",
+      "datum": "2027-04-08",
+      "ura": "12:00",
+      "vrsta": "reel",
+      "video": "zidar",
+      "aplikacija": "zidar",
+      "steber": "Predstavitev aplikacije",
+      "naslov": "Zidar v 10 sekundah",
+      "opis": "Od gradbišča do situacije brez papirja 🏗️\n\nV Zidarju pišeš dnevnik in postavke s količinami, potrjene količine pa gredo naravnost v osnutek naslednje situacije.\n\nPreizkusi brez prijave. Povezava v profilu 👆",
+      "kljucniki": [
+        "#optisejv",
+        "#gradbeništvo",
+        "#gradbišče",
+        "#situacija"
+      ],
+      "alt": "Video s posnetki zaslonov aplikacije Zidar: projekt in situacija.",
+      "serija": "Orodje tedna"
+    },
+    {
+      "id": "04-satje-tehtnica",
+      "datum": "2027-04-09",
+      "ura": "12:00",
+      "vrsta": "reel",
+      "aplikacija": "satje",
+      "steber": "Brezplačna orodja",
+      "prizori": [
+        {
+          "tip": "foto",
+          "foto": "panji-sneg",
+          "nadnaslov": "Čebelarji",
+          "naslov": "Ali paša medi?",
+          "besedilo": "Tehtnica pod panjem pove.",
+          "trajanje": 3.2
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Tehtaj",
+          "tocke": [
+            "vsak dan ob isti uri",
+            "najbolje zvečer, ko so pašne čebele doma"
+          ],
+          "trajanje": 3
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "+5,2 kg",
+          "naslov": "Prirast v šestih dneh",
+          "besedilo": "Od 42,1 do 47,3 kg.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "+1,6 kg",
+          "naslov": "Najboljši dan",
+          "besedilo": "Največji dnevni prirast.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Tri dni brez prirasta?",
+          "tocke": [
+            "Lahko pomeni konec paše."
+          ],
+          "trajanje": 2.8
+        },
+        {
+          "tip": "orodje",
+          "nadnaslov": "Brezplačno orodje",
+          "naslov": "Prirast panja na tehtnici",
+          "besedilo": "Vpišeš teže, dobiš dnevni prirast.",
+          "pot": "satje/orodja/prirast-panja-na-tehtnici",
+          "trajanje": 3.2
+        }
+      ],
+      "zvok": "Topla akustična glasba.",
+      "opis": "Ali paša medi? Tehtnica pod panjem pove ⚖️🐝\n\nTehtaj vsak dan ob isti uri, najbolje zvečer, ko so pašne čebele doma. Zjutraj je teža nižja, ker čebele ponoči izparijo vodo iz nektarja.\n\nPrimer: teže od 42,1 do 47,3 kg dajo 5,2 kg prirasta v šestih dneh, najboljši dan 1,6 kg. Ko tri dni zapored ni prirasta, se paša morda končuje.\n\nBrezplačno orodje za prirast panja je v povezavi v profilu.",
+      "kljucniki": [
+        "#optisejv",
+        "#čebelarstvo",
+        "#čebele",
+        "#paša",
+        "#slovenskičebelarji"
+      ],
+      "alt": "Poslikane panjske končnice in izračun prirasta panja s tehtnice.",
+      "serija": "Orodje tedna"
+    },
+    {
+      "id": "05-freelancer-predujem",
+      "datum": "2027-04-12",
+      "ura": "07:30",
+      "vrsta": "carousel",
+      "aplikacija": "freelancer",
+      "steber": "Nasvet",
+      "strani": [
+        {
+          "tip": "foto-kartica",
+          "foto": "freelancerka-kavarna",
+          "nadnaslov": "Za samostojne",
+          "naslov": "Predujem ni nevljudnost",
+          "besedilo": "Je najcenejša zaščita pred neplačanim mesecem."
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Kdaj predujem",
+          "tocke": [
+            "nova stranka",
+            "projekt nad mesečnim prihodkom",
+            "stranka, ki je že zamujala"
+          ]
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Primer pogojev",
+          "tocke": [
+            "40 % ob potrditvi ponudbe",
+            "40 % ob potrditvi oblikovanja",
+            "20 % ob predaji",
+            "rok 8 dni od izdaje računa"
+          ]
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Ko stranka zamuja",
+          "tocke": [
+            "dan po roku: prijazen opomnik",
+            "teden po roku: opomin z novim rokom",
+            "po novem roku: ustavitev dela"
+          ]
+        },
+        {
+          "tip": "konec",
+          "naslov": "Freelancer: od ponudbe do plačila",
+          "cta": "freelancer.optisejv.si"
+        }
+      ],
+      "opis": "Neplačan račun pri freelancerju pomeni neplačan mesec dela 💸\n\nPredujem zahtevaj pri novih strankah, pri projektih nad mesečnim prihodkom in pri strankah, ki so že zamujale. Primer: 40 % ob potrditvi ponudbe, 40 % ob potrditvi oblikovanja, 20 % ob predaji, rok 8 dni.\n\nKo stranka zamuja: opomnik dan po roku, ne čez mesec.\n\nKako za predujem izdaš račun, preveri z računovodjo.",
+      "kljucniki": [
+        "#optisejv",
+        "#freelancer",
+        "#samostojnipodjetnik",
+        "#sp",
+        "#plačila"
+      ],
+      "alt": "Kdaj zahtevati predujem in vzorec plačilnih pogojev.",
+      "serija": "Nasvet"
+    },
+    {
+      "id": "k11-zapisnik",
+      "datum": "2027-04-13",
+      "ura": "19:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "aplikacija": "zidar",
+      "steber": "Kratki video",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Gradbinci",
+          "naslov": "Primopredaja: 5 stvari *v zapisnik*",
+          "trajanje": 1.9
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Zapisnik",
+          "tocke": [
+            "datum in udeleženci",
+            "obseg predanih del",
+            "napake z rokom in odgovornim"
+          ],
+          "trajanje": 2.8
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "In še",
+          "tocke": [
+            "predana dokumentacija",
+            "datum začetka garancije"
+          ],
+          "trajanje": 2.6
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Plus",
+          "tocke": [
+            "Fotografije končnega stanja te zaščitijo pozneje."
+          ],
+          "trajanje": 2.4
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani si pred *naslednjo predajo*",
+          "besedilo": "Zidar: od dnevnika do končne situacije.",
+          "cta": "zidar.optisejv.si",
+          "trajanje": 2.8
+        }
+      ],
+      "zvok": "Odločna, ritmična glasba.",
+      "opis": "Primopredaja: 5 stvari, ki morajo biti v zapisniku 🔑\n\n1. datum in udeleženci\n2. obseg predanih del\n3. napake z opisom, rokom in odgovornim\n4. predana dokumentacija\n5. datum, od katerega teče garancija\n\nFotografije končnega stanja te zaščitijo pozneje.\n\n🔖 Shrani si pred naslednjo predajo.",
+      "kljucniki": [
+        "#optisejv",
+        "#gradbeništvo",
+        "#gradbinci",
+        "#primopredaja",
+        "#gradbišče"
+      ],
+      "alt": "Kratek video s petimi točkami zapisnika o primopredaji.",
+      "serija": "60 sekund"
+    },
+    {
+      "id": "06-ritem-pomladno-ciscenje",
+      "datum": "2027-04-14",
+      "ura": "07:30",
+      "vrsta": "reel",
+      "aplikacija": "ritem",
+      "steber": "Nasvet",
+      "prizori": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Za pare",
+          "naslov": "Pomladno čiščenje tudi za delitev opravil",
+          "podnaslov": "5 korakov",
+          "trajanje": 3
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Popišita vse",
+          "besedilo": "Tudi nevidno: obroki, nakupi, roki.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Želje in čas",
+          "besedilo": "Pravično ni nujno pol pol.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Lastnik opravila",
+          "besedilo": "Misli nanj in ga izvede.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "korak",
+          "stevilka": "4",
+          "naslov": "Dogovor z merilom",
+          "besedilo": "»Deluje, ko …«",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "korak",
+          "stevilka": "5",
+          "naslov": "Štiri tedne preverjanja",
+          "besedilo": "Vsak teden: deluje, delno, ne.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "zaslon",
+          "slika": "ritem-telefon",
+          "naslov": "Dogovori na enem mestu",
+          "besedilo": "Z merilom in tedenskim preverjanjem.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "konec",
+          "naslov": "Ritem: dogovori v paru, ki zdržijo",
+          "cta": "ritem.optisejv.si",
+          "trajanje": 3
+        }
+      ],
+      "zvok": "Vesela, svetla glasba.",
+      "opis": "Pomladno čiščenje: tokrat za delitev opravil 🧽\n\n1. popišita vsa opravila, tudi nevidna (kdo načrtuje obroke, ve, kdaj zmanjka praška, se spomni rokov)\n2. vsak pove, kaj dela rad in koliko časa ima\n3. vsako opravilo ima lastnika, ki nanj misli in ga izvede\n4. dogovor zapišita z merilom »deluje, ko«\n5. štiri tedne ga vsak teden preverjata\n\nPravično ne pomeni pol pol, ampak sorazmerno s časom.",
+      "kljucniki": [
+        "#optisejv",
+        "#par",
+        "#gospodinjstvo",
+        "#pomladnočiščenje",
+        "#odnosi"
+      ],
+      "alt": "Pet korakov za pravično delitev gospodinjskih opravil.",
+      "serija": "Nasvet"
+    },
+    {
+      "id": "07-savica-brskalnik",
+      "datum": "2027-04-16",
+      "ura": "18:00",
+      "vrsta": "slika",
+      "aplikacija": "optisejv",
+      "steber": "Znamka",
+      "strani": [
+        {
+          "tip": "foto",
+          "foto": "triglav-jutro",
+          "nadnaslov": "Brezplačna orodja",
+          "naslov": "Izračunaš v brskalniku",
+          "besedilo": "Podatki ne zapustijo tvoje naprave.",
+          "velik": true
+        }
+      ],
+      "opis": "Kalkulatorji na portalu računajo v tvojem brskalniku 💧\n\nUrna postavka, prag za DDV, beton, karenca, zasedenost urnika: vpišeš številke, dobiš izračun, podatki pa se ne shranijo in ne zapustijo naprave.\n\nBrezplačno, brez registracije: portal.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#slapsavica",
+        "#bohinj",
+        "#slovenija",
+        "#brezplačno"
+      ],
+      "alt": "Slap Savica nad Bohinjem in sporočilo, da orodja računajo v brskalniku.",
+      "serija": "Iz Slovenije"
+    },
+    {
+      "id": "08-midva-poslusanje",
+      "datum": "2027-04-19",
+      "ura": "07:30",
+      "vrsta": "carousel",
+      "aplikacija": "midva",
+      "steber": "Nasvet",
+      "strani": [
+        {
+          "tip": "foto-kartica",
+          "foto": "par-kuhinja",
+          "nadnaslov": "Za pare",
+          "naslov": "Štirje stavki, da se partner počuti slišanega",
+          "besedilo": "Preden poveš svoje"
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "»Slišim, da …«",
+          "odgovor": "Pokaže, da si poslušal."
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "»Ali sem prav razumel?«",
+          "odgovor": "Da možnost popravka."
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "»Razumem, da si se počutil …«",
+          "odgovor": "Prizna občutek."
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "»Kaj bi ti zdaj pomagalo?«",
+          "odgovor": "Odpre pot k rešitvi."
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Kaj pogovor ustavi",
+          "tocke": [
+            "»Ampak …«",
+            "popravljanje dejstev",
+            "rešitev prehitro",
+            "telefon v roki"
+          ]
+        },
+        {
+          "tip": "konec",
+          "naslov": "Midva: pogovori, v katerih se slišita",
+          "cta": "midva.optisejv.si"
+        }
+      ],
+      "opis": "Razumeti ne pomeni strinjati se 💬\n\nŠtirje stavki, ki pomagajo, da se partner počuti slišanega:\n1. »Slišim, da …«\n2. »Ali sem prav razumel?«\n3. »Razumem, da si se počutil …«\n4. »Kaj bi ti zdaj pomagalo?«\n\nSvoje povej šele, ko partner reče »ja, to je to«.\n\nTo ni terapija. Če si v stiski, pokliči 116 123.",
+      "kljucniki": [
+        "#optisejv",
+        "#par",
+        "#odnosi",
+        "#komunikacija",
+        "#poslušanje"
+      ],
+      "alt": "Štirje stavki za poslušanje partnerja.",
+      "serija": "Nasvet"
+    },
+    {
+      "id": "p-ritem",
+      "datum": "2027-04-20",
+      "ura": "12:00",
+      "vrsta": "reel",
+      "video": "ritem",
+      "aplikacija": "ritem",
+      "steber": "Predstavitev aplikacije",
+      "naslov": "Ritem v 10 sekundah",
+      "opis": "2 od 7 dogovorov ta teden. Kako je pri vaju? 🙂\n\nRitem pokaže vajin teden dogovorov, kaj je na vrsti in tedenski občutek v 30 sekundah.\n\nZa par brezplačno. Povezava v profilu 👆",
+      "kljucniki": [
+        "#optisejv",
+        "#par",
+        "#gospodinjstvo",
+        "#dogovori"
+      ],
+      "alt": "Video s posnetki zaslonov aplikacije Ritem: teden dogovorov in kaj je na vrsti.",
+      "serija": "Orodje tedna"
+    },
+    {
+      "id": "09-cimer-okvare",
+      "datum": "2027-04-21",
+      "ura": "07:30",
+      "vrsta": "reel",
+      "aplikacija": "cimer",
+      "steber": "Nasvet",
+      "prizori": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Za študentske domove",
+          "naslov": "Okvara, ki se ne izgubi",
+          "podnaslov": "Od prijave do popravila",
+          "trajanje": 3
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Prijava v eni minuti",
+          "tocke": [
+            "lokacija",
+            "kategorija",
+            "opis",
+            "fotografija",
+            "nujnost"
+          ],
+          "trajanje": 3.2
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Prijavljeno",
+          "besedilo": "Vidno upravi.",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Prevzeto",
+          "besedilo": "Ena oseba je odgovorna.",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "V delu",
+          "besedilo": "Tudi »čaka na rezervni del«.",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "korak",
+          "stevilka": "4",
+          "naslov": "Odpravljeno",
+          "besedilo": "Stanovalec dobi obvestilo.",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "konec",
+          "naslov": "Cimer: študentski dom brez listkov na vratih",
+          "cta": "cimer.optisejv.si",
+          "trajanje": 3
+        }
+      ],
+      "zvok": "Hitra elektronska glasba.",
+      "opis": "Pokvarjena luč, puščajoča pipa, stroj v pralnici 🔧\n\nTežava ni okvara, ampak prijava, ki ne pride do pravega človeka. Dobra prijava vzame manj kot minuto: lokacija, kategorija, opis, fotografija in nujnost.\n\nStatusi: prijavljeno → prevzeto → v delu → odpravljeno. Stanovalec vidi, kaj se dogaja, in ne prijavlja znova.",
+      "kljucniki": [
+        "#optisejv",
+        "#študentskidom",
+        "#študenti",
+        "#samouprava",
+        "#dom"
+      ],
+      "alt": "Reel o prijavi okvar v študentskem domu in štirih statusih.",
+      "serija": "Nasvet"
+    },
+    {
+      "id": "15-dan-zemlje",
+      "datum": "2027-04-22",
+      "ura": "09:00",
+      "vrsta": "slika",
+      "aplikacija": "optisejv",
+      "steber": "Znamka",
+      "strani": [
+        {
+          "tip": "foto",
+          "foto": "soca",
+          "nadnaslov": "22. april",
+          "naslov": "Dan Zemlje",
+          "besedilo": "Manj papirja, več Soče.",
+          "velik": true
+        }
+      ],
+      "opis": "Danes je dan Zemlje 🌍\n\nGradbeni dnevnik, evidenca panjev, urnik studia in računi so lahko v telefonu namesto v registratorju. Manj papirja ni velika revolucija, je pa dober začetek.\n\nKaj si že prenesel s papirja v telefon? 👇",
+      "kljucniki": [
+        "#optisejv",
+        "#danzemlje",
+        "#brezpapirja",
+        "#soča"
+      ],
+      "alt": "Reka Soča in napis OptiSejv ob dnevu Zemlje: manj papirja.",
+      "serija": "Praznik",
+      "fiksno": true
+    },
+    {
+      "id": "16-dan-knjige",
+      "datum": "2027-04-23",
+      "ura": "12:00",
+      "vrsta": "slika",
+      "aplikacija": "optisejv",
+      "steber": "Znamka",
+      "strani": [
+        {
+          "tip": "foto",
+          "foto": "preseren-ljubljana",
+          "nadnaslov": "23. april",
+          "naslov": "Več kot 150 člankov",
+          "besedilo": "Brezplačno branje za tvoj poklic.",
+          "velik": true
+        }
+      ],
+      "opis": "Svetovni dan knjige 📚\n\nNa portalu OptiSejv je več kot 150 brezplačnih člankov in vodnikov za studie, freelancerje, čebelarje, gradbince, študentske domove in pare. Pri pravilih navedemo uradni vir in datum zadnje preverbe.\n\nPovezava v profilu 👆 Kateri članek naj napišemo naslednji?",
+      "kljucniki": [
+        "#optisejv",
+        "#svetovnidanknjige",
+        "#branje",
+        "#nasveti"
+      ],
+      "alt": "Prešernov spomenik v Ljubljani in napis: več kot 150 brezplačnih člankov na portalu OptiSejv.",
+      "serija": "Praznik",
+      "fiksno": true
+    },
+    {
+      "id": "10-satje-april",
+      "datum": "2027-04-24",
+      "ura": "07:30",
+      "vrsta": "carousel",
+      "aplikacija": "satje",
+      "steber": "Nasvet",
+      "strani": [
+        {
+          "tip": "foto",
+          "foto": "velika-planina",
+          "nadnaslov": "Čebelarski koledar",
+          "naslov": "April: čas razvoja",
+          "besedilo": "Okvirno za zmerne lege v Sloveniji."
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Pri panjih",
+          "tocke": [
+            "širjenje",
+            "naklade",
+            "spremljanje razvoja"
+          ]
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Zapiši",
+          "tocke": [
+            "vsak pregled po istih poljih",
+            "vsak poseg",
+            "premike na pašo"
+          ]
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Maj in junij",
+          "tocke": [
+            "ukrepi proti rojenju",
+            "roji in delitve",
+            "prva točenja kot serije"
+          ]
+        },
+        {
+          "tip": "zaslon",
+          "slika": "satje-cebelnjaki",
+          "naslov": "Vsi čebelnjaki na enem mestu",
+          "besedilo": "Barva družine pokaže stanje."
+        },
+        {
+          "tip": "konec",
+          "naslov": "Satje: od panja do kozarca do računa",
+          "cta": "satje.optisejv.si"
+        }
+      ],
+      "opis": "April v čebelnjaku 🌼\n\nOkvirno za zmerne lege v Sloveniji je april čas razvoja: širjenje, naklade, spremljanje razvoja. Zapiši vsak pregled po istih poljih, vsak poseg in premike na pašo.\n\nMaj in junij prineseta rojilno obdobje: ukrepi proti rojenju, roji, delitve in prva točenja.\n\nKoledar je okvir, ne urnik. Odloča stanje družin in paše.",
+      "kljucniki": [
+        "#optisejv",
+        "#čebelarstvo",
+        "#čebele",
+        "#velikaplanina",
+        "#pomlad"
+      ],
+      "alt": "Pastirske koče na Veliki planini in aprilska dela čebelarja.",
+      "serija": "Nasvet"
+    },
+    {
+      "id": "13-zidar-primopredaja",
+      "datum": "2027-04-26",
+      "ura": "07:30",
+      "vrsta": "carousel",
+      "aplikacija": "zidar",
+      "steber": "Nasvet",
+      "strani": [
+        {
+          "tip": "foto-kartica",
+          "foto": "vodja-gradbisca",
+          "nadnaslov": "Gradbinci",
+          "naslov": "Primopredaja brez klicev čez leto dni",
+          "besedilo": "Kaj pripraviti in zapisati"
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Pred primopredajo",
+          "tocke": [
+            "lasten pregled z ekipo",
+            "zbrana dokumentacija",
+            "fotografije končnega stanja"
+          ]
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "V zapisniku",
+          "tocke": [
+            "obseg predanih del",
+            "napake z rokom in odgovornim",
+            "predana dokumentacija",
+            "datum začetka garancije"
+          ]
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Po primopredaji",
+          "tocke": [
+            "odprava napak, pisno potrjena",
+            "končna situacija",
+            "sprostitev zadržka"
+          ]
+        },
+        {
+          "tip": "konec",
+          "naslov": "Zidar: od dnevnika do končne situacije",
+          "cta": "zidar.optisejv.si"
+        }
+      ],
+      "opis": "Dobra primopredaja pomeni hitro plačilo zadržka in manj klicev po letu dni 🔑\n\nPred primopredajo: lasten pregled, zbrana dokumentacija in fotografije končnega stanja.\nV zapisnik: obseg del, napake z rokom in odgovornim, predano dokumentacijo in datum začetka garancije.\nPo primopredaji: odprava napak, končna situacija in zahteva za sprostitev zadržka.\n\nGarancijo za dela določi pogodba; za solidnost gradbe velja zakonska odgovornost.",
+      "kljucniki": [
+        "#optisejv",
+        "#gradbeništvo",
+        "#gradbinci",
+        "#primopredaja",
+        "#gradbišče"
+      ],
+      "alt": "Kaj pripraviti in zapisati ob primopredaji gradbenih del.",
+      "serija": "Nasvet"
+    },
+    {
+      "id": "12-dan-upora",
+      "datum": "2027-04-27",
+      "ura": "09:00",
+      "vrsta": "slika",
+      "aplikacija": "optisejv",
+      "steber": "Znamka",
+      "strani": [
+        {
+          "tip": "foto",
+          "foto": "pohorje-gozd",
+          "nadnaslov": "27. april",
+          "naslov": "Dan upora proti okupatorju",
+          "besedilo": "Lep praznik.",
+          "velik": true
+        }
+      ],
+      "opis": "27. april, dan upora proti okupatorju 🇸🇮\n\nLep praznik vsem.",
+      "kljucniki": [
+        "#optisejv",
+        "#danuporaprotiokupatorju",
+        "#pohorje",
+        "#slovenija"
+      ],
+      "alt": "Razgled s Pohorja ob dnevu upora proti okupatorju.",
+      "serija": "Praznik",
+      "fiksno": true
+    },
+    {
+      "id": "11-studio-zasedenost",
+      "datum": "2027-04-28",
+      "ura": "12:00",
+      "vrsta": "reel",
+      "aplikacija": "studio",
+      "steber": "Brezplačna orodja",
+      "prizori": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Za studie",
+          "naslov": "Koliko zaslužka ostane na praznih blazinah?",
+          "podnaslov": "Primer",
+          "trajanje": 3
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "70 %",
+          "naslov": "Zasedenost",
+          "besedilo": "24 vadb po 10 mest, povprečno pride 7.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "72",
+          "naslov": "Prostih mest na teden",
+          "besedilo": "",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "≈ 4.365 €",
+          "naslov": "Neizkoriščeno na mesec",
+          "besedilo": "Pri 14 € na obisk.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "+1.455 €",
+          "naslov": "Pri 80 % zasedenosti",
+          "besedilo": "Na mesec.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "zaslon",
+          "slika": "studio-urnik",
+          "naslov": "Urnik z rezervacijami",
+          "besedilo": "Vidiš, kateri termini so polni.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "orodje",
+          "nadnaslov": "Brezplačno orodje",
+          "naslov": "Kalkulator zasedenosti urnika",
+          "besedilo": "Šteje prihode, ne rezervacij.",
+          "pot": "studio/orodja/kalkulator-zasedenosti-urnika",
+          "trajanje": 3.2
+        }
+      ],
+      "zvok": "Odločna glasba.",
+      "opis": "Zasedenost je najpomembnejša številka urnika 📊\n\nPrimer: 24 vadb na teden po 10 mest, povprečno pride 7. To je 70 % zasedenosti in 72 prostih mest na teden. Pri 14 € na obisk ostane na mesec neizkoriščenih okoli 4.365 €, pri 80 % zasedenosti bi bilo okoli 1.455 € več.\n\nVečina studiev cilja med 70 in 85 %. Brezplačni kalkulator zasedenosti je v povezavi v profilu.",
+      "kljucniki": [
+        "#optisejv",
+        "#pilatesslovenija",
+        "#jogaslovenija",
+        "#vodenjestudia",
+        "#urnik"
+      ],
+      "alt": "Reel z izračunom zasedenosti urnika studia.",
+      "serija": "Orodje tedna"
+    },
+    {
+      "id": "14-prvi-maj",
+      "datum": "2027-04-30",
+      "ura": "16:00",
+      "vrsta": "slika",
+      "aplikacija": "optisejv",
+      "steber": "Znamka",
+      "strani": [
+        {
+          "tip": "foto",
+          "foto": "brda-pomlad",
+          "nadnaslov": "1. maj",
+          "naslov": "Lep prvomajski oddih",
+          "besedilo": "Računi in situacije lahko počakajo do ponedeljka.",
+          "velik": true
+        }
+      ],
+      "opis": "Lep prvomajski oddih 🌿\n\nRačuni, situacije in urniki lahko počakajo do ponedeljka. Vse bo še tam.",
+      "kljucniki": [
+        "#optisejv",
+        "#prvimaj",
+        "#praznikdela",
+        "#goriškabrda",
+        "#slovenija"
+      ],
+      "alt": "Griči Goriških brd spomladi in prvomajsko voščilo.",
+      "serija": "Praznik",
+      "fiksno": true
+    }
+  ],
+  "zgodbe": [
+    {
+      "id": "z01-prvi-april",
+      "datum": "2027-04-01",
+      "naslov": "1. april",
+      "besedilo": "Ali si že preizkusil demo brez prijave?",
+      "nalepka": "Anketa: Ja · Še ne",
+      "aplikacija": "optisejv"
+    },
+    {
+      "id": "z02-beton",
+      "datum": "2027-04-05",
+      "naslov": "Kviz za gradbince",
+      "besedilo": "Koliko rezerve pri betonu na neravni podlagi?",
+      "nalepka": "Kviz: 0 % · do 10 % ✓ · 25 %",
+      "aplikacija": "zidar"
+    },
+    {
+      "id": "z03-ciscenje",
+      "datum": "2027-04-14",
+      "naslov": "Pomladno čiščenje",
+      "besedilo": "Kdo pri vas ve, kdaj zmanjka pralnega praška?",
+      "nalepka": "Anketa: Jaz · Partner · Nihče 😅",
+      "aplikacija": "ritem"
+    },
+    {
+      "id": "z04-maj",
+      "datum": "2027-04-30",
+      "naslov": "Podaljšan vikend",
+      "besedilo": "Kam greš za prvi maj?",
+      "nalepka": "Anketa: Hribi · Morje · Doma",
+      "aplikacija": "optisejv"
+    }
+  ]
+}

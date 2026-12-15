@@ -1,0 +1,13 @@
+Najpogostejša napaka freelancerjev: postavka po tem, koliko zaračunajo drugi 🙈
+
+Izračunaj jo iz svojih številk:
+1️⃣ letni znesek = (želeni prihodek + stroški) × 12
+2️⃣ zaračunljive ure = tedni dela × ure na teden × delež zaračunljivega časa
+3️⃣ stroškovna cena ure = letni znesek ÷ zaračunljive ure
+4️⃣ postavka = stroškovna cena ÷ (1 − rezerva)
+
+Primer: 2.500 € zase, 900 € stroškov na mesec, 6 tednov dopusta, 30 % nezaračunljivega časa, 15 % rezerve → 37,27 € na uro.
+
+Kalkulator urne postavke je brezplačen, povezava v profilu.
+
+#optisejv #freelancer #samostojnipodjetnik #urnapostavka #sp

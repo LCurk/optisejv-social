@@ -1,0 +1,1098 @@
+{
+  "mesec": "Marec 2027",
+  "profil": "@optisejv",
+  "objave": [
+    {
+      "id": "01-satje-pomlad",
+      "datum": "2027-03-01",
+      "ura": "07:30",
+      "vrsta": "carousel",
+      "aplikacija": "satje",
+      "steber": "Nasvet",
+      "strani": [
+        {
+          "tip": "foto",
+          "foto": "cebela-zafran",
+          "naslov": "Pomladni razvoj se začenja",
+          "besedilo": "Prve čebele na žafranu.",
+          "nadnaslov": "Čebelarji",
+          "fokus": "center"
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Kaj zdaj",
+          "tocke": [
+            "Prvi pregledi, ko je dovolj toplo.",
+            "Ocena moči družine in zaloge.",
+            "Zapis vsakega pregleda."
+          ]
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Ne pozabi",
+          "tocke": [
+            "Zdravljenja zapiši s karenco.",
+            "Šele po izteku karence smeš točiti."
+          ]
+        },
+        {
+          "tip": "orodje",
+          "nadnaslov": "Brezplačno orodje",
+          "aplikacija": "satje",
+          "naslov": "Kalkulator karence",
+          "besedilo": "Iz konca zdravljenja izračuna, kdaj smeš točiti.",
+          "pot": "satje/orodja/kalkulator-karence"
+        },
+        {
+          "tip": "konec",
+          "naslov": "Satje: od panja do kozarca do računa",
+          "cta": "satje.optisejv.si"
+        }
+      ],
+      "opis": "Pomlad je tu 🌸🐝\n\nPrve čebele na žafranu pomenijo, da se začenja pomladni razvoj. Čas za prve preglede, ko je dovolj toplo, oceno moči družine in zaloge ter zapis vsakega pregleda.\n\nČe zdraviš, zapiši zdravljenje s karenco. Točiš lahko šele po izteku karence; datum izračuna brezplačni kalkulator karence (povezava v profilu).",
+      "kljucniki": [
+        "#optisejv",
+        "#čebelarstvo",
+        "#pomlad",
+        "#čebele",
+        "#slovenija"
+      ],
+      "alt": "Čebela na spomladanskem žafranu in pomladna opravila čebelarja.",
+      "serija": "Praznik",
+      "fiksno": true
+    },
+    {
+      "id": "k7-nalepka-medu",
+      "datum": "2027-03-02",
+      "ura": "19:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "aplikacija": "satje",
+      "steber": "Kratki video",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Prodajaš med?",
+          "naslov": "Na nalepki mora biti *6 podatkov*",
+          "trajanje": 1.9
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Na nalepki",
+          "tocke": [
+            "1 · »med« ali vrsta medu",
+            "2 · neto količina",
+            "3 · datum najboljše uporabe"
+          ],
+          "trajanje": 2.8
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "In še",
+          "tocke": [
+            "4 · oznaka serije",
+            "5 · ime in naslov čebelarja",
+            "6 · država porekla"
+          ],
+          "trajanje": 2.8
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Vrsta medu",
+          "tocke": [
+            "»Lipov« napišeš le, če med pretežno izvira iz lipe."
+          ],
+          "trajanje": 2.6
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani si in *naredi nalepko*",
+          "pot": "satje/orodja/generator-nalepke-za-med",
+          "cta": "Povezava v profilu",
+          "trajanje": 2.8
+        }
+      ],
+      "zvok": "Topla akustična glasba.",
+      "opis": "Prodajaš med? Na nalepki mora biti 6 podatkov 🍯\n\n1. ime živila: »med« ali vrsta medu\n2. neto količina\n3. datum najboljše uporabe\n4. oznaka serije\n5. ime in naslov čebelarja\n6. država porekla\n\nVrsto (kostanjev, lipov …) napišeš le, če med pretežno izvira iz te paše.\n\n🔖 Shrani si pred naslednjim točenjem.\n\nGenerator nalepke (brezplačno): portal.optisejv.si/satje/orodja/generator-nalepke-za-med",
+      "kljucniki": [
+        "#optisejv",
+        "#čebelarstvo",
+        "#med",
+        "#čebelar",
+        "#domačimed"
+      ],
+      "alt": "Kratek video s šestimi podatki na nalepki medu.",
+      "serija": "60 sekund"
+    },
+    {
+      "id": "02-zidar-marza",
+      "datum": "2027-03-03",
+      "ura": "07:30",
+      "vrsta": "reel",
+      "aplikacija": "zidar",
+      "steber": "Nasvet",
+      "prizori": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Gradbinci",
+          "naslov": "Na projektu zaslužiš manj, kot misliš?",
+          "podnaslov": "Maržo preveri trikrat",
+          "trajanje": 3
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Načrtovana",
+          "besedilo": "Iz pogodbe in proračuna.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Dejanska",
+          "besedilo": "Iz obračunanih del in nastalih stroškov.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Napovedana",
+          "besedilo": "Dejanska, podaljšana do konca projekta.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Od kod podatki",
+          "tocke": [
+            "prejeti računi",
+            "ure iz dnevnika",
+            "podizvajalci"
+          ],
+          "trajanje": 3
+        },
+        {
+          "tip": "konec",
+          "naslov": "Ko napovedana marža pade pod mejo, je še čas za ukrep",
+          "cta": "zidar.optisejv.si",
+          "trajanje": 3.2
+        }
+      ],
+      "zvok": "Odločna, ritmična glasba.",
+      "opis": "Marža na koncu projekta je prepozna informacija 📉\n\nSpremljaj jo trikrat:\n1. načrtovano iz pogodbe in proračuna\n2. dejansko iz obračunanih del in nastalih stroškov\n3. napovedano, ki dejansko podaljša do konca projekta\n\nStroški pridejo iz prejetih računov, ur iz dnevnika in podizvajalcev. Ko napovedana marža pade pod mejo, je še čas za ukrep.",
+      "kljucniki": [
+        "#optisejv",
+        "#gradbeništvo",
+        "#gradbinci",
+        "#marža",
+        "#gradbišče"
+      ],
+      "alt": "Reel o treh pogledih na maržo gradbenega projekta.",
+      "serija": "Nasvet"
+    },
+    {
+      "id": "03-studio-nove-stranke",
+      "datum": "2027-03-05",
+      "ura": "07:30",
+      "vrsta": "carousel",
+      "aplikacija": "studio",
+      "steber": "Nasvet",
+      "strani": [
+        {
+          "tip": "foto-kartica",
+          "foto": "joga-skupina",
+          "naslov": "Nove stranke pridejo iz bližine",
+          "besedilo": "4 koraki za manjši studio",
+          "nadnaslov": "Za studie"
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Google profil in ocene",
+          "besedilo": "Urejen, s fotografijami in odgovori na ocene."
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Priporočila strank",
+          "besedilo": "Najcenejša in najbolj zaupanja vredna pot."
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Preprosta prva vadba",
+          "besedilo": "Brez zapletenih pogojev."
+        },
+        {
+          "tip": "korak",
+          "stevilka": "4",
+          "naslov": "Rezervacija, ki deluje zvečer",
+          "besedilo": "Ko se ljudje odločajo."
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Oglasi?",
+          "tocke": [
+            "Pomagajo šele, ko je pot od ogleda do rezervacije kratka."
+          ]
+        },
+        {
+          "tip": "konec",
+          "naslov": "Studio: spletna rezervacija 24/7",
+          "cta": "studio.optisejv.si"
+        }
+      ],
+      "opis": "Pomlad je čas, ko ljudje iščejo novo vadbo 🌿\n\nManjši studio nove stranke najhitreje pridobi lokalno:\n1. urejen Google profil in ocene\n2. priporočila obstoječih strank\n3. preprosta prva vadba\n4. spletna rezervacija, ki deluje tudi zvečer\n\nOglasi pomagajo šele, ko je pot od ogleda do rezervacije kratka.",
+      "kljucniki": [
+        "#optisejv",
+        "#jogaslovenija",
+        "#pilatesslovenija",
+        "#marketing",
+        "#vodenjestudia"
+      ],
+      "alt": "Jutranja joga v studiu in štirje koraki za pridobivanje novih strank.",
+      "serija": "Nasvet"
+    },
+    {
+      "id": "04-dan-zena",
+      "datum": "2027-03-08",
+      "ura": "09:00",
+      "vrsta": "slika",
+      "aplikacija": "optisejv",
+      "steber": "Zgodbe",
+      "strani": [
+        {
+          "tip": "foto",
+          "foto": "podjetnice",
+          "naslov": "Za vse ženske, ki vodijo svoj posel.",
+          "besedilo": "Srečno, dan žena.",
+          "nadnaslov": "",
+          "velik": true
+        }
+      ],
+      "opis": "Srečno, dan žena 🌷\n\nVaditeljice, čebelarke, slaščičarke, inženirke, svobodne poklicke. Ženske, ki vodite svoj posel in ob tem še marsikaj drugega.\n\nOznačite podjetnico, ki vas navdihuje 👇",
+      "kljucniki": [
+        "#optisejv",
+        "#danžena",
+        "#podjetnice",
+        "#ženskevposlu",
+        "#slovenija"
+      ],
+      "alt": "Tri podjetnice v Ljubljani in voščilo za dan žena.",
+      "serija": "Praznik",
+      "fiksno": true
+    },
+    {
+      "id": "05-freelancer-efektivna",
+      "datum": "2027-03-10",
+      "ura": "07:30",
+      "vrsta": "reel",
+      "aplikacija": "freelancer",
+      "steber": "Nasvet",
+      "prizori": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Freelancer",
+          "naslov": "Koliko si res zaslužil na uro?",
+          "podnaslov": "Primer: projekt za 3.000 €",
+          "trajanje": 3
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "50 €",
+          "naslov": "Načrtovana postavka",
+          "besedilo": "3.000 € ÷ 60 načrtovanih ur",
+          "korak": "1",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "85 ur",
+          "naslov": "Dejansko delo",
+          "besedilo": "Popravki, sestanki, »še to«.",
+          "korak": "2",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "35,29 €",
+          "naslov": "Efektivna postavka",
+          "besedilo": "29 % manj, kot si načrtoval.",
+          "korak": "3",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "1.250 €",
+          "naslov": "Razlika",
+          "besedilo": "Toliko bi zaslužil pri 50 € na uro.",
+          "korak": "4",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "konec",
+          "naslov": "Brezplačni kalkulator efektivne postavke",
+          "cta": "Povezava v profilu",
+          "trajanje": 3
+        }
+      ],
+      "zvok": "Hitra elektronska glasba.",
+      "opis": "Projekt za 3.000 €, načrtovanih 60 ur. Odlično, 50 € na uro 🎉\n\nPotem je bilo 85 ur dela. Efektivna postavka: 35,29 € na uro, 29 % manj od načrta. Pri ciljnih 50 € bi zaslužil 1.250 € več.\n\nBeleženje ur ni nadzor. Je edini način, da veš, kateri projekti se splačajo.\n\nKalkulator efektivne postavke je brezplačen (povezava v profilu).",
+      "kljucniki": [
+        "#optisejv",
+        "#freelancer",
+        "#samostojnipodjetnik",
+        "#urnapostavka",
+        "#sp"
+      ],
+      "alt": "Reel z izračunom efektivne urne postavke projekta.",
+      "serija": "Nasvet"
+    },
+    {
+      "id": "p-satje",
+      "datum": "2027-03-11",
+      "ura": "12:00",
+      "vrsta": "reel",
+      "video": "satje",
+      "aplikacija": "satje",
+      "steber": "Predstavitev aplikacije",
+      "naslov": "Satje v 10 sekundah",
+      "opis": "Kaj je s panjem številka 7? 🐝\n\nV Satju barva družine pokaže stanje vsakega panja, opozorila za zdravljenje in popis pa so na enem mestu, preden se začne sezona.\n\nPreizkusi brez prijave. Povezava v profilu 👆",
+      "kljucniki": [
+        "#optisejv",
+        "#čebelarstvo",
+        "#čebelar",
+        "#slovenskičebelarji"
+      ],
+      "alt": "Video s posnetki zaslonov aplikacije Satje: pregled in čebelnjaki.",
+      "serija": "Orodje tedna"
+    },
+    {
+      "id": "06-soca-podatki",
+      "datum": "2027-03-12",
+      "ura": "18:00",
+      "vrsta": "carousel",
+      "aplikacija": "optisejv",
+      "steber": "Znamka",
+      "strani": [
+        {
+          "tip": "foto",
+          "foto": "soca",
+          "naslov": "Kje so tvoji podatki?",
+          "besedilo": "Kratek odgovor: v EU.",
+          "nadnaslov": "Zaupanje",
+          "velik": true
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Pri vseh aplikacijah",
+          "tocke": [
+            "Podatki so shranjeni v Evropski uniji.",
+            "Vsaka organizacija vidi samo svoje podatke.",
+            "Kadarkoli jih izvoziš.",
+            "Po koncu uporabe jih izbrišemo."
+          ]
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Pravice preverja baza",
+          "tocke": [
+            "Ne samo gumb v aplikaciji."
+          ]
+        },
+        {
+          "tip": "konec",
+          "naslov": "Več o tem, kako delamo",
+          "cta": "portal.optisejv.si/o-nas"
+        }
+      ],
+      "opis": "Čisto kot Soča: kje so tvoji podatki in kdo jih vidi 💧\n\n✔️ shranjeni so v Evropski uniji\n✔️ vsaka organizacija vidi samo svoje podatke\n✔️ kadarkoli jih izvoziš\n✔️ po koncu uporabe jih izbrišemo\n\nPravice preverja baza sama, ne samo gumb v aplikaciji.\n\nVprašanje o podatkih? Napiši nam v sporočilo.",
+      "kljucniki": [
+        "#optisejv",
+        "#soča",
+        "#slovenija",
+        "#varnostpodatkov",
+        "#gdpr"
+      ],
+      "alt": "Smaragdna reka Soča in kako OptiSejv ravna s podatki.",
+      "serija": "Iz Slovenije"
+    },
+    {
+      "id": "07-cimer-dezurstva",
+      "datum": "2027-03-15",
+      "ura": "07:30",
+      "vrsta": "carousel",
+      "aplikacija": "cimer",
+      "steber": "Nasvet",
+      "strani": [
+        {
+          "tip": "foto-kartica",
+          "foto": "studenti-sestanek",
+          "naslov": "Razpored dežurstev brez sestanka",
+          "besedilo": "4 koraki",
+          "nadnaslov": "Za študentske domove"
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Stanovalci označijo termine",
+          "besedilo": "Ustrezen, delno ustrezen ali neustrezen. Do roka."
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Termini dobijo točke",
+          "besedilo": "Po neprijetnosti: sobota zjutraj šteje več."
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Razpored izenači točke",
+          "besedilo": "Vsak ima približno enako."
+        },
+        {
+          "tip": "korak",
+          "stevilka": "4",
+          "naslov": "Predstavnik pregleda in objavi",
+          "besedilo": "Menjave gredo prek borze terminov."
+        },
+        {
+          "tip": "konec",
+          "naslov": "Brezplačni generator razporeda dežurstev",
+          "cta": "Povezava v profilu"
+        }
+      ],
+      "opis": "Sestanek o dežurstvih, ki traja dve uri in se konča s prepirom? 🙈\n\nPravičen razpored nastane brez njega:\n1. stanovalci do roka označijo termine kot ustrezne, delno ustrezne ali neustrezne\n2. termini dobijo točke po neprijetnosti\n3. razpored jih razdeli tako, da ima vsak približno enako točk\n4. predstavnik ga pregleda in objavi, menjave gredo prek borze terminov\n\nBrezplačni generator je v profilu.",
+      "kljucniki": [
+        "#optisejv",
+        "#študentskidom",
+        "#študenti",
+        "#dežurstva",
+        "#cimer"
+      ],
+      "alt": "Sestanek sveta študentskega doma in štirje koraki za pravičen razpored dežurstev.",
+      "serija": "Nasvet"
+    },
+    {
+      "id": "k8-rok-odpovedi",
+      "datum": "2027-03-16",
+      "ura": "19:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "aplikacija": "studio",
+      "steber": "Kratki video",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Za studie",
+          "naslov": "Do kdaj je odpoved vadbe *brezplačna*?",
+          "trajanje": 1.9
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "2–4 h",
+          "naslov": "Majhne skupine",
+          "besedilo": "Veliko čakajočih, stranke iz bližine.",
+          "trajanje": 2.3
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "12 h",
+          "naslov": "Večina skupinskih vadb",
+          "besedilo": "Pri jutranjih to pomeni prejšnji večer.",
+          "trajanje": 2.3
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "24 h",
+          "naslov": "Vadbe na napravah",
+          "besedilo": "In z omejenim številom mest.",
+          "trajanje": 2.3
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani si in *zapiši pravila*",
+          "besedilo": "Pozna odpoved in neprihod porabita obisk s paketa.",
+          "cta": "studio.optisejv.si",
+          "trajanje": 2.8
+        }
+      ],
+      "zvok": "Hiter, ritmičen zvok, ki je trenutno priljubljen.",
+      "opis": "Do kdaj naj bo odpoved vadbe brezplačna? 🧘\n\n• 2 do 4 ure: majhne skupine z veliko čakajočimi\n• 12 ur: večina skupinskih vadb\n• 24 ur: vadbe na napravah in z omejenim številom mest\n\nPozna odpoved in neprihod porabita obisk s paketa. Sproščeno mesto naj dobi prvi na čakalni listi.\n\n🔖 Shrani si, ko boš pisal pravila za svoj studio. Kakšen rok imaš ti? 👇",
+      "kljucniki": [
+        "#optisejv",
+        "#pilatesslovenija",
+        "#jogaslovenija",
+        "#vodenjestudia",
+        "#barre"
+      ],
+      "alt": "Kratek video z roki za brezplačno odpoved vadbe.",
+      "serija": "60 sekund"
+    },
+    {
+      "id": "08-midva-hvaleznost",
+      "datum": "2027-03-17",
+      "ura": "07:30",
+      "vrsta": "carousel",
+      "aplikacija": "midva",
+      "steber": "Nasvet",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Za pare",
+          "naslov": "Vaja hvaležnosti za dva",
+          "podnaslov": "5 minut na dan"
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Ne tako",
+          "tocke": [
+            "»Hvala za vse.«"
+          ]
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Ampak tako",
+          "tocke": [
+            "»Hvala, da si zjutraj odpeljal otroke. Lahko sem v miru končala sestanek.«"
+          ]
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Vaja",
+          "tocke": [
+            "vsak dan ena konkretna zahvala",
+            "enkrat na teden: kaj sem opazil pri tebi"
+          ]
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Po nekaj tednih",
+          "tocke": [
+            "Pogosteje opazita, kar deluje.",
+            "Ne samo tistega, kar ne."
+          ]
+        },
+        {
+          "tip": "konec",
+          "naslov": "Brezplačni generator sporočila hvaležnosti",
+          "cta": "Povezava v profilu"
+        }
+      ],
+      "opis": "»Hvala za vse« ne pove nič. »Hvala, da si zjutraj odpeljal otroke, lahko sem v miru končala sestanek« pove vse 🤍\n\nVaja za dva: vsak dan ena konkretna zahvala, enkrat na teden vsak pove, kaj je pri drugem opazil.\n\nV nekaj tednih par pogosteje opazi, kar deluje, ne samo tistega, kar ne.\n\nKomu se danes zahvališ? 👇",
+      "kljucniki": [
+        "#optisejv",
+        "#odnosi",
+        "#par",
+        "#hvaležnost",
+        "#ljubezen"
+      ],
+      "alt": "Carousel z vajo konkretne hvaležnosti za pare.",
+      "serija": "Nasvet"
+    },
+    {
+      "id": "09-satje-cebelarka",
+      "datum": "2027-03-18",
+      "ura": "12:00",
+      "vrsta": "reel",
+      "aplikacija": "satje",
+      "steber": "Predstavitev aplikacije",
+      "prizori": [
+        {
+          "tip": "foto",
+          "foto": "cebelarka-panj",
+          "naslov": "Od panja",
+          "besedilo": "do kozarca do računa.",
+          "nadnaslov": "",
+          "trajanje": 3.2
+        },
+        {
+          "tip": "zaslon",
+          "slika": "satje-cebelnjaki",
+          "naslov": "Vsi čebelnjaki in panji",
+          "besedilo": "Na enem mestu, tudi na telefonu.",
+          "trajanje": 3.2
+        },
+        {
+          "tip": "zaslon",
+          "slika": "satje-zaslon",
+          "naslov": "Zapisi, zdravljenja in serije",
+          "besedilo": "Sledljivost medu brez zvezka.",
+          "trajanje": 3.2
+        },
+        {
+          "tip": "foto",
+          "foto": "cebelar-tocenje",
+          "naslov": "Serija na kozarcu",
+          "besedilo": "vodi nazaj do točenja in panjev.",
+          "nadnaslov": "",
+          "trajanje": 3.2
+        },
+        {
+          "tip": "konec",
+          "naslov": "Preizkusi demo",
+          "cta": "satje.optisejv.si",
+          "trajanje": 3
+        }
+      ],
+      "zvok": "Topla akustična glasba.",
+      "opis": "Od panja do kozarca do računa 🐝🍯\n\nSatje združi čebelnjake, panje, zapise pregledov, zdravljenja s karenco in serije medu. Serija na kozarcu vodi nazaj do točenja in panjev. To je sledljivost, ki jo za prodajo medu potrebuješ tako ali tako.\n\nDemo z izmišljenimi podatki odpreš brez prijave (povezava v profilu).",
+      "kljucniki": [
+        "#optisejv",
+        "#čebelarstvo",
+        "#med",
+        "#čebelar",
+        "#sledljivost"
+      ],
+      "alt": "Reel: čebelarka pri panju, zasloni aplikacije Satje in polnjenje kozarcev medu.",
+      "serija": "Orodje tedna"
+    },
+    {
+      "id": "10-ritem-nevidno-delo",
+      "datum": "2027-03-22",
+      "ura": "07:30",
+      "vrsta": "carousel",
+      "aplikacija": "ritem",
+      "steber": "Nasvet",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Za pare",
+          "naslov": "Kdo pri vas misli na vse?",
+          "podnaslov": "Nevidno delo"
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Kaj je nevidno delo",
+          "tocke": [
+            "Opaziti, da zmanjkuje hrane.",
+            "Spomniti se na rojstni dan.",
+            "Naročiti pregled."
+          ]
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Zakaj utruja",
+          "tocke": [
+            "Nikoli se ne konča.",
+            "Drugi ga ne vidi."
+          ]
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Kako ga razdeliti",
+          "tocke": [
+            "Vsak prevzame področje v celoti: od opažanja do izvedbe.",
+            "Opomnike prepusti skupnemu orodju."
+          ]
+        },
+        {
+          "tip": "konec",
+          "naslov": "Brezplačni test nevidnega dela",
+          "cta": "Povezava v profilu"
+        }
+      ],
+      "opis": "Na rojstni dan tvoje mame se je spet spomnil … ti? 🧠\n\nNevidno delo je vse, na kar nekdo mora misliti, preden se kaj naredi: opaziti, da zmanjkuje hrane, se spomniti na rojstni dan, naročiti pregled. Utruja, ker se nikoli ne konča in ga drugi ne vidi.\n\nRazdelita ga tako, da vsak prevzame področje v celoti, od opažanja do izvedbe, opomnike pa prepustita skupnemu orodju.\n\nPreverita, kako je pri vaju (brezplačni test v profilu).",
+      "kljucniki": [
+        "#optisejv",
+        "#par",
+        "#odnosi",
+        "#nevidnodelo",
+        "#gospodinjstvo"
+      ],
+      "alt": "Carousel o nevidnem delu v paru in kako ga razdeliti.",
+      "serija": "Nasvet"
+    },
+    {
+      "id": "k9-prijava-okvare",
+      "datum": "2027-03-23",
+      "ura": "19:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "aplikacija": "cimer",
+      "steber": "Kratki video",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Študentski domovi",
+          "naslov": "Prijava okvare v *1 minuti*",
+          "trajanje": 1.9
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Vpiši",
+          "tocke": [
+            "lokacijo in kategorijo",
+            "opis v enem stavku",
+            "fotografijo in nujnost"
+          ],
+          "trajanje": 2.8
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Statusi",
+          "tocke": [
+            "prijavljeno → prevzeto",
+            "v delu → odpravljeno"
+          ],
+          "trajanje": 2.6
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Zakaj",
+          "tocke": [
+            "Stanovalec vidi, kaj se dogaja, in ne prijavlja znova."
+          ],
+          "trajanje": 2.4
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Pošlji *svetu doma* 📌",
+          "besedilo": "Cimer: študentski dom brez listkov na vratih.",
+          "cta": "cimer.optisejv.si",
+          "trajanje": 2.8
+        }
+      ],
+      "zvok": "Hiter, ritmičen zvok, ki je trenutno priljubljen.",
+      "opis": "Okvara v študentskem domu? Prijava v eni minuti 🔧\n\nVpiši lokacijo, kategorijo, opis v enem stavku, fotografijo in nujnost.\nStatusi: prijavljeno → prevzeto → v delu → odpravljeno.\n\nKo stanovalec vidi status, okvare ne prijavlja znova.\n\n🔖 Pošlji svetu ali upravi svojega doma 👇",
+      "kljucniki": [
+        "#optisejv",
+        "#študentskidom",
+        "#študenti",
+        "#samouprava",
+        "#dom"
+      ],
+      "alt": "Kratek video o prijavi okvar v študentskem domu.",
+      "serija": "60 sekund"
+    },
+    {
+      "id": "11-torta-velika-noc",
+      "datum": "2027-03-24",
+      "ura": "12:00",
+      "vrsta": "carousel",
+      "aplikacija": "torta",
+      "steber": "Predstavitev aplikacije",
+      "strani": [
+        {
+          "tip": "foto",
+          "foto": "potica",
+          "naslov": "Velikonočna naročila",
+          "besedilo": "Vsaka torta s ceno, ne na oko.",
+          "nadnaslov": "Arhitekt torte"
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Pred prazniki",
+          "tocke": [
+            "Več naročil, več pekačev, več vprašanj o ceni."
+          ]
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Z Arhitektom torte",
+          "tocke": [
+            "Recept se sam preračuna za izbrani pekač.",
+            "Cena in food cost sta vidna sproti.",
+            "Surovine s cenami na enem mestu."
+          ]
+        },
+        {
+          "tip": "konec",
+          "naslov": "Preizkusi pred veliko nočjo",
+          "cta": "torta.optisejv.si"
+        }
+      ],
+      "opis": "Velika noč je 28. marca. Pekači so že polni? 🥚\n\nPred prazniki pride več naročil in več vprašanj »koliko pa stane, če je za 20 oseb«. Arhitekt torte recept sam preračuna za izbrani pekač, cena in food cost pa sta vidna sproti.\n\nZa slaščičarne in domače peke po naročilu. Povezava v profilu.",
+      "kljucniki": [
+        "#optisejv",
+        "#velikanoč",
+        "#potica",
+        "#torte",
+        "#peka"
+      ],
+      "alt": "Velikonočna potica in predstavitev aplikacije Arhitekt torte.",
+      "serija": "Praznik",
+      "fiksno": true
+    },
+    {
+      "id": "12-brda-pomlad",
+      "datum": "2027-03-26",
+      "ura": "18:00",
+      "vrsta": "slika",
+      "aplikacija": "optisejv",
+      "steber": "Znamka",
+      "strani": [
+        {
+          "tip": "foto",
+          "foto": "brda-pomlad",
+          "naslov": "Pomlad je čas za red.",
+          "besedilo": "Tudi v poslu. Brezplačna orodja: portal.optisejv.si/orodja",
+          "nadnaslov": "",
+          "velik": true
+        }
+      ],
+      "opis": "Pomlad v Brdih, pomlad v poslu 🌱\n\nČe je kdaj čas, da urediš cene, evidence in dogovore, je to zdaj. Začni z brezplačnimi kalkulatorji za svoj poklic: urna postavka, cena paketa, situacija, karenca, delitev stroškov in še več.\n\nportal.optisejv.si/orodja (povezava v profilu).",
+      "kljucniki": [
+        "#optisejv",
+        "#brda",
+        "#goriškabrda",
+        "#pomlad",
+        "#ifeelslovenia"
+      ],
+      "alt": "Griči Goriških brd spomladi in vabilo na brezplačna orodja.",
+      "serija": "Iz Slovenije"
+    },
+    {
+      "id": "15-velika-noc",
+      "datum": "2027-03-28",
+      "ura": "10:00",
+      "vrsta": "slika",
+      "aplikacija": "optisejv",
+      "steber": "Znamka",
+      "strani": [
+        {
+          "tip": "foto",
+          "foto": "ljubljana-grad",
+          "nadnaslov": "28. marec",
+          "naslov": "Vesela velika noč",
+          "besedilo": "Mirne praznike z vašimi.",
+          "velik": true
+        }
+      ],
+      "opis": "Vesela velika noč 🐣\n\nMirne praznike, dober zajtrk in čim manj računov na mizi.",
+      "kljucniki": [
+        "#optisejv",
+        "#velikanoč",
+        "#slovenija"
+      ],
+      "alt": "Ljubljanski grad in voščilo OptiSejv: Vesela velika noč.",
+      "serija": "Praznik",
+      "fiksno": true
+    },
+    {
+      "id": "13-zidar-podizvajalec",
+      "datum": "2027-03-29",
+      "ura": "07:30",
+      "vrsta": "reel",
+      "aplikacija": "zidar",
+      "steber": "Nasvet",
+      "prizori": [
+        {
+          "tip": "foto",
+          "foto": "vodja-gradbisca",
+          "naslov": "Sezona se začenja: preveri situacijo podizvajalca",
+          "besedilo": "5 korakov, preden jo potrdiš",
+          "nadnaslov": "",
+          "trajanje": 3.2
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Postavke",
+          "besedilo": "Se ujemajo z naročilnico.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Količine",
+          "besedilo": "Se ujemajo s tvojimi izmerami za iste postavke.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Cene",
+          "besedilo": "Se ujemajo s pogodbo.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "korak",
+          "stevilka": "4",
+          "naslov": "Zadržek",
+          "besedilo": "Je pravilno obračunan.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "korak",
+          "stevilka": "5",
+          "naslov": "Dokumenti",
+          "besedilo": "Podizvajalca so veljavni.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "konec",
+          "naslov": "Šele nato jo vključi v svojo situacijo investitorju",
+          "cta": "zidar.optisejv.si",
+          "trajanje": 3.2
+        }
+      ],
+      "zvok": "Odločna glasba.",
+      "opis": "Sezona se začenja, situacije podizvajalcev pa tudi 🏗️\n\nPreden jo potrdiš:\n1. postavke se ujemajo z naročilnico\n2. količine z vašimi izmerami za iste postavke\n3. cene s pogodbo\n4. zadržek je pravilno obračunan\n5. dokumenti podizvajalca so veljavni\n\nŠele nato jo vključi v svojo situacijo investitorju.",
+      "kljucniki": [
+        "#optisejv",
+        "#gradbeništvo",
+        "#gradbinci",
+        "#situacija",
+        "#podizvajalci"
+      ],
+      "alt": "Reel s petimi koraki za preverjanje situacije podizvajalca.",
+      "serija": "Nasvet"
+    },
+    {
+      "id": "p-cimer",
+      "datum": "2027-03-30",
+      "ura": "12:00",
+      "vrsta": "reel",
+      "video": "cimer",
+      "aplikacija": "cimer",
+      "steber": "Predstavitev aplikacije",
+      "naslov": "Cimer v 13 sekundah",
+      "opis": "Kdo je ta teden dežuren? 🏠\n\nV Cimru stanovalci označijo, kdaj lahko dežurajo, predstavnik doma vidi pokritost terminov, pralnica in obvestila pa so na enem mestu.\n\nPreizkusi brez prijave. Povezava v profilu 👆",
+      "kljucniki": [
+        "#optisejv",
+        "#študentskidom",
+        "#študenti",
+        "#cimer"
+      ],
+      "alt": "Video s posnetki zaslonov aplikacije Cimer: začetna stran, želje in razpored dežurstev.",
+      "serija": "Orodje tedna"
+    },
+    {
+      "id": "14-vse-aplikacije",
+      "datum": "2027-03-31",
+      "ura": "12:00",
+      "vrsta": "carousel",
+      "aplikacija": "optisejv",
+      "steber": "Predstavitev",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Pregled",
+          "naslov": "Vse aplikacije OptiSejv na enem mestu",
+          "podnaslov": "Za katerega od teh poklicev delaš?"
+        },
+        {
+          "tip": "orodje",
+          "nadnaslov": "Aplikacija",
+          "aplikacija": "studio",
+          "naslov": "Studio",
+          "besedilo": "Pilates, joga in barre studii",
+          "pot": "studio"
+        },
+        {
+          "tip": "orodje",
+          "nadnaslov": "Aplikacija",
+          "aplikacija": "freelancer",
+          "naslov": "Freelancer",
+          "besedilo": "Delo po urah in projektih",
+          "pot": "freelancer"
+        },
+        {
+          "tip": "orodje",
+          "nadnaslov": "Aplikacija",
+          "aplikacija": "satje",
+          "naslov": "Satje",
+          "besedilo": "Čebelarji",
+          "pot": "satje"
+        },
+        {
+          "tip": "orodje",
+          "nadnaslov": "Aplikacija",
+          "aplikacija": "zidar",
+          "naslov": "Zidar",
+          "besedilo": "Gradbinci",
+          "pot": "zidar"
+        },
+        {
+          "tip": "orodje",
+          "nadnaslov": "Aplikacija",
+          "aplikacija": "cimer",
+          "naslov": "Cimer",
+          "besedilo": "Študentski domovi",
+          "pot": "cimer"
+        },
+        {
+          "tip": "orodje",
+          "nadnaslov": "Aplikacija",
+          "aplikacija": "ritem",
+          "naslov": "Ritem in Midva",
+          "besedilo": "Pari",
+          "pot": "ritem"
+        },
+        {
+          "tip": "orodje",
+          "nadnaslov": "Aplikacija",
+          "aplikacija": "torta",
+          "naslov": "Arhitekt torte",
+          "besedilo": "Slaščičarji",
+          "pot": "torta"
+        },
+        {
+          "tip": "konec",
+          "naslov": "Vse imajo demo brez prijave",
+          "cta": "portal.optisejv.si"
+        }
+      ],
+      "opis": "Štiri mesece na Instagramu, en pregled 🗂️\n\nStudio · pilates, joga in barre studii\nFreelancer · delo po urah in projektih\nSatje · čebelarji\nZidar · gradbinci\nCimer · študentski domovi\nRitem in Midva · pari\nArhitekt torte · slaščičarji\n\nVse imajo demo brez prijave na portal.optisejv.si. Hvala, da nas spremljate 🤍",
+      "kljucniki": [
+        "#optisejv",
+        "#aplikacije",
+        "#slovenskopodjetje",
+        "#samostojnipodjetnik",
+        "#digitalizacija"
+      ],
+      "alt": "Pregled vseh aplikacij OptiSejv z oznakami in poklici.",
+      "serija": "Orodje tedna"
+    }
+  ],
+  "zgodbe": [
+    {
+      "id": "z01-pomlad",
+      "datum": "2027-03-02",
+      "naslov": "Pomlad v poslu",
+      "besedilo": "Kaj boš ta mesec uredil?",
+      "nalepka": "Anketa: Cene · Evidence · Stranke · Vse 😅",
+      "aplikacija": "optisejv"
+    },
+    {
+      "id": "z02-podatki",
+      "datum": "2027-03-11",
+      "naslov": "Vprašanje tedna",
+      "besedilo": "Ali veš, kje so shranjeni podatki tvojih strank?",
+      "nalepka": "Anketa: Vem · Nimam pojma",
+      "aplikacija": "optisejv"
+    },
+    {
+      "id": "z03-med",
+      "datum": "2027-03-18",
+      "naslov": "Čebelarji",
+      "besedilo": "Zapise o panjih vodiš …",
+      "nalepka": "Kviz: V zvezku · V telefonu · V glavi",
+      "aplikacija": "satje"
+    },
+    {
+      "id": "z03b-100-dni",
+      "datum": "2027-03-24",
+      "naslov": "100 dni @optisejv",
+      "besedilo": "Kaj naj pripravimo v naslednjih 100 dneh?",
+      "nalepka": "Polje za vprašanje",
+      "aplikacija": "optisejv"
+    },
+    {
+      "id": "z03c-materinski",
+      "datum": "2027-03-25",
+      "naslov": "Materinski dan",
+      "besedilo": "Hvala vsem mamam, ki usklajujete vse in še posel zraven 💐",
+      "nalepka": "Nalepka: srček",
+      "aplikacija": "optisejv"
+    },
+    {
+      "id": "z04-velika-noc",
+      "datum": "2027-03-27",
+      "naslov": "Velika noč",
+      "besedilo": "Potica ali torta?",
+      "nalepka": "Anketa: Potica · Torta",
+      "aplikacija": "torta"
+    }
+  ]
+}

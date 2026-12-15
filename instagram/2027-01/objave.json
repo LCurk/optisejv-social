@@ -1,0 +1,970 @@
+{
+  "mesec": "Januar 2027",
+  "profil": "@optisejv",
+  "objave": [
+    {
+      "id": "01-januarski-seznam",
+      "datum": "2027-01-04",
+      "ura": "07:30",
+      "vrsta": "reel",
+      "aplikacija": "optisejv",
+      "steber": "Nasvet",
+      "prizori": [
+        {
+          "tip": "foto",
+          "foto": "triglav-jutro",
+          "naslov": "Januarski seznam za tvoj posel",
+          "besedilo": "3 stvari, ki jih je lažje urediti zdaj kot marca",
+          "nadnaslov": "",
+          "velik": true,
+          "trajanje": 3
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Freelancer: napovej novo ceno",
+          "besedilo": "Vsaj mesec dni prej, utemeljeno z vrednostjo.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Studio: pripravi uvodni paket",
+          "besedilo": "Januar pripelje nove stranke. Tri vadbe po znižani ceni v treh tednih.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Čebelar: preveri zapise",
+          "besedilo": "Zimski mir je čas za dnevnik panjev in načrt sezone.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "konec",
+          "naslov": "Nasvete za svoj poklic najdeš na portalu",
+          "cta": "portal.optisejv.si",
+          "trajanje": 3
+        }
+      ],
+      "zvok": "Mirna, optimistična instrumentalna glasba.",
+      "opis": "Januar je mesec, ko imaš še čas za stvari, ki marca ne pridejo na vrsto 🗓️\n\n1️⃣ Freelancer ali s.p.: novo ceno napovej vsaj mesec dni prej in jo utemelji z vrednostjo, ne z opravičilom.\n2️⃣ Studio: pripravi uvodni paket za nove stranke, na primer tri vadbe po znižani ceni v treh tednih.\n3️⃣ Čebelar: zimski mir je čas za urejene zapise o panjih in načrt sezone.\n\nKateri poklic naj dodamo na seznam? 👇",
+      "kljucniki": [
+        "#optisejv",
+        "#samostojnipodjetnik",
+        "#novoleto",
+        "#načrtovanje",
+        "#slovenskopodjetje"
+      ],
+      "alt": "Reel: sončni vzhod nad Triglavom in trije januarski nasveti za freelancerje, studie in čebelarje.",
+      "serija": "Praznik",
+      "fiksno": true
+    },
+    {
+      "id": "k1-urna-postavka",
+      "datum": "2027-01-05",
+      "ura": "19:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "aplikacija": "freelancer",
+      "steber": "Kratki video",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Freelancerji",
+          "naslov": "Tvoja urna postavka je *prenizka*",
+          "podnaslov": "če pozabiš na dopust in e-pošto",
+          "trajanje": 1.9
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "1.196 ur",
+          "naslov": "Zaračunljivih na leto",
+          "besedilo": "40 h na teden, 6 tednov dopusta, 35 % časa nezaračunljivega.",
+          "trajanje": 2.3
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "34,11 €",
+          "naslov": "Pod tem delaš z izgubo",
+          "besedilo": "Pri 2.500 € neto in 900 € stroškov na mesec.",
+          "trajanje": 2.3
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "42,64 €",
+          "naslov": "Priporočena postavka",
+          "besedilo": "S 20 % rezerve.",
+          "trajanje": 2.3
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani si in *izračunaj svojo*",
+          "pot": "freelancer/orodja/kalkulator-urne-postavke",
+          "cta": "Povezava v profilu",
+          "trajanje": 2.8
+        }
+      ],
+      "zvok": "Hiter, ritmičen zvok, ki je trenutno priljubljen.",
+      "opis": "Tvoja urna postavka je verjetno prenizka 👀\n\nPrimer: 2.500 € neto, 900 € stroškov, 40 ur na teden, 6 tednov dopusta in 35 % časa, ki ga ne zaračunaš (ponudbe, e-pošta, administracija).\n→ 1.196 zaračunljivih ur na leto\n→ pod 34,11 € na uro delaš z izgubo\n→ z 20 % rezerve: 42,64 €\n\n🔖 Shrani si, ko boš naslednjič pisal ponudbo.\n\nKoliko zaračunaš ti? Napiši v komentar.\n\nKalkulator urne postavke (brezplačno): portal.optisejv.si/freelancer/orodja/kalkulator-urne-postavke",
+      "kljucniki": [
+        "#optisejv",
+        "#freelancer",
+        "#samostojnipodjetnik",
+        "#urnapostavka",
+        "#sp"
+      ],
+      "alt": "Kratek video z izračunom urne postavke freelancerja.",
+      "serija": "60 sekund"
+    },
+    {
+      "id": "03-studio-prva-vadba",
+      "datum": "2027-01-06",
+      "ura": "07:30",
+      "vrsta": "carousel",
+      "aplikacija": "studio",
+      "steber": "Nasvet",
+      "strani": [
+        {
+          "tip": "foto-kartica",
+          "foto": "studio-vadba",
+          "naslov": "Januar pripelje nove stranke. Kako jih obdržiš?",
+          "besedilo": "Prva vadba odloči, ali bo stranka kupila paket.",
+          "nadnaslov": "Za studie"
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Navodila pred obiskom",
+          "besedilo": "Kje parkirati, kaj prinesti, kdaj priti."
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Osebni sprejem",
+          "besedilo": "Inštruktor jo pozdravi z imenom."
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Prilagoditev med vadbo",
+          "besedilo": "Lažja različica vaj brez občutka, da zaostaja."
+        },
+        {
+          "tip": "korak",
+          "stevilka": "4",
+          "naslov": "Sporočilo naslednji dan",
+          "besedilo": "Kako je bilo, in ponudba paketa."
+        },
+        {
+          "tip": "korak",
+          "stevilka": "5",
+          "naslov": "Klic po dveh tednih",
+          "besedilo": "Če se ni vrnila, ji pišite ali jo pokličite."
+        },
+        {
+          "tip": "konec",
+          "naslov": "Studio: rezervacije, paketi in prisotnost na enem mestu",
+          "cta": "studio.optisejv.si"
+        }
+      ],
+      "opis": "Januar je mesec novih strank v studiih. Večina jih odloči že na prvi vadbi 🧘‍♀️\n\nKaj pomaga:\n1. jasna navodila pred obiskom\n2. osebni sprejem\n3. prilagoditev med vadbo\n4. sporočilo naslednji dan s ponudbo paketa\n5. klic ali sporočilo, če se v dveh tednih ne vrne\n\nShrani za naslednjo novo stranko 🔖 Cel članek je na portalu (povezava v profilu).",
+      "kljucniki": [
+        "#optisejv",
+        "#pilatesslovenija",
+        "#jogaslovenija",
+        "#vodenjestudia",
+        "#novestranke"
+      ],
+      "alt": "Skupinska vadba pilatesa in pet korakov za prvo vadbo nove stranke.",
+      "serija": "Nasvet"
+    },
+    {
+      "id": "02-vsako-orodje-en-poklic",
+      "datum": "2027-01-08",
+      "ura": "18:00",
+      "vrsta": "carousel",
+      "aplikacija": "optisejv",
+      "steber": "Znamka",
+      "strani": [
+        {
+          "tip": "foto",
+          "foto": "pohorje-gozd",
+          "naslov": "Eno orodje. En poklic.",
+          "besedilo": "Zato ni odvečnih gumbov.",
+          "nadnaslov": "Kako razmišljamo",
+          "velik": true
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Zakaj ne ena aplikacija za vse?",
+          "tocke": [
+            "Vodja studia potrebuje urnik in pakete.",
+            "Čebelar potrebuje evidence in serije.",
+            "Gradbinec potrebuje dnevnik in situacije."
+          ]
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Kaj dobiš",
+          "tocke": [
+            "Izraze svojega poklica, ne splošne.",
+            "Pravila, ki veljajo v Sloveniji.",
+            "Demo z izmišljenimi podatki, preden se odločiš."
+          ]
+        },
+        {
+          "tip": "konec",
+          "naslov": "Poišči orodje za svoj poklic",
+          "cta": "portal.optisejv.si"
+        }
+      ],
+      "opis": "Eno orodje. En poklic. 🌲\n\nSplošne aplikacije poskušajo ustreči vsem, zato imajo stotine nastavitev. Mi gremo obratno: vsako orodje OptiSejv nastane za en poklic in reši njegovo vsakdanje delo.\n\nUrnik studia. Evidence čebelarja. Gradbeni dnevnik. Ure freelancerja. Dežurstva študentskega doma. Dogovori para.\n\nKaj je tvoj poklic? Napiši v komentar 👇",
+      "kljucniki": [
+        "#optisejv",
+        "#slovenija",
+        "#pohorje",
+        "#slovenskopodjetje",
+        "#digitalizacija"
+      ],
+      "alt": "Zimski gozd na Pohorju in besedilo o tem, zakaj vsako orodje OptiSejv nastane za en poklic.",
+      "serija": "Iz Slovenije"
+    },
+    {
+      "id": "04-freelancer-zvisaj-ceno",
+      "datum": "2027-01-11",
+      "ura": "07:30",
+      "vrsta": "carousel",
+      "aplikacija": "freelancer",
+      "steber": "Nasvet",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Za freelancerje in s.p.",
+          "naslov": "Kako zvišati ceno, ne da izgubiš stranke",
+          "podnaslov": "3 pravila"
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "1×",
+          "naslov": "Enkrat na leto",
+          "besedilo": "Redno in predvidljivo, ne po potrebi."
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "30 dni",
+          "naslov": "Napovej vsaj mesec prej",
+          "besedilo": "Stranka ima čas, da se pripravi."
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "~10 %",
+          "naslov": "Zvišanje, ki ga večina sprejme",
+          "besedilo": "Utemelji ga z vrednostjo, ne z opravičilom."
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Kaj pa stranke, ki rečejo ne?",
+          "tocke": [
+            "Tiste, ki ne sprejmejo nobenega zvišanja, se pogosto ne splačajo.",
+            "Sprosti čas za boljše."
+          ]
+        },
+        {
+          "tip": "konec",
+          "naslov": "Izračunaj novo postavko",
+          "cta": "Kalkulator urne postavke · povezava v profilu"
+        }
+      ],
+      "opis": "Kdaj si nazadnje zvišal ceno? 💶\n\n✔️ enkrat na leto\n✔️ napoved vsaj mesec dni prej\n✔️ utemeljitev z vrednostjo, ne z opravičilom\n\nZvišanje do približno 10 % večina strank sprejme brez težav. Tiste, ki ne sprejmejo nobenega zvišanja, so pogosto stranke, ki se ne splačajo.\n\nNovo postavko izračunaj v brezplačnem kalkulatorju (povezava v profilu).",
+      "kljucniki": [
+        "#optisejv",
+        "#freelancer",
+        "#samostojnipodjetnik",
+        "#cene",
+        "#sp"
+      ],
+      "alt": "Carousel s tremi pravili za zvišanje cene: enkrat na leto, napoved mesec prej, približno deset odstotkov.",
+      "serija": "Nasvet"
+    },
+    {
+      "id": "k2-prag-ddv",
+      "datum": "2027-01-12",
+      "ura": "19:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "aplikacija": "freelancer",
+      "steber": "Kratki video",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Samostojni podjetniki",
+          "naslov": "Dve številki, ki ju mora poznati *vsak s.p.*",
+          "trajanje": 1.9
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "60.000 €",
+          "naslov": "Do tu brez DDV",
+          "besedilo": "Šteje promet v koledarskem letu.",
+          "trajanje": 2.3
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "66.000 €",
+          "naslov": "Nad tem zavezanec takoj",
+          "besedilo": "Od transakcije, s katero ga presežeš.",
+          "trajanje": 2.3
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Vmes?",
+          "tocke": [
+            "Zavezanec s 1. januarjem naslednjega leta."
+          ],
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani si in *spremljaj promet*",
+          "pot": "freelancer/orodja/kalkulator-praga-ddv",
+          "cta": "Povezava v profilu",
+          "trajanje": 2.8
+        }
+      ],
+      "zvok": "Hiter, ritmičen zvok, ki je trenutno priljubljen.",
+      "opis": "Dve številki, ki ju mora poznati vsak s.p. 🧾\n\n• do 60.000 € prometa v koledarskem letu ostaneš v posebni ureditvi za mala podjetja\n• nad 66.000 € postaneš zavezanec za DDV takoj, od transakcije, s katero ga presežeš\n• vmes postaneš zavezanec s 1. januarjem naslednjega leta\n\nLeto je šele začelo teči. 🔖 Shrani si in preveri promet vsak mesec.\n\nPodrobnosti preveri z računovodjo. Kalkulator praga za DDV: portal.optisejv.si/freelancer/orodja/kalkulator-praga-ddv",
+      "kljucniki": [
+        "#optisejv",
+        "#sp",
+        "#ddv",
+        "#samostojnipodjetnik",
+        "#računovodstvo"
+      ],
+      "alt": "Kratek video o pragovih za DDV pri s.p.",
+      "serija": "60 sekund"
+    },
+    {
+      "id": "05-freelancer-ponudba",
+      "datum": "2027-01-13",
+      "ura": "07:30",
+      "vrsta": "carousel",
+      "aplikacija": "freelancer",
+      "steber": "Nasvet",
+      "strani": [
+        {
+          "tip": "foto-kartica",
+          "foto": "freelancerka-kavarna",
+          "naslov": "Ponudba, ki jo stranka razume v eni minuti",
+          "besedilo": "7 delov dobre ponudbe",
+          "nadnaslov": "Freelancer"
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Dobra ponudba ima",
+          "tocke": [
+            "1 · povzetek v dveh stavkih",
+            "2 · obseg dela",
+            "3 · postavke s cenami iz cenika",
+            "4 · roke",
+            "5 · kaj ni vključeno",
+            "6 · plačilne pogoje",
+            "7 · veljavnost"
+          ]
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Najpogosteje manjka",
+          "tocke": [
+            "»Kaj ni vključeno«.",
+            "Prav ta del prepreči dodatno delo zastonj."
+          ]
+        },
+        {
+          "tip": "zaslon",
+          "slika": "freelancer-zaslon",
+          "naslov": "Ko jo stranka sprejme",
+          "besedilo": "postane projekt z istimi postavkami."
+        },
+        {
+          "tip": "konec",
+          "naslov": "Brezplačni generator ponudbe",
+          "cta": "Povezava v profilu"
+        }
+      ],
+      "opis": "Stranka mora v eni minuti razumeti, kaj dobi, do kdaj in za koliko ☕💻\n\nDobra ponudba ima 7 delov:\n1. povzetek v dveh stavkih\n2. obseg dela\n3. postavke s cenami iz cenika\n4. roke\n5. kaj ni vključeno\n6. plačilne pogoje\n7. veljavnost\n\nNajpogosteje manjka 5. točka, ki prav te obvaruje dela zastonj. Brezplačni generator ponudbe je v profilu.",
+      "kljucniki": [
+        "#optisejv",
+        "#freelancer",
+        "#samostojnipodjetnik",
+        "#ponudba",
+        "#ljubljana"
+      ],
+      "alt": "Freelancerka z računalnikom v kavarni in sedem delov dobre ponudbe.",
+      "serija": "Nasvet"
+    },
+    {
+      "id": "p-vse",
+      "datum": "2027-01-14",
+      "ura": "12:00",
+      "vrsta": "reel",
+      "video": "vse-aplikacije",
+      "aplikacija": "optisejv",
+      "steber": "Predstavitev aplikacije",
+      "naslov": "Katera aplikacija je zate?",
+      "opis": "Šest aplikacij, en cilj: manj administracije 🇸🇮\n\nStudio za vadbene studie, Freelancer za samostojne, Zidar za gradbišče, Satje za čebelarje, Cimer za študentske domove in Ritem za pare. Vsaka je narejena za en poklic ali eno skupnost, zato nima stotih nepotrebnih gumbov.\n\nPreizkusiš jih brez prijave. Povezava v profilu 👆\n\nKatero bi preizkusil prvo? 👇",
+      "kljucniki": [
+        "#optisejv",
+        "#narejenovsloveniji",
+        "#aplikacija",
+        "#manjadministracije"
+      ],
+      "alt": "Video s posnetki zaslonov šestih aplikacij OptiSejv.",
+      "serija": "Orodje tedna"
+    },
+    {
+      "id": "06-satje-zimski-mir",
+      "datum": "2027-01-15",
+      "ura": "07:30",
+      "vrsta": "carousel",
+      "aplikacija": "satje",
+      "steber": "Nasvet",
+      "strani": [
+        {
+          "tip": "foto",
+          "foto": "panji-sneg",
+          "naslov": "Zimski mir pri panjih",
+          "besedilo": "Čebele mirujejo. Čebelar ima čas za zapise.",
+          "nadnaslov": "Januar pri čebelarju"
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Čebelarsko leto",
+          "tocke": [
+            "Zimski mir",
+            "Pomladni razvoj",
+            "Rojilno obdobje in paša",
+            "Točenje",
+            "Priprava na zimo"
+          ]
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Enak zapis ob vsakem pregledu",
+          "tocke": [
+            "datum",
+            "moč družine",
+            "matica ali sveža zalega",
+            "zaloga hrane",
+            "mirnost",
+            "znaki rojenja ali bolezni",
+            "kaj si naredil"
+          ]
+        },
+        {
+          "tip": "zaslon",
+          "slika": "satje-cebelnjaki",
+          "naslov": "V Satju",
+          "besedilo": "Vsi panji in zapisi na enem mestu, tudi na telefonu ob čebelnjaku."
+        },
+        {
+          "tip": "konec",
+          "naslov": "Zapis pregleda panja: vodnik na portalu",
+          "cta": "Povezava v profilu"
+        }
+      ],
+      "opis": "Zimski mir ❄️🐝\n\nČebele mirujejo, čebelar pa ima končno čas za tisto, kar poleti zmanjka: urejene zapise in načrt sezone.\n\nPri vsakem pregledu zapiši vedno ista polja: datum, moč družine, matica ali sveža zalega, zaloga hrane, mirnost, znaki rojenja ali bolezni in kaj si naredil. Enak zapis omogoči primerjavo med pregledi in družinami.\n\nNatančni časi sezone so odvisni od lege, paše in vremena.",
+      "kljucniki": [
+        "#optisejv",
+        "#čebelarstvo",
+        "#čebelar",
+        "#čebele",
+        "#slovenskičebelar"
+      ],
+      "alt": "Panji pod snegom in polja zapisa pregleda panja.",
+      "serija": "Nasvet"
+    },
+    {
+      "id": "07-zidar-fotografija",
+      "datum": "2027-01-18",
+      "ura": "07:30",
+      "vrsta": "reel",
+      "aplikacija": "zidar",
+      "steber": "Nasvet",
+      "prizori": [
+        {
+          "tip": "foto",
+          "foto": "gradbinec-armatura",
+          "naslov": "Fotografija, ki vzdrži spor",
+          "besedilo": "4 stvari, ki jih mora imeti",
+          "nadnaslov": "",
+          "trajanje": 3
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Datum",
+          "besedilo": "Samodejno, ne iz spomina.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Lokacija",
+          "besedilo": "Objekt, etaža, prostor.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Postavka popisa",
+          "besedilo": "Kaj fotografija dokazuje.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "korak",
+          "stevilka": "4",
+          "naslov": "Merilo",
+          "besedilo": "Meter ali predmet znane velikosti.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Fotografiraj predvsem",
+          "tocke": [
+            "armaturo, inštalacije, izolacijo",
+            "stanje pred začetkom",
+            "ovire in zastoje"
+          ],
+          "trajanje": 3.2
+        },
+        {
+          "tip": "konec",
+          "naslov": "Hrani jo pri dnevnem zapisu, ne v galeriji",
+          "cta": "zidar.optisejv.si",
+          "trajanje": 3
+        }
+      ],
+      "zvok": "Ritmična, delovna glasba.",
+      "opis": "Fotografija s telefona je vredna toliko, kot jo lahko povežeš z delom 📸🏗️\n\nDa vzdrži spor, ima:\n1. datum\n2. lokacijo\n3. povezavo s postavko popisa\n4. merilo na posnetku\n\nFotografiraj predvsem dela, ki jih boš prekril (armatura, inštalacije, izolacija), stanje pred začetkom in ovire. In hrani jih pri dnevnem zapisu, ne v galeriji telefona med fotografijami z dopusta.",
+      "kljucniki": [
+        "#optisejv",
+        "#gradbeništvo",
+        "#gradbinci",
+        "#gradbišče",
+        "#gradbenidnevnik"
+      ],
+      "alt": "Reel: gradbinec fotografira armaturo in štiri pravila za fotodokumentacijo gradbišča.",
+      "serija": "Nasvet"
+    },
+    {
+      "id": "08-portal-clanki",
+      "datum": "2027-01-20",
+      "ura": "12:00",
+      "vrsta": "carousel",
+      "aplikacija": "optisejv",
+      "steber": "Brezplačna orodja",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Na portalu",
+          "naslov": "Znanje za tvoj poklic, brezplačno",
+          "podnaslov": "Vodniki, članki in kalkulatorji"
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Kaj najdeš",
+          "tocke": [
+            "Vodnike od začetka do konca.",
+            "Kratke članke za eno vprašanje.",
+            "Kalkulatorje in generatorje besedil."
+          ]
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Zakaj jim lahko zaupaš",
+          "tocke": [
+            "Pri pravilih in zakonodaji navedemo uradni vir.",
+            "Zapišemo datum zadnje preverbe."
+          ]
+        },
+        {
+          "tip": "orodje",
+          "nadnaslov": "Članki",
+          "aplikacija": "studio",
+          "naslov": "Studio",
+          "besedilo": "Neprihodi, paketi, pravila odpovedi …",
+          "pot": "studio/clanki"
+        },
+        {
+          "tip": "orodje",
+          "nadnaslov": "Članki",
+          "aplikacija": "satje",
+          "naslov": "Satje",
+          "besedilo": "Nalepka, karenca, zazimitev …",
+          "pot": "satje/clanki"
+        },
+        {
+          "tip": "orodje",
+          "nadnaslov": "Članki",
+          "aplikacija": "freelancer",
+          "naslov": "Freelancer",
+          "besedilo": "Urna postavka, ponudba, prag za DDV …",
+          "pot": "freelancer/clanki"
+        },
+        {
+          "tip": "konec",
+          "naslov": "Vsi članki na enem mestu",
+          "cta": "portal.optisejv.si/clanki"
+        }
+      ],
+      "opis": "Na portalu OptiSejv ni samo aplikacij 📚\n\nZa vsak poklic zbiramo praktično znanje: vodnike, kratke članke in brezplačne kalkulatorje. Pri pravilih in zakonodaji navedemo uradni vir in datum zadnje preverbe.\n\nStudii, čebelarji, gradbinci, freelancerji, študentski domovi, pari. Vse brez registracije.\n\nPovezava v profilu 👆",
+      "kljucniki": [
+        "#optisejv",
+        "#brezplačno",
+        "#nasveti",
+        "#samostojnipodjetnik",
+        "#slovenskopodjetje"
+      ],
+      "alt": "Carousel o vodnikih, člankih in brezplačnih orodjih na portalu OptiSejv.",
+      "serija": "Orodje tedna"
+    },
+    {
+      "id": "09-midva-kritika-prosnja",
+      "datum": "2027-01-22",
+      "ura": "07:30",
+      "vrsta": "carousel",
+      "aplikacija": "midva",
+      "steber": "Nasvet",
+      "strani": [
+        {
+          "tip": "foto-kartica",
+          "foto": "par-kuhinja",
+          "naslov": "Kritika ali prošnja?",
+          "besedilo": "Isti problem, dva zelo različna odziva.",
+          "nadnaslov": "Za pare"
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Kritika",
+          "tocke": [
+            "»Vedno si tako nemaren.«",
+            "Napade osebo.",
+            "Odgovor: obramba."
+          ]
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Prošnja",
+          "tocke": [
+            "»Prosim, pospravi posodo pred spanjem, ker zjutraj rada začnem v čisti kuhinji.«",
+            "Opiše dejanje in potrebo.",
+            "Odgovor: dejanje."
+          ]
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Prošnja ima tri dele",
+          "tocke": [
+            "kaj",
+            "zakaj",
+            "kdaj"
+          ]
+        },
+        {
+          "tip": "konec",
+          "naslov": "Brezplačni pomočnik za izjavo",
+          "cta": "Povezava v profilu"
+        }
+      ],
+      "opis": "»Vedno si tako nemaren« ali »prosim, pospravi posodo pred spanjem, ker zjutraj rada začnem v čisti kuhinji«? 🫖\n\nKritika napade osebo, zato partner odgovori z obrambo. Prošnja opiše dejanje in potrebo, zato partner lažje odgovori z dejanjem.\n\nProšnja ima tri dele: kaj, zakaj in kdaj.\n\nPreizkusi brezplačnega pomočnika za izjavo (povezava v profilu).",
+      "kljucniki": [
+        "#optisejv",
+        "#odnosi",
+        "#par",
+        "#komunikacija",
+        "#ljubezen"
+      ],
+      "alt": "Par se pogovarja v kuhinji; razlika med kritiko in prošnjo.",
+      "serija": "Nasvet"
+    },
+    {
+      "id": "10-freelancer-e-racuni",
+      "datum": "2027-01-25",
+      "ura": "07:30",
+      "vrsta": "reel",
+      "aplikacija": "freelancer",
+      "steber": "Nasvet",
+      "prizori": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Za s.p. in normirance",
+          "naslov": "E-računi od 2028: kaj se spremeni zate?",
+          "podnaslov": "",
+          "trajanje": 3
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "1. 1. 2028",
+          "naslov": "Obvezni e-računi",
+          "besedilo": "Med podjetji, tudi za s.p. in normirance.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "XML",
+          "naslov": "Kaj je e-račun",
+          "besedilo": "Strukturiran zapis, npr. e-SLOG 2.0.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "PDF ≠",
+          "naslov": "PDF ni e-račun",
+          "besedilo": "In pošiljanje po e-pošti ni dovoljeno.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "Potrošniki",
+          "naslov": "Tu obveznosti ni",
+          "besedilo": "Velja samo za račune podjetjem.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "konec",
+          "naslov": "Do takrat izberi kanal in uredi podatke strank",
+          "cta": "Vodnik · povezava v profilu",
+          "trajanje": 3
+        }
+      ],
+      "zvok": "Hitra, jasna instrumentalna glasba.",
+      "opis": "E-računi so bliže, kot se zdi 🧾\n\nOd 1. januarja 2028 morajo vsi poslovni subjekti, tudi samostojni podjetniki in normiranci, drugim podjetjem pošiljati in od njih prejemati e-račune.\n\n• e-račun je strukturiran XML (npr. e-SLOG 2.0)\n• PDF ni e-račun\n• pošiljanje po e-pošti ni dovoljeno\n• pri strankah potrošnikih obveznosti ni\n\nDo takrat izberi kanal in uredi podatke strank. Podrobnosti preveri pri FURS ali računovodji.",
+      "kljucniki": [
+        "#optisejv",
+        "#samostojnipodjetnik",
+        "#eračun",
+        "#freelancer",
+        "#sp"
+      ],
+      "alt": "Reel o obveznih e-računih med podjetji od 1. januarja 2028.",
+      "serija": "Nasvet"
+    },
+    {
+      "id": "k3-predujem",
+      "datum": "2027-01-26",
+      "ura": "19:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "aplikacija": "freelancer",
+      "steber": "Kratki video",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Nova stranka?",
+          "naslov": "Ne začni dela *brez tega*",
+          "podnaslov": "predujem po fazah",
+          "trajanje": 1.9
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Primer pogojev",
+          "tocke": [
+            "40 % ob potrditvi ponudbe",
+            "40 % ob potrditvi oblikovanja",
+            "20 % ob predaji"
+          ],
+          "trajanje": 3
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "8 dni",
+          "naslov": "Rok plačila",
+          "besedilo": "Zapiši ga v ponudbo in na račun.",
+          "trajanje": 2.3
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Ko zamuja",
+          "tocke": [
+            "dan po roku: prijazen opomnik",
+            "teden po roku: opomin z novim rokom"
+          ],
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani si za *naslednjo ponudbo*",
+          "besedilo": "Freelancer: od ponudbe do plačila.",
+          "cta": "freelancer.optisejv.si",
+          "trajanje": 2.8
+        }
+      ],
+      "zvok": "Hiter, ritmičen zvok, ki je trenutno priljubljen.",
+      "opis": "Nova stranka? Ne začni dela brez predujma 💸\n\nPrimer pogojev: 40 % ob potrditvi ponudbe, 40 % ob potrditvi oblikovanja, 20 % ob predaji. Rok plačila 8 dni, zapisan v ponudbi in na računu.\n\nKo stranka zamuja: prijazen opomnik dan po roku, opomin z novim rokom teden po roku.\n\n🔖 Shrani si za naslednjo ponudbo. Kako za predujem izdaš račun, preveri z računovodjo.",
+      "kljucniki": [
+        "#optisejv",
+        "#freelancer",
+        "#sp",
+        "#predujem",
+        "#plačila"
+      ],
+      "alt": "Kratek video o predujmu in plačilnih pogojih.",
+      "serija": "60 sekund"
+    },
+    {
+      "id": "p-freelancer",
+      "datum": "2027-01-27",
+      "ura": "12:00",
+      "vrsta": "reel",
+      "video": "freelancer",
+      "aplikacija": "freelancer",
+      "steber": "Predstavitev aplikacije",
+      "naslov": "Freelancer v 10 sekundah",
+      "opis": "Koliko ur si ta mesec delal in koliko od tega še ni zaračunano? 🤔\n\nFreelancer ti na enem zaslonu pokaže ure, nezaračunano delo in odprte račune, na seznamu za ukrepanje pa, kaj zaračunati in kdo zamuja s plačilom.\n\nPreizkusi brez prijave. Povezava v profilu 👆",
+      "kljucniki": [
+        "#optisejv",
+        "#freelancer",
+        "#samostojnipodjetnik",
+        "#sp"
+      ],
+      "alt": "Video s posnetki zaslonov aplikacije Freelancer: pregled dneva in seznam za ukrepanje.",
+      "serija": "Orodje tedna"
+    },
+    {
+      "id": "12-cimer-novi-stanovalci",
+      "datum": "2027-01-28",
+      "ura": "07:30",
+      "vrsta": "carousel",
+      "aplikacija": "cimer",
+      "steber": "Nasvet",
+      "strani": [
+        {
+          "tip": "foto-kartica",
+          "foto": "studenti-dom",
+          "naslov": "Novi stanovalci v februarju?",
+          "besedilo": "Pozdravno sporočilo prihrani sto vprašanj.",
+          "nadnaslov": "Za študentske domove"
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Odgovori na štiri vprašanja",
+          "tocke": [
+            "kje je pralnica in kako rezerviram termin",
+            "koga pokličem ob okvari",
+            "kakšna so pravila doma",
+            "kdo je predstavnik nadstropja"
+          ]
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Še bolje",
+          "tocke": [
+            "Kratek ogled doma prvi dan.",
+            "Kontakt predstavnika na vratih."
+          ]
+        },
+        {
+          "tip": "zaslon",
+          "slika": "cimer-pralnica",
+          "naslov": "V Cimru",
+          "besedilo": "Pralnica, razpored dežurstev in obvestila na enem mestu.",
+          "aplikacija": "cimer"
+        },
+        {
+          "tip": "konec",
+          "naslov": "Brezplačni generator obvestila stanovalcem",
+          "cta": "Povezava v profilu"
+        }
+      ],
+      "opis": "Nov semester, novi stanovalci 🎒\n\nPrve dni se sprašujejo vedno isto: kje je pralnica in kako rezerviram termin, koga pokličem ob okvari, kakšna so pravila.\n\nKratko pozdravno sporočilo s temi odgovori, ogled doma in kontakt predstavnika nadstropja prihranijo veliko vprašanj in nesporazumov.\n\nBrezplačni generator obvestila je v profilu.",
+      "kljucniki": [
+        "#optisejv",
+        "#študentskidom",
+        "#študenti",
+        "#ljubljana",
+        "#maribor"
+      ],
+      "alt": "Študenti v skupnem prostoru doma in kaj mora vsebovati pozdravno sporočilo novim stanovalcem.",
+      "serija": "Nasvet"
+    },
+    {
+      "id": "11-bohinj-manj-administracije",
+      "datum": "2027-01-29",
+      "ura": "18:00",
+      "vrsta": "slika",
+      "aplikacija": "optisejv",
+      "steber": "Znamka",
+      "strani": [
+        {
+          "tip": "foto",
+          "foto": "bohinj-zima",
+          "naslov": "Manj administracije.",
+          "besedilo": "Več časa za Bohinj ob nedeljah.",
+          "nadnaslov": "",
+          "velik": true
+        }
+      ],
+      "opis": "Zato delamo, kar delamo 🏞️\n\nVsaka ura, ki je ne porabiš za Excel, sporočila in iskanje računov, je ura zate. Za sprehod ob jezeru, za družino, za delo, ki ga imaš rad.\n\nKje preživiš svojo prosto nedeljo? 👇",
+      "kljucniki": [
+        "#optisejv",
+        "#bohinj",
+        "#slovenija",
+        "#ifeelslovenia",
+        "#worklifebalance"
+      ],
+      "alt": "Bohinjsko jezero pozimi in besedilo: Manj administracije. Več časa za Bohinj ob nedeljah.",
+      "serija": "Iz Slovenije"
+    }
+  ],
+  "zgodbe": [
+    {
+      "id": "z00-novo-leto",
+      "datum": "2027-01-01",
+      "naslov": "Srečno 2027",
+      "besedilo": "Kako ambiciozno začenjaš leto?",
+      "nalepka": "Drsnik z emojijem 🚀",
+      "aplikacija": "optisejv"
+    },
+    {
+      "id": "z01-cilj-2027",
+      "datum": "2027-01-05",
+      "naslov": "Tvoj poslovni cilj za 2027?",
+      "besedilo": "En stavek. Mi ti pomagamo s številkami.",
+      "nalepka": "Polje za vprašanje",
+      "aplikacija": "optisejv"
+    },
+    {
+      "id": "z02-cena",
+      "datum": "2027-01-12",
+      "naslov": "Anketa za freelancerje",
+      "besedilo": "Boš letos zvišal ceno?",
+      "nalepka": "Anketa: Že sem · Bom · Ne upam",
+      "aplikacija": "freelancer"
+    },
+    {
+      "id": "z02b-mesec",
+      "datum": "2027-01-15",
+      "naslov": "En mesec @optisejv",
+      "besedilo": "Hvala, da ste z nami. Katera tema vam je bila najbolj uporabna?",
+      "nalepka": "Polje za vprašanje",
+      "aplikacija": "optisejv"
+    },
+    {
+      "id": "z03-kava-ali-caj",
+      "datum": "2027-01-22",
+      "naslov": "Petek popoldne",
+      "besedilo": "Administracija ob kavi ali ob čaju?",
+      "nalepka": "Anketa: Kava ☕ · Čaj 🍵",
+      "aplikacija": "optisejv"
+    },
+    {
+      "id": "z04-dom",
+      "datum": "2027-01-28",
+      "naslov": "Študentski dom",
+      "besedilo": "Kaj vas v domu najbolj jezi?",
+      "nalepka": "Kviz: Pralnica · Dežurstva · Hrup · Obvestila",
+      "aplikacija": "cimer"
+    }
+  ]
+}

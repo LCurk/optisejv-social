@@ -1,0 +1,11 @@
+{
+  "optisejv": { "oznaka": "OPTISEJV", "barva": "#26807f", "url": "portal.optisejv.si" },
+  "studio": { "oznaka": "STUDIO", "barva": "#3f5946", "url": "studio.optisejv.si" },
+  "freelancer": { "oznaka": "FREELANCER", "barva": "#2f54d6", "url": "freelancer.optisejv.si" },
+  "satje": { "oznaka": "SATJE", "barva": "#2f6b4f", "url": "satje.optisejv.si" },
+  "zidar": { "oznaka": "ZIDAR", "barva": "#2b5876", "url": "zidar.optisejv.si" },
+  "ritem": { "oznaka": "RITEM", "barva": "#5b4bdb", "url": "ritem.optisejv.si" },
+  "midva": { "oznaka": "MIDVA", "barva": "#b4532f", "url": "midva.optisejv.si" },
+  "cimer": { "oznaka": "CIMER", "barva": "#3346c4", "url": "cimer.optisejv.si" },
+  "torta": { "oznaka": "ARHITEKT TORTE", "barva": "#d2553a", "url": "torta.optisejv.si" }
+}
