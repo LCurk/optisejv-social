@@ -13,22 +13,22 @@ Vsaka objava ima v levem zgornjem kotu oznako aplikacije (OPTISEJV, STUDIO, FREE
 | Dan | Kaj objaviš | Mapa |
 | --- | --- | --- |
 | **četrtek 1. 4.** | 18:00 reel OPTISEJV · Praznik: [To ni šala](#01-prvi-april)<br>zgodba OPTISEJV: Ali si že preizkusil demo brez prijave? | `po-dnevih/2027-04-01-četrtek/` |
-| petek 2. 4. | brez objave: odgovori na komentarje in sporočila | |
+| **petek 2. 4.** | 20:30 carousel ZIDAR · Brez filtra: [Sporočilo za *dodatna dela*](#bf26-zidar) | `po-dnevih/2027-04-02-petek/` |
 | **sobota 3. 4.** | 11:00 reel FREELANCER · Vprašanje: [Kaj vprašati stranko v *prvih* 30 minutah?](#v12-prvi-pogovor) | `po-dnevih/2027-04-03-sobota/` |
-| nedelja 4. 4. | brez objave: odgovori na komentarje in sporočila | |
+| **nedelja 4. 4.** | 20:30 reel ZIDAR · Brez filtra: [»Saj se dogovorimo *ustno*«](#bf27-zidar) | `po-dnevih/2027-04-04-nedelja/` |
 | **ponedeljek 5. 4.** | 07:30 carousel STUDIO · Nasvet: [Do kdaj je odpoved vadbe brezplačna?](#03-studio-odpoved)<br>zgodba ZIDAR: Koliko rezerve pri betonu na neravni podlagi? | `po-dnevih/2027-04-05-ponedeljek/` |
 | **torek 6. 4.** | 19:00 reel FREELANCER · 60 sekund: [Pošlji *ta* opomnik](#k10-opomnik) | `po-dnevih/2027-04-06-torek/` |
 | **sreda 7. 4.** | 12:00 reel ZIDAR · Orodje tedna: [Koliko kubikov betona naročiti?](#02-zidar-beton) | `po-dnevih/2027-04-07-sreda/` |
 | **četrtek 8. 4.** | 12:00 reel ZIDAR · Orodje tedna: [Zidar v 10 sekundah](#p-zidar) | `po-dnevih/2027-04-08-četrtek/` |
 | **petek 9. 4.** | 12:00 reel SATJE · Orodje tedna: [Ali paša medi?](#04-satje-tehtnica) | `po-dnevih/2027-04-09-petek/` |
-| sobota 10. 4. | brez objave: odgovori na komentarje in sporočila | |
+| **sobota 10. 4.** | 20:30 carousel ZIDAR · Brez filtra: [Fotografiraj to, *preden zapreš*](#bf28-zidar) | `po-dnevih/2027-04-10-sobota/` |
 | **nedelja 11. 4.** | 18:00 reel CIMER · Vprašanje: [Kdo je *zadnji* uporabljal učilnico?](#v13-skupni-prostori) | `po-dnevih/2027-04-11-nedelja/` |
 | **ponedeljek 12. 4.** | 07:30 carousel FREELANCER · Nasvet: [Predujem ni nevljudnost](#05-freelancer-predujem) | `po-dnevih/2027-04-12-ponedeljek/` |
 | **torek 13. 4.** | 19:00 reel ZIDAR · 60 sekund: [Primopredaja: 5 stvari *v zapisnik*](#k11-zapisnik) | `po-dnevih/2027-04-13-torek/` |
 | **sreda 14. 4.** | 07:30 reel RITEM · Nasvet: [Pomladno čiščenje tudi za delitev opravil](#06-ritem-pomladno-ciscenje)<br>zgodba RITEM: Kdo pri vas ve, kdaj zmanjka pralnega praška? | `po-dnevih/2027-04-14-sreda/` |
-| četrtek 15. 4. | brez objave: odgovori na komentarje in sporočila | |
+| **četrtek 15. 4.** | 20:30 reel ZIDAR · Brez filtra: [Obrtnik, ki *ne odgovori*, izgubi posel](#bf29-zidar) | `po-dnevih/2027-04-15-četrtek/` |
 | **petek 16. 4.** | 18:00 slika OPTISEJV · Iz Slovenije: [Izračunaš v brskalniku](#07-savica-brskalnik) | `po-dnevih/2027-04-16-petek/` |
-| sobota 17. 4. | brez objave: odgovori na komentarje in sporočila | |
+| **sobota 17. 4.** | 20:30 carousel ZIDAR · Brez filtra: [Primopredaja *brez prepira*](#bf30-zidar) | `po-dnevih/2027-04-17-sobota/` |
 | **nedelja 18. 4.** | 18:00 reel ZIDAR · Vprašanje: [Kdaj se zadržek *sprosti*?](#v14-primopredaja) | `po-dnevih/2027-04-18-nedelja/` |
 | **ponedeljek 19. 4.** | 07:30 carousel MIDVA · Nasvet: [Štirje stavki, da se partner počuti slišanega](#08-midva-poslusanje) | `po-dnevih/2027-04-19-ponedeljek/` |
 | **torek 20. 4.** | 12:00 reel RITEM · Orodje tedna: [Ritem v 10 sekundah](#p-ritem) | `po-dnevih/2027-04-20-torek/` |
@@ -36,11 +36,11 @@ Vsaka objava ima v levem zgornjem kotu oznako aplikacije (OPTISEJV, STUDIO, FREE
 | **četrtek 22. 4.** | 09:00 slika OPTISEJV · Praznik: [Dan Zemlje](#15-dan-zemlje) | `po-dnevih/2027-04-22-četrtek/` |
 | **petek 23. 4.** | 12:00 slika OPTISEJV · Praznik: [Več kot 150 člankov](#16-dan-knjige) | `po-dnevih/2027-04-23-petek/` |
 | **sobota 24. 4.** | 07:30 carousel SATJE · Nasvet: [April: čas razvoja](#10-satje-april) | `po-dnevih/2027-04-24-sobota/` |
-| nedelja 25. 4. | brez objave: odgovori na komentarje in sporočila | |
+| **nedelja 25. 4.** | 20:30 reel MIDVA · Brez filtra: [Ni vsak prepir *slab*](#bf31-midva) | `po-dnevih/2027-04-25-nedelja/` |
 | **ponedeljek 26. 4.** | 07:30 carousel ZIDAR · Nasvet: [Primopredaja brez klicev čez leto dni](#13-zidar-primopredaja) | `po-dnevih/2027-04-26-ponedeljek/` |
 | **torek 27. 4.** | 09:00 slika OPTISEJV · Praznik: [Dan upora proti okupatorju](#12-dan-upora) | `po-dnevih/2027-04-27-torek/` |
 | **sreda 28. 4.** | 12:00 reel STUDIO · Orodje tedna: [Koliko zaslužka ostane na praznih blazinah?](#11-studio-zasedenost) | `po-dnevih/2027-04-28-sreda/` |
-| četrtek 29. 4. | brez objave: odgovori na komentarje in sporočila | |
+| **četrtek 29. 4.** | 20:30 reel ZIDAR · Brez filtra: [»Še to steno bi *prestavili*«](#bf32-zidar) | `po-dnevih/2027-04-29-četrtek/` |
 | **petek 30. 4.** | 16:00 slika OPTISEJV · Praznik: [Lep prvomajski oddih](#14-prvi-maj)<br>zgodba OPTISEJV: Kam greš za prvi maj? | `po-dnevih/2027-04-30-petek/` |
 
 📌 = pripni na profil.
@@ -78,6 +78,50 @@ portal.optisejv.si → izberi aplikacijo → Odpri demo.
 
 ---
 
+## <a id="bf26-zidar"></a>petek 2. 4. ob 20:30 · Carousel · ZIDAR
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-04-02-petek/objava/`: `01.jpg` … `05.jpg`
+
+**Strani:**
+
+1. Šablona · Sporočilo za *dodatna dela* · Kopiraj in pošlji
+2. Pred začetkom · »Pri delu smo naleteli na …« · »Predlagam rešitev: …«
+3. Cena in rok · »Dodatno delo stane … € brez DDV« · »Rok se podaljša za … dni«
+4. Potrditev · »Prosim za pisno potrditev do …« · »Brez potrditve dela ne izvedemo.«
+5. Shrani šablono *za naslednjič* · Pošlji podizvajalcu. · zidar.optisejv.si
+
+**Opis** (v `opis.txt`):
+
+```text
+Sporočilo za dodatna dela 👀
+
+Kopiraj in pošlji.
+
+Pred začetkom:
+• »Pri delu smo naleteli na …«
+• »Predlagam rešitev: …«
+
+Cena in rok:
+• »Dodatno delo stane … € brez DDV«
+• »Rok se podaljša za … dni«
+
+Potrditev:
+• »Prosim za pisno potrditev do …«
+• »Brez potrditve dela ne izvedemo.«
+
+🔖 Shrani si, da ne iščeš znova. Pošlji podizvajalcu.
+
+Naslednja objava: sobota – Kaj vprašati stranko v prvih 30 minutah?
+
+zidar.optisejv.si
+
+#optisejv #gradbeništvo #aneks #dodatnadela #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Sporočilo za dodatna dela. Kopiraj in pošlji.
+
+---
+
 ## <a id="v12-prvi-pogovor"></a>sobota 3. 4. ob 11:00 · Reel · FREELANCER
 
 Steber: Kratki video · serija »Vprašanje« · `po-dnevih/2027-04-03-sobota/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
@@ -111,6 +155,46 @@ Iz odgovorov napišeš točno ponudbo in hitro prepoznaš projekte, ki se ne spl
 ```
 
 **Nadomestno besedilo (alt):** Kratek video z govorom o štirih vprašanjih za prvi pogovor s stranko.
+
+---
+
+## <a id="bf27-zidar"></a>nedelja 4. 4. ob 20:30 · Reel · ZIDAR
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-04-04-nedelja/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 13 s):
+
+1. 2.2 s · »Saj se dogovorimo *ustno*« · Najdražji stavek na gradbišču
+2. 2.8 s · Ustni dogovor velja? · Velja, a ga ne dokažeš.
+3. 2.8 s · Kaj pomaga? · Fotografija, datum in kratek zapis po vsakem dogovoru.
+4. 2.8 s · Koliko časa vzame? · Dve minuti na dan.
+5. 2.6 s · Dnevnik te *reši* spora · Pošlji nekomu, ki vse »zmeni« po telefonu. · zidar.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, ritmičen zvok.
+
+**Opis** (v `opis.txt`):
+
+```text
+»Saj se dogovorimo ustno« 👀
+
+Najdražji stavek na gradbišču.
+
+Ustni dogovor velja? Velja, a ga ne dokažeš.
+
+Kaj pomaga? Fotografija, datum in kratek zapis po vsakem dogovoru.
+
+Koliko časa vzame? Dve minuti na dan.
+
+🔖 Shrani si za pozneje. Pošlji nekomu, ki vse »zmeni« po telefonu.
+
+Naslednja objava: ponedeljek – Do kdaj je odpoved vadbe brezplačna?
+
+zidar.optisejv.si
+
+#optisejv #gradbenidnevnik #gradnja #obrtnik #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** »Saj se dogovorimo ustno«. Najdražji stavek na gradbišču.
 
 ---
 
@@ -270,6 +354,50 @@ Brezplačno orodje za prirast panja je v povezavi v profilu.
 
 ---
 
+## <a id="bf28-zidar"></a>sobota 10. 4. ob 20:30 · Carousel · ZIDAR
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-04-10-sobota/objava/`: `01.jpg` … `07.jpg`
+
+**Strani:**
+
+1. Shrani si · Fotografiraj to, *preden zapreš* · Seznam za vsako gradbišče
+2. Napeljave v steni · 1 · Elektrika, voda, odtoki z metrom ob strani.
+3. Hidroizolacija · 2 · Pred ploščicami, vsi koti.
+4. Armatura · 3 · Pred betoniranjem.
+5. Obstoječe stanje · 4 · Razpoke in poškodbe ob prihodu.
+6. Dobavnice · 5 · Material, ki je res prišel.
+7. Shrani za *naslednje gradbišče* · Pošlji ekipi. · zidar.optisejv.si
+
+**Opis** (v `opis.txt`):
+
+```text
+Fotografiraj to, preden zapreš 👀
+
+Seznam za vsako gradbišče.
+
+1. Napeljave v steni: Elektrika, voda, odtoki z metrom ob strani.
+
+2. Hidroizolacija: Pred ploščicami, vsi koti.
+
+3. Armatura: Pred betoniranjem.
+
+4. Obstoječe stanje: Razpoke in poškodbe ob prihodu.
+
+5. Dobavnice: Material, ki je res prišel.
+
+🔖 Shrani si, da ne iščeš znova. Pošlji ekipi.
+
+Naslednja objava: nedelja – Kdo je zadnji uporabljal učilnico?
+
+zidar.optisejv.si
+
+#optisejv #gradbišče #fotografije #gradnja #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Fotografiraj to, preden zapreš. Seznam za vsako gradbišče.
+
+---
+
 ## <a id="v13-skupni-prostori"></a>nedelja 11. 4. ob 18:00 · Reel · CIMER
 
 Steber: Kratki video · serija »Vprašanje« · `po-dnevih/2027-04-11-nedelja/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
@@ -409,6 +537,46 @@ Pravično ne pomeni pol pol, ampak sorazmerno s časom.
 
 ---
 
+## <a id="bf29-zidar"></a>četrtek 15. 4. ob 20:30 · Reel · ZIDAR
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-04-15-četrtek/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 11 s):
+
+1. 2.2 s · Obrtnik, ki *ne odgovori*, izgubi posel · Ne zaradi cene
+2. 3.4 s · Kaj stranke res ocenjujejo
+3. 2.8 s · In cena? · Šele četrta.
+4. 2.6 s · Hiter odgovor je *reklama* · Pošlji obrtniku, ki ne vrača klicev. · zidar.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, ritmičen zvok.
+
+**Opis** (v `opis.txt`):
+
+```text
+Obrtnik, ki ne odgovori, izgubi posel 👀
+
+Ne zaradi cene.
+
+Kaj stranke res ocenjujejo:
+• odzivnost
+• jasno ponudbo
+• dogovorjen rok
+
+In cena? Šele četrta.
+
+🔖 Shrani si za pozneje. Pošlji obrtniku, ki ne vrača klicev.
+
+Naslednja objava: petek – Izračunaš v brskalniku
+
+zidar.optisejv.si
+
+#optisejv #obrtnik #stranke #gradnja #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Obrtnik, ki ne odgovori, izgubi posel. Ne zaradi cene.
+
+---
+
 ## <a id="07-savica-brskalnik"></a>petek 16. 4. ob 18:00 · Slika · OPTISEJV
 
 Steber: Znamka · serija »Iz Slovenije« · `po-dnevih/2027-04-16-petek/objava/`: `01.jpg`
@@ -430,6 +598,50 @@ Brezplačno, brez registracije: portal.optisejv.si
 ```
 
 **Nadomestno besedilo (alt):** Slap Savica nad Bohinjem in sporočilo, da orodja računajo v brskalniku.
+
+---
+
+## <a id="bf30-zidar"></a>sobota 17. 4. ob 20:30 · Carousel · ZIDAR
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-04-17-sobota/objava/`: `01.jpg` … `07.jpg`
+
+**Strani:**
+
+1. Shrani si · Primopredaja *brez prepira* · Seznam za zadnji dan
+2. Skupni ogled · 1 · Investitor in izvajalec, ista ura.
+3. Zapisnik napak · 2 · Vsaka napaka s fotografijo in rokom.
+4. Podpis · 3 · Brez podpisa ni primopredaje.
+5. Garancija · 4 · Kdaj začne teči in za kaj.
+6. Končni račun · 5 · Šele po podpisu.
+7. Shrani pred *koncem del* · Pošlji investitorju. · zidar.optisejv.si
+
+**Opis** (v `opis.txt`):
+
+```text
+Primopredaja brez prepira 👀
+
+Seznam za zadnji dan.
+
+1. Skupni ogled: Investitor in izvajalec, ista ura.
+
+2. Zapisnik napak: Vsaka napaka s fotografijo in rokom.
+
+3. Podpis: Brez podpisa ni primopredaje.
+
+4. Garancija: Kdaj začne teči in za kaj.
+
+5. Končni račun: Šele po podpisu.
+
+🔖 Shrani si, da ne iščeš znova. Pošlji investitorju.
+
+Naslednja objava: nedelja – Kdaj se zadržek sprosti?
+
+zidar.optisejv.si
+
+#optisejv #primopredaja #gradnja #prenova #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Primopredaja brez prepira. Seznam za zadnji dan.
 
 ---
 
@@ -638,6 +850,46 @@ Koledar je okvir, ne urnik. Odloča stanje družin in paše.
 
 ---
 
+## <a id="bf31-midva"></a>nedelja 25. 4. ob 20:30 · Reel · MIDVA
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-04-25-nedelja/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 11 s):
+
+1. 2.2 s · Ni vsak prepir *slab* · Tišina je hujša
+2. 3.4 s · Kdaj je prepir dober
+3. 2.8 s · Kaj je nevarno? · Ko se nehata prepirati, ker vama je vseeno.
+4. 2.6 s · Prepir je *priložnost* · Pošlji nekomu, ki se izogiba konfliktom. · midva.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, ritmičen zvok.
+
+**Opis** (v `opis.txt`):
+
+```text
+Ni vsak prepir slab 👀
+
+Tišina je hujša.
+
+Kdaj je prepir dober:
+• ko oba povesta, kaj čutita
+• ko se končata z dogovorom
+• ko ne žalita
+
+Kaj je nevarno? Ko se nehata prepirati, ker vama je vseeno.
+
+🔖 Shrani si za pozneje. Pošlji nekomu, ki se izogiba konfliktom.
+
+Naslednja objava: ponedeljek – Primopredaja brez klicev čez leto dni
+
+midva.optisejv.si
+
+#optisejv #par #odnosi #ljubezen #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Ni vsak prepir slab. Tišina je hujša.
+
+---
+
 ## <a id="13-zidar-primopredaja"></a>ponedeljek 26. 4. ob 07:30 · Carousel · ZIDAR
 
 Steber: Nasvet · serija »Nasvet« · `po-dnevih/2027-04-26-ponedeljek/objava/`: `01.jpg` … `05.jpg`
@@ -719,6 +971,46 @@ Večina studiev cilja med 70 in 85 %. Brezplačni kalkulator zasedenosti je v po
 ```
 
 **Nadomestno besedilo (alt):** Reel z izračunom zasedenosti urnika studia.
+
+---
+
+## <a id="bf32-zidar"></a>četrtek 29. 4. ob 20:30 · Reel · ZIDAR
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-04-29-četrtek/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 11 s):
+
+1. 2.2 s · »Še to steno bi *prestavili*« · Teden pred koncem
+2. 3.4 s · Kaj naredi profesionalec
+3. 2.8 s · Kaj naredi amater? · Prestavi steno in čaka plačilo.
+4. 2.6 s · Vsaka sprememba ima *ceno* · Označi nekoga, ki rad prestavlja stene. · zidar.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, ritmičen zvok.
+
+**Opis** (v `opis.txt`):
+
+```text
+»Še to steno bi prestavili« 👀
+
+Teden pred koncem.
+
+Kaj naredi profesionalec:
+• ustavi delo na tem delu
+• pripravi aneks s ceno in rokom
+• nadaljuje po podpisu
+
+Kaj naredi amater? Prestavi steno in čaka plačilo.
+
+🔖 Shrani si za pozneje. Označi nekoga, ki rad prestavlja stene.
+
+Naslednja objava: petek – Lep prvomajski oddih
+
+zidar.optisejv.si
+
+#optisejv #prenova #aneks #gradnja #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** »Še to steno bi prestavili«. Teden pred koncem.
 
 ---
 
