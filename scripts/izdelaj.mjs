@@ -8,7 +8,7 @@
 //
 // TikTok: vse je pokončno 1080×1920; carousel in slika postaneta foto objava (photo mode), reel video.
 // Robovi so večji, ker TikTok zgoraj pokaže zavihke, desno gumbe in spodaj opis z imenom zvoka.
-import { dodajGlasbo, glasbaZa } from "./zvok.mjs";
+import { besediloGovora, dodajGlasbo, dodajGovorInGlasbo, glasbaZa, sintetiziraj } from "./zvok.mjs";
 import { execFileSync } from "node:child_process";
 import { createRequire } from "node:module";
 import fs from "node:fs";
@@ -412,9 +412,22 @@ for (const o of podatki.objave) {
       1920,
       path.join(cilj, "naslovnica.jpg"),
     );
+    // Govor: vsak prizor dobi glas; prizor traja vsaj toliko, kot glas govori (+ kratek premor).
+    const segmenti = [];
+    if (o.govor) {
+      let zacetek = 0;
+      for (const [i, s] of o.prizori.entries()) {
+        const wav = path.join(tmp, `govor-${i}.wav`);
+        const d = sintetiziraj(besediloGovora(s), wav);
+        prizori[i].trajanje = Math.max(s.trajanje ?? 2, d + 0.55);
+        segmenti.push({ wav, zacetek: zacetek + 0.2 });
+        zacetek += prizori[i].trajanje;
+      }
+    }
     reel(prizori, path.join(cilj, "reel.mp4"), o.kratek);
-    // Uvoz prek Metricoola ne doda zvoka iz knjižnice omrežja, zato ima reel našo glasbo v ozadju.
-    dodajGlasbo(path.join(cilj, "reel.mp4"), o);
+    // Uvoz prek Metricoola ne doda zvoka iz knjižnice omrežja, zato ima reel našo glasbo v ozadju (in govor, če ga ima).
+    if (o.govor) dodajGovorInGlasbo(path.join(cilj, "reel.mp4"), o, segmenti);
+    else dodajGlasbo(path.join(cilj, "reel.mp4"), o);
     fs.rmSync(tmp, { recursive: true, force: true });
   } else {
     for (const [i, s] of o.strani.entries()) {

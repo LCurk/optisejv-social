@@ -11,8 +11,14 @@
       "besedilo": "Ker se bliža konec leta in vsi urejamo papirje, en povzetek, ki bo prišel prav naslednje leto.\n\nNovembra 2025 je začel veljati zakon o izmenjavi e-računov (ZIERDED), uporabljati se začne **1. 1. 2028**:\n\n- Med podjetji (tudi s.p. in normiranci, ne glede na promet) bodo dovoljeni samo e-računi.\n- **PDF ni e-račun.** E-račun je strukturiran XML (v Sloveniji e-SLOG 2.0), ki ga program prejemnika prebere sam.\n- Pošiljanje po e-pošti med podjetji ne bo dovoljeno. Poti so ponudnik e-poti, omrežje PEPPOL ali neposredna izmenjava.\n- Računi potrošnikom (fizičnim osebam) ostanejo, kot so.\n- E-račune bo treba tudi **prejemati**, ne samo pošiljati.\n\nKaj se splača urediti že zdaj: vprašati ponudnika programa za račune, ali zna e-SLOG 2.0 in pošiljanje prek e-poti, urediti podatke strank (točen naziv, naslov, davčna) in se dogovoriti z računovodjo, kam bodo prihajali prejeti e-računi.\n\nVlada je napovedala, da bodo manjši zavezanci lahko uporabljali tudi brezplačno FURS miniBlagajno, a podrobnosti še niso znane.\n\nKako ste se lotili vi? Ima kdo že izkušnje z e-računi do javnega sektorja (tam so obvezni že zdaj)?",
       "prvi_komentar": "Razkritje: delam pri OptiSejv, kjer pišemo vodnike za samostojne. Celoten članek z viri (tudi FURS): https://portal.optisejv.si/freelancer/clanki/e-racuni-2028?utm_source=reddit&utm_medium=social",
       "odgovori": [
-        ["Ali moram e-račun izdati tudi stranki v tujini?", "Ne, zakon tega ne zahteva, lahko pa ga. Obveznost velja za izmenjavo med subjekti v Sloveniji."],
-        ["Kaj pa normiranci, ki nimajo računovodje?", "Obveznost velja tudi zanje. Najlažje je vprašati ponudnika programa za račune, ali bo podpiral e-SLOG 2.0 in e-pot, ali počakati na podrobnosti o FURS miniBlagajni."]
+        [
+          "Ali moram e-račun izdati tudi stranki v tujini?",
+          "Ne, zakon tega ne zahteva, lahko pa ga. Obveznost velja za izmenjavo med subjekti v Sloveniji."
+        ],
+        [
+          "Kaj pa normiranci, ki nimajo računovodje?",
+          "Obveznost velja tudi zanje. Najlažje je vprašati ponudnika programa za račune, ali bo podpiral e-SLOG 2.0 in e-pot, ali počakati na podrobnosti o FURS miniBlagajni."
+        ]
       ]
     },
     {
@@ -25,7 +31,10 @@
       "besedilo": "Novo leto, nov promet, zato kratka razlaga, ker vidim, da se ta dva zneska pogosto mešata.\n\nPrag se šteje po **koledarskem letu**, ne po zadnjih 12 mesecih:\n\n| Promet v tekočem letu | Kaj velja |\n|---|---|\n| do 60.000 € | ostaneš v posebni ureditvi za mala podjetja, brez DDV |\n| nad 60.000 € do 66.000 € | zavezanec postaneš **s 1. januarjem naslednjega leta** (obrazec DDV-P2 oddaš pravočasno) |\n| nad 66.000 € | DDV obračunaš **takoj**, od transakcije, s katero presežeš 66.000 € |\n\nPrimer: do konca avgusta 50.000 € in še 4 meseci po 3.000 € da napoved 62.000 €, torej identifikacija s 1. januarjem. Zavezanec potem ostaneš vsaj eno koledarsko leto. Promet se šteje brez DDV.\n\nVir je pojasnilo FURS o identifikaciji za DDV, a pravila se spreminjajo, zato pred odločitvijo vseeno preverite pri računovodji.\n\nKdo je že šel čez prehod v DDV? Kaj vas je najbolj presenetilo, cene do strank ali administracija?",
       "prvi_komentar": "Razkritje: delam pri OptiSejv. Če koga zanima, imamo brezplačen kalkulator, ki iz letošnjega prometa napove, ali boš presegel prag (nič se ne shrani): https://portal.optisejv.si/freelancer/orodja/kalkulator-praga-ddv?utm_source=reddit&utm_medium=social",
       "odgovori": [
-        ["Ali se šteje lanski promet?", "Da, upošteva se promet v predhodnem in tekočem koledarskem letu. Če si lani presegel 60.000 €, si zavezanec od 1. januarja letos."]
+        [
+          "Ali se šteje lanski promet?",
+          "Da, upošteva se promet v predhodnem in tekočem koledarskem letu. Če si lani presegel 60.000 €, si zavezanec od 1. januarja letos."
+        ]
       ]
     },
     {
@@ -38,7 +47,10 @@
       "besedilo": "V stanovanju, kjer je ena soba dvakrat večja od druge, deljenje na enake dele hitro postane tema za prepir.\n\nNačin, ki se je izkazal za najbolj pravičnega:\n\n1. Del stroškov, ki ga vsi uporabljajo enako (kuhinja, kopalnica, hodnik, internet), se deli **po glavah**.\n2. Preostanek se deli **sorazmerno s površino sobe**.\n3. Na koncu preveriš, da je vsota enaka skupnim stroškom, da nihče ne plača centa preveč.\n\nPrimer: 900 € skupaj, tretjina gre na skupne prostore po glavah, ostalih 600 € pa po kvadraturi sob. Kdor ima 20 m² sobo, plača opazno več kot tisti z 10 m², a ne dvakrat toliko.\n\nKako to rešujete vi? Enako za vse, po kvadraturi, ali kaj tretjega (balkon, lastna kopalnica)?",
       "prvi_komentar": "Razkritje: delam pri OptiSejv. Za to imamo brezplačen kalkulator, vpišeš sobe in stroške, nič se ne shrani: https://portal.optisejv.si/cimer/orodja/kalkulator-delitve-stroskov-stanovanja?utm_source=reddit&utm_medium=social",
       "odgovori": [
-        ["Kaj pa soba z balkonom?", "Nekateri balkonu dodajo polovico njegove površine k sobi. Pomembno je, da se dogovorite vnaprej in pravilo zapišete."]
+        [
+          "Kaj pa soba z balkonom?",
+          "Nekateri balkonu dodajo polovico njegove površine k sobi. Pomembno je, da se dogovorite vnaprej in pravilo zapišete."
+        ]
       ]
     },
     {
@@ -51,7 +63,10 @@
       "besedilo": "Zanimajo me vaše izkušnje, ker je to verjetno najpogostejša tema med samostojnimi.\n\nKar se zdi najbolj smiselno, po vrsti:\n\n1. **Pred delom:** pri novih strankah in večjih projektih predujem (pogosto 30 do 50 %), plačilni rok napisan v ponudbi in na računu.\n2. **Dan po roku:** prijazen opomnik, brez obtoževanja (»morda je ušlo med drugimi računi«).\n3. **Nato:** opomin z novim, konkretnim rokom.\n4. **Če še ni plačila:** zamudne obresti tečejo po zakonu od dneva zapadlosti.\n\nZa občutek, koliko obresti znesejo: račun za 1.200 €, 59 dni zamude, pri letni meri 10 % je to 19,40 €. Ni veliko, a omemba obresti v opominu pogosto pospeši plačilo. Zakonska mera je referenčna mera ECB + 8 odstotnih točk, objavi jo Ministrstvo za finance za vsako polletje.\n\nAli zahtevate predujem tudi pri manjših projektih? In ali je kdo kdaj res šel do izvršbe?",
       "prvi_komentar": "Razkritje: delam pri OptiSejv. Brezplačni kalkulator zamudnih obresti in generator opomina, če komu prideta prav: https://portal.optisejv.si/freelancer/orodja/kalkulator-zamudnih-obresti?utm_source=reddit&utm_medium=social",
       "odgovori": [
-        ["Ali moram obresti napovedati vnaprej?", "Zakonske zamudne obresti tečejo po zakonu, vseeno pa je dobro imeti plačilni rok in obresti napisane na računu ali v ponudbi."]
+        [
+          "Ali moram obresti napovedati vnaprej?",
+          "Zakonske zamudne obresti tečejo po zakonu, vseeno pa je dobro imeti plačilni rok in obresti napisane na računu ali v ponudbi."
+        ]
       ]
     },
     {
@@ -64,7 +79,10 @@
       "besedilo": "Veliko ljudi začne z urno postavko, ki jo »imajo drugi«, in šele po letu ugotovi, da zaslužijo manj kot zaposleni. Postopek, ki stvari hitro razjasni:\n\n1. **Koliko potrebuješ na mesec:** želeni neto prihodek + stroški poslovanja (prispevki, programi, oprema, računovodja).\n2. **Koliko ur lahko zaračunaš na leto:** ne 2.080. Odštej dopust, praznike, bolniško, prodajo, administracijo. Realno pride okoli 1.200 do 1.300 ur.\n3. **Deli in dodaj rezervo.**\n\nPrimer: 2.500 € prihodka + 900 € stroškov na mesec = 40.800 € na leto. Pri 1.288 zaračunljivih urah je to 31,68 € na uro, s 15 % rezerve pa **37,27 € na uro**.\n\nČe zaračunavaš 25 €, s tem izračunom hitro vidiš, koliko ti manjka.\n\nKoliko ur na leto pa vi realno zaračunate? Mene zanima, ali je 1.288 preveč optimistično.",
       "prvi_komentar": "Razkritje: delam pri OptiSejv. Brezplačen kalkulator urne postavke (nič se ne shrani): https://portal.optisejv.si/freelancer/orodja/kalkulator-urne-postavke?utm_source=reddit&utm_medium=social",
       "odgovori": [
-        ["Kaj pa ceno zvišati obstoječim strankam?", "Enkrat na leto, napovedano vsaj mesec prej, utemeljeno z vrednostjo. Zvišanje do približno 10 % večina strank sprejme brez težav."]
+        [
+          "Kaj pa ceno zvišati obstoječim strankam?",
+          "Enkrat na leto, napovedano vsaj mesec prej, utemeljeno z vrednostjo. Zvišanje do približno 10 % večina strank sprejme brez težav."
+        ]
       ]
     },
     {
@@ -110,6 +128,86 @@
       "besedilo": "Gradbena sezona se začenja, zato kratek opomnik, ker se pri sporih z investitorjem vedno vse vrti okoli dnevnika.\n\nDober dnevni zapis ima:\n\n- datum in vreme,\n- delovno silo po poklicih in stroje,\n- opravljena dela po postavkah popisa s količinami,\n- ovire in zastoje,\n- navodila nadzornika,\n- fotografije.\n\nNajpomembnejše: zapis narediti **isti dan, na gradbišču**, ne zvečer iz spomina ali za cel teden naenkrat. Nadzornik ga potrdi ali vrne s pripombo.\n\nKdo ga že vodi digitalno in kdo še v zvezku? Kaj vas pri digitalnem moti?",
       "prvi_komentar": "Razkritje: delam pri OptiSejv. Članek z vzorcem zapisa: https://portal.optisejv.si/zidar/clanki/gradbeni-dnevnik?utm_source=reddit&utm_medium=social",
       "odgovori": []
+    },
+    {
+      "id": "cebele-dan",
+      "datum": "2027-05-11",
+      "ura": "20:00",
+      "subreddit": "r/Slovenia",
+      "aplikacija": "satje",
+      "naslov": "20. maja je svetovni dan čebel (slovenska pobuda). Čebelarji, kako letos kaže sezona?",
+      "besedilo": "Čez dober teden je svetovni dan čebel, ki so ga Združeni narodi razglasili na pobudo Slovenije. Datum je izbran po rojstnem dnevu Antona Janše (20. 5. 1734).\n\nNekaj praktičnega za tiste, ki čebelarite ali začenjate:\n\n- **Barva matice 2027 je rumena** (leta na 2 in 7). Bela 1/6, rdeča 3/8, zelena 4/9, modra 5/0.\n- **Karenca:** po zdravljenju med iz teh družin točiš šele, ko se izteče karenca iz navodila zdravila ali od veterinarja. Datum, zdravilo in odmerek v dnevnik.\n- **Vlaga:** med sme imeti največ 20 % vode (resin do 23 %). Refraktometer pred točenjem prihrani fermentiran med.\n\nKako je pri vas letos, je bila spomladanska paša dobra? In za nečebelarje: kje kupujete med, pri znanem čebelarju ali v trgovini?",
+      "prvi_komentar": "Razkritje: delam pri OptiSejv, kjer pišemo tudi vodnike za čebelarje. Kalkulator donosa medu in članki: https://portal.optisejv.si/satje?utm_source=reddit&utm_medium=social",
+      "odgovori": [
+        [
+          "Kako začeti čebelariti?",
+          "Najbolje prek lokalnega čebelarskega društva: imajo tečaje, mentorje in vedo, kje kupiti prve družine. Registracija čebelnjaka je obvezna."
+        ],
+        [
+          "Zakaj je ravno Slovenija predlagala ta dan?",
+          "Čebelarstvo ima pri nas dolgo tradicijo, kranjska čebela je avtohtona vrsta, Anton Janša pa je bil prvi učitelj čebelarstva na dunajskem dvoru."
+        ]
+      ]
+    },
+    {
+      "id": "stranke-splacajo",
+      "datum": "2027-05-25",
+      "ura": "20:00",
+      "subreddit": "r/Slovenia",
+      "aplikacija": "freelancer",
+      "naslov": "Freelancerji: ste kdaj izračunali, koliko na uro vam dejansko prinese posamezna stranka?",
+      "besedilo": "Pred kratkim sem za zadnjih šest mesecev izračunal efektivno urno postavko po strankah in me je presenetilo.\n\nPostopek je preprost:\n\n1. prihodek od stranke v zadnjih 6 mesecih\n2. **vse** ure zanjo, tudi sestanki, popravki, e-pošta\n3. prihodek ÷ ure = efektivna postavka\n4. povprečna zamuda pri plačilu\n\nNajvečja stranka po prometu se je izkazala za najslabšo po efektivni postavki, ker ima neskončno krogov popravkov in plačuje 30 dni po roku.\n\nMožnosti so potem višja cena, drugačni pogoji (predujem, omejeno število popravkov) ali slovo.\n\nAli to kdo dela redno? Kako ste se odločili, ko se je stranka izkazala za neprofitabilno, ste dvignili ceno ali odšli?",
+      "prvi_komentar": "Razkritje: delam pri OptiSejv, kjer pišemo vodnike za samostojne. Kalkulator urne postavke: https://portal.optisejv.si/freelancer/orodja/kalkulator-urne-postavke?utm_source=reddit&utm_medium=social",
+      "odgovori": [
+        [
+          "Kako sploh beležiš vse ure?",
+          "Časovnik na telefonu ali v programu, ki ga zaženeš pri vsakem delu za stranko, tudi pri e-pošti. Po dveh tednih postane navada."
+        ],
+        [
+          "Ni neetično odpustiti stranke?",
+          "Ne, če to narediš korektno: s primernim rokom, dokončanim tekočim delom in morda priporočilom drugega izvajalca."
+        ]
+      ]
+    },
+    {
+      "id": "novi-cimer",
+      "datum": "2027-06-08",
+      "ura": "20:00",
+      "subreddit": "r/ljubljana",
+      "aplikacija": "cimer",
+      "naslov": "Selite se jeseni v skupno stanovanje? Kaj bi dogovorili s cimri prvi dan (iz lastnih napak)",
+      "besedilo": "Bliža se iskanje stanovanj za novo študijsko leto, zato seznam stvari, ki jih je pametno dogovoriti takoj, ne šele ob prvem sporu:\n\n1. **Stroški:** kako delite najemnino, elektriko, internet. Po glavah ali po velikosti sob?\n2. **Čiščenje:** razpored po tednih, ne »kdor ima čas«.\n3. **Gostje:** koliko noči zapored in z obvestilom vnaprej.\n4. **Tišina:** od kdaj do kdaj, posebej v izpitnem obdobju.\n5. **Skupne stvari:** kaj je skupno (olje, sol, toaletni papir) in kaj ne.\n\nVse, kar ni dogovorjeno prvi dan, postane spor tretji mesec.\n\nKaj bi vi dodali? Kakšen je bil vaš najbolj absurden spor s cimrom?",
+      "prvi_komentar": "Razkritje: delam pri OptiSejv. Kalkulator delitve stroškov med cimri: https://portal.optisejv.si/cimer/orodja/kalkulator-delitve-stroskov-stanovanja?utm_source=reddit&utm_medium=social",
+      "odgovori": [
+        [
+          "Kako deliti, če ima nekdo večjo sobo?",
+          "Pogosto: skupni prostori po glavah, sobe po kvadraturi. Najpomembneje je, da se dogovorite pred podpisom pogodbe."
+        ],
+        [
+          "Kaj, če se cimer ne drži dogovora?",
+          "Najprej pogovor ob dogovorjenem pravilu, ne o osebi. Pisni dogovor pri tem zelo pomaga."
+        ]
+      ]
+    },
+    {
+      "id": "vlaga-zasedenost-studio",
+      "datum": "2027-06-22",
+      "ura": "20:00",
+      "subreddit": "r/Slovenia",
+      "aplikacija": "studio",
+      "naslov": "Lastniki manjših studiev (joga, pilates, vadbe): kako pri vas izgleda poletje?",
+      "besedilo": "Zanima me, kako drugi rešujete poletni upad obiska.\n\nSam sem lani izračunal zasedenost urnika in je bilo kar streznjujoče. Primer s podobnimi številkami: 24 vadb na teden po 10 mest, povprečno pride 7 ljudi. To je 70 % zasedenost in 72 praznih mest na teden. Pri 14 € za obisk je to okoli 4.365 € neizkoriščenega na mesec. Pri 80 % bi bilo +1.455 € brez ene same nove vadbe.\n\nKar je pri nas delovalo:\n\n- združevanje praznih terminov poleti\n- osebno sporočilo strankam, ki dva tedna ne pridejo (brez prodaje, samo »te pogrešamo«)\n- opomnik teden pred iztekom karte\n\nKako je pri vas? Poletni urnik, zaprto avgusta, vadbe zunaj?",
+      "prvi_komentar": "Razkritje: delam pri OptiSejv, kjer pišemo vodnike za studie. Kalkulator zasedenosti urnika: https://portal.optisejv.si/studio/orodja/kalkulator-zasedenosti-urnika?utm_source=reddit&utm_medium=social",
+      "odgovori": [
+        [
+          "Se splača zapreti avgusta?",
+          "Odvisno od stroškov najema: če jih plačuješ tudi zaprt, je skrajšan urnik navadno boljši od popolnega zaprtja."
+        ],
+        [
+          "Kako izračunaš zasedenost?",
+          "Vsota udeležencev vseh vadb v tednu ÷ (število vadb × število mest)."
+        ]
+      ]
     }
   ]
 }

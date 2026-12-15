@@ -239,3 +239,113 @@ Najpomembnejše: zapis narediti **isti dan, na gradbišču**, ne zvečer iz spom
 Kdo ga že vodi digitalno in kdo še v zvezku? Kaj vas pri digitalnem moti?
 
 **Prvi komentar:** Razkritje: delam pri OptiSejv. Članek z vzorcem zapisa: https://portal.optisejv.si/zidar/clanki/gradbeni-dnevnik?utm_source=reddit&utm_medium=social
+
+
+---
+
+## 2027-05-11 (torek) ob 20:00 · r/Slovenia
+
+**Naslov:** 20. maja je svetovni dan čebel (slovenska pobuda). Čebelarji, kako letos kaže sezona?
+
+**Besedilo:**
+
+Čez dober teden je svetovni dan čebel, ki so ga Združeni narodi razglasili na pobudo Slovenije. Datum je izbran po rojstnem dnevu Antona Janše (20. 5. 1734).
+
+Nekaj praktičnega za tiste, ki čebelarite ali začenjate:
+
+- **Barva matice 2027 je rumena** (leta na 2 in 7). Bela 1/6, rdeča 3/8, zelena 4/9, modra 5/0.
+- **Karenca:** po zdravljenju med iz teh družin točiš šele, ko se izteče karenca iz navodila zdravila ali od veterinarja. Datum, zdravilo in odmerek v dnevnik.
+- **Vlaga:** med sme imeti največ 20 % vode (resin do 23 %). Refraktometer pred točenjem prihrani fermentiran med.
+
+Kako je pri vas letos, je bila spomladanska paša dobra? In za nečebelarje: kje kupujete med, pri znanem čebelarju ali v trgovini?
+
+**Prvi komentar:** Razkritje: delam pri OptiSejv, kjer pišemo tudi vodnike za čebelarje. Kalkulator donosa medu in članki: https://portal.optisejv.si/satje?utm_source=reddit&utm_medium=social
+
+**Pripravljeni odgovori:**
+
+- *Kako začeti čebelariti?* Najbolje prek lokalnega čebelarskega društva: imajo tečaje, mentorje in vedo, kje kupiti prve družine. Registracija čebelnjaka je obvezna.
+- *Zakaj je ravno Slovenija predlagala ta dan?* Čebelarstvo ima pri nas dolgo tradicijo, kranjska čebela je avtohtona vrsta, Anton Janša pa je bil prvi učitelj čebelarstva na dunajskem dvoru.
+
+---
+
+## 2027-05-25 (torek) ob 20:00 · r/Slovenia
+
+**Naslov:** Freelancerji: ste kdaj izračunali, koliko na uro vam dejansko prinese posamezna stranka?
+
+**Besedilo:**
+
+Pred kratkim sem za zadnjih šest mesecev izračunal efektivno urno postavko po strankah in me je presenetilo.
+
+Postopek je preprost:
+
+1. prihodek od stranke v zadnjih 6 mesecih
+2. **vse** ure zanjo, tudi sestanki, popravki, e-pošta
+3. prihodek ÷ ure = efektivna postavka
+4. povprečna zamuda pri plačilu
+
+Največja stranka po prometu se je izkazala za najslabšo po efektivni postavki, ker ima neskončno krogov popravkov in plačuje 30 dni po roku.
+
+Možnosti so potem višja cena, drugačni pogoji (predujem, omejeno število popravkov) ali slovo.
+
+Ali to kdo dela redno? Kako ste se odločili, ko se je stranka izkazala za neprofitabilno, ste dvignili ceno ali odšli?
+
+**Prvi komentar:** Razkritje: delam pri OptiSejv, kjer pišemo vodnike za samostojne. Kalkulator urne postavke: https://portal.optisejv.si/freelancer/orodja/kalkulator-urne-postavke?utm_source=reddit&utm_medium=social
+
+**Pripravljeni odgovori:**
+
+- *Kako sploh beležiš vse ure?* Časovnik na telefonu ali v programu, ki ga zaženeš pri vsakem delu za stranko, tudi pri e-pošti. Po dveh tednih postane navada.
+- *Ni neetično odpustiti stranke?* Ne, če to narediš korektno: s primernim rokom, dokončanim tekočim delom in morda priporočilom drugega izvajalca.
+
+---
+
+## 2027-06-08 (torek) ob 20:00 · r/ljubljana
+
+**Naslov:** Selite se jeseni v skupno stanovanje? Kaj bi dogovorili s cimri prvi dan (iz lastnih napak)
+
+**Besedilo:**
+
+Bliža se iskanje stanovanj za novo študijsko leto, zato seznam stvari, ki jih je pametno dogovoriti takoj, ne šele ob prvem sporu:
+
+1. **Stroški:** kako delite najemnino, elektriko, internet. Po glavah ali po velikosti sob?
+2. **Čiščenje:** razpored po tednih, ne »kdor ima čas«.
+3. **Gostje:** koliko noči zapored in z obvestilom vnaprej.
+4. **Tišina:** od kdaj do kdaj, posebej v izpitnem obdobju.
+5. **Skupne stvari:** kaj je skupno (olje, sol, toaletni papir) in kaj ne.
+
+Vse, kar ni dogovorjeno prvi dan, postane spor tretji mesec.
+
+Kaj bi vi dodali? Kakšen je bil vaš najbolj absurden spor s cimrom?
+
+**Prvi komentar:** Razkritje: delam pri OptiSejv. Kalkulator delitve stroškov med cimri: https://portal.optisejv.si/cimer/orodja/kalkulator-delitve-stroskov-stanovanja?utm_source=reddit&utm_medium=social
+
+**Pripravljeni odgovori:**
+
+- *Kako deliti, če ima nekdo večjo sobo?* Pogosto: skupni prostori po glavah, sobe po kvadraturi. Najpomembneje je, da se dogovorite pred podpisom pogodbe.
+- *Kaj, če se cimer ne drži dogovora?* Najprej pogovor ob dogovorjenem pravilu, ne o osebi. Pisni dogovor pri tem zelo pomaga.
+
+---
+
+## 2027-06-22 (torek) ob 20:00 · r/Slovenia
+
+**Naslov:** Lastniki manjših studiev (joga, pilates, vadbe): kako pri vas izgleda poletje?
+
+**Besedilo:**
+
+Zanima me, kako drugi rešujete poletni upad obiska.
+
+Sam sem lani izračunal zasedenost urnika in je bilo kar streznjujoče. Primer s podobnimi številkami: 24 vadb na teden po 10 mest, povprečno pride 7 ljudi. To je 70 % zasedenost in 72 praznih mest na teden. Pri 14 € za obisk je to okoli 4.365 € neizkoriščenega na mesec. Pri 80 % bi bilo +1.455 € brez ene same nove vadbe.
+
+Kar je pri nas delovalo:
+
+- združevanje praznih terminov poleti
+- osebno sporočilo strankam, ki dva tedna ne pridejo (brez prodaje, samo »te pogrešamo«)
+- opomnik teden pred iztekom karte
+
+Kako je pri vas? Poletni urnik, zaprto avgusta, vadbe zunaj?
+
+**Prvi komentar:** Razkritje: delam pri OptiSejv, kjer pišemo vodnike za studie. Kalkulator zasedenosti urnika: https://portal.optisejv.si/studio/orodja/kalkulator-zasedenosti-urnika?utm_source=reddit&utm_medium=social
+
+**Pripravljeni odgovori:**
+
+- *Se splača zapreti avgusta?* Odvisno od stroškov najema: če jih plačuješ tudi zaprt, je skrajšan urnik navadno boljši od popolnega zaprtja.
+- *Kako izračunaš zasedenost?* Vsota udeležencev vseh vadb v tednu ÷ (število vadb × število mest).

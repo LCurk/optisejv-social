@@ -13,3 +13,7 @@ Objavljaš ročno (Reddit nima uvoza v Metricool ali Buffer). Pred prvo objavo v
 | 2027-03-23 (torek) | 20:00 | r/Slovenia | Čebelarji in kupci medu: kako se pri nas oblikuje cena kozarca medu? | [odpri](2027-03/2027-03-23-torek-cena-medu.md) |
 | 2027-04-06 (torek) | 20:00 | r/Slovenia | Inštruktorji in lastniki studiev: kako ste zmanjšali neprihode na vadbe? | [odpri](2027-04/2027-04-06-torek-neprihodi-vadbe.md) |
 | 2027-04-20 (torek) | 20:00 | r/Slovenia | Gradbinci: gradbeni dnevnik še vedno na papirju? Kaj mora vsebovati dnevni zapis | [odpri](2027-04/2027-04-20-torek-gradbeni-dnevnik.md) |
+| 2027-05-11 (torek) | 20:00 | r/Slovenia | 20. maja je svetovni dan čebel (slovenska pobuda). Čebelarji, kako letos kaže sezona? | [odpri](2027-05/2027-05-11-torek-cebele-dan.md) |
+| 2027-05-25 (torek) | 20:00 | r/Slovenia | Freelancerji: ste kdaj izračunali, koliko na uro vam dejansko prinese posamezna stranka? | [odpri](2027-05/2027-05-25-torek-stranke-splacajo.md) |
+| 2027-06-08 (torek) | 20:00 | r/ljubljana | Selite se jeseni v skupno stanovanje? Kaj bi dogovorili s cimri prvi dan (iz lastnih napak) | [odpri](2027-06/2027-06-08-torek-novi-cimer.md) |
+| 2027-06-22 (torek) | 20:00 | r/Slovenia | Lastniki manjših studiev (joga, pilates, vadbe): kako pri vas izgleda poletje? | [odpri](2027-06/2027-06-22-torek-vlaga-zasedenost-studio.md) |

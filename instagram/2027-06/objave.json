@@ -1,0 +1,931 @@
+{
+  "mesec": "2027-06",
+  "profil": "@optisejv",
+  "objave": [
+    {
+      "id": "01-cimer-hisni-red",
+      "datum": "2027-06-01",
+      "ura": "12:00",
+      "vrsta": "reel",
+      "aplikacija": "cimer",
+      "steber": "Orodje",
+      "serija": "Orodje tedna",
+      "prizori": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Izpitno obdobje",
+          "naslov": "Tišina, ki *res* velja",
+          "podnaslov": "Hišni red, ki ga vsi vidijo",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "V hišni red zapiši",
+          "tocke": [
+            "ure nočnega miru",
+            "pravila za skupne prostore",
+            "kdo ureja spore"
+          ],
+          "trajanje": 3.0
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "V izpitnem obdobju",
+          "tocke": [
+            "daljši nočni mir",
+            "rezervacija učilnice",
+            "obvestilo vsem naenkrat"
+          ],
+          "trajanje": 3.0
+        },
+        {
+          "tip": "zaslon",
+          "slika": "cimer-zaslon",
+          "aplikacija": "cimer",
+          "naslov": "Obvestila na enem mestu",
+          "besedilo": "Vsi stanovalci jih vidijo v aplikaciji.",
+          "trajanje": 3.0
+        },
+        {
+          "tip": "konec",
+          "naslov": "Cimer: za študentske domove in skupna stanovanja",
+          "cta": "cimer.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "zvok": "Mirna, mehka glasba.",
+      "opis": "Izpitno obdobje: tišina, ki res velja 📚\n\nV hišni red zapišite ure nočnega miru, pravila za skupne prostore in kdo ureja spore. V izpitnem obdobju dodajte daljši nočni mir in rezervacije učilnice.\n\nKo so pravila in obvestila na enem mestu, se nihče ne more izgovarjati, da ni vedel.\n\nSrečno na izpitih! 🍀",
+      "kljucniki": [
+        "#optisejv",
+        "#študentskidom",
+        "#izpiti",
+        "#študenti",
+        "#hišnired"
+      ],
+      "alt": "Reel o hišnem redu v študentskem domu v izpitnem obdobju."
+    },
+    {
+      "id": "k01-mesecni-cilj",
+      "datum": "2027-06-01",
+      "ura": "19:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "aplikacija": "freelancer",
+      "steber": "Kratki video",
+      "serija": "60 sekund",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Cilj 3.500 € na mesec",
+          "naslov": "Koliko ur *res* potrebuješ?",
+          "podnaslov": "Ne 78",
+          "trajanje": 2.0,
+          "govor": "Želiš zaslužiti tri tisoč petsto evrov na mesec. Koliko ur dela potrebuješ? Ne oseminsedemdeset."
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "78 ur",
+          "naslov": "Zaračunljivih",
+          "besedilo": "3.500 € pri 45 € na uro.",
+          "trajanje": 2.4,
+          "govor": "Pri petinštirideset evrih na uro je to oseminsedemdeset zaračunljivih ur."
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "65 %",
+          "naslov": "Delež zaračunljivega časa",
+          "besedilo": "Ostalo: ponudbe, e-pošta, računi.",
+          "trajanje": 2.4,
+          "govor": "A le okoli petinšestdeset odstotkov časa lahko zaračunaš. Ostalo so ponudbe, e-pošta in računi."
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "120 ur",
+          "naslov": "Skupaj na mesec",
+          "besedilo": "6 ur na dan, 20 delovnih dni.",
+          "trajanje": 2.4,
+          "govor": "Skupaj torej sto dvajset ur. Šest ur na dan, dvajset delovnih dni."
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Načrtuj *skupne* ure",
+          "besedilo": "Ne samo zaračunljivih.",
+          "cta": "freelancer.optisejv.si",
+          "trajanje": 2.6,
+          "govor": "Načrtuj skupne ure, ne samo zaračunljivih. Shrani si ta izračun."
+        }
+      ],
+      "zvok": "Hiter, ritmičen zvok.",
+      "opis": "Želiš 3.500 € na mesec. Koliko ur potrebuješ? ⏱️\n\n→ pri 45 € na uro: 78 zaračunljivih ur\n→ zaračunati lahko okoli 65 % časa (ostalo so ponudbe, e-pošta, računi)\n→ skupaj: 120 ur, torej 6 ur na dan v 20 delovnih dneh\n\nKdor načrtuje samo zaračunljive ure, se konec meseca čudi, kam je šel čas.\n\n🔖 Shrani in izračunaj svoje.",
+      "kljucniki": [
+        "#optisejv",
+        "#freelancer",
+        "#sp",
+        "#urnapostavka",
+        "#produktivnost"
+      ],
+      "alt": "Kratek video z govorom o izračunu potrebnih ur za mesečni cilj."
+    },
+    {
+      "id": "02-dan-okolja",
+      "datum": "2027-06-05",
+      "ura": "09:00",
+      "vrsta": "reel",
+      "aplikacija": "zidar",
+      "steber": "Znamka",
+      "serija": "Praznik",
+      "fiksno": true,
+      "prizori": [
+        {
+          "tip": "foto",
+          "foto": "soca",
+          "nadnaslov": "5. junij · svetovni dan okolja",
+          "naslov": "Gradbišče brez kupa papirja",
+          "velik": true,
+          "trajanje": 3.0
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Namesto papirja",
+          "tocke": [
+            "gradbeni dnevnik v telefonu",
+            "fotografije z datumom",
+            "situacije iz vpisanih količin"
+          ],
+          "trajanje": 3.2
+        },
+        {
+          "tip": "zaslon",
+          "slika": "zidar-situacija",
+          "aplikacija": "zidar",
+          "naslov": "Situacija iz dnevnika",
+          "besedilo": "Brez prepisovanja.",
+          "trajanje": 3.0
+        },
+        {
+          "tip": "konec",
+          "naslov": "Zidar: dnevnik in situacije",
+          "cta": "zidar.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "zvok": "Mirna, optimistična instrumentalna glasba.",
+      "opis": "Ob svetovnem dnevu okolja: gradbišče brez kupa papirja 🌍\n\nGradbeni dnevnik v telefonu, fotografije z datumom in situacije iz vpisanih količin. Manj tiskanja, manj prepisovanja in nič izgubljenih listov v kombiju.",
+      "kljucniki": [
+        "#optisejv",
+        "#dnevokolja",
+        "#gradbeništvo",
+        "#gradbenidnevnik",
+        "#brezpapirja"
+      ],
+      "alt": "Reel ob dnevu okolja o digitalnem gradbenem dnevniku."
+    },
+    {
+      "id": "03-studio-zadrzevanje",
+      "datum": "2027-06-07",
+      "ura": "07:30",
+      "vrsta": "carousel",
+      "aplikacija": "studio",
+      "steber": "Nasvet",
+      "serija": "Nasvet",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Za studie",
+          "naslov": "Kdaj stranka *tiho* odide?",
+          "podnaslov": "Opazi jo, preden je prepozno"
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Dva tedna brez obiska",
+          "besedilo": "Pri nekom, ki je hodil redno, je to prvi znak."
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Osebno sporočilo",
+          "besedilo": "»Pogrešamo te. Ti ustreza drug termin?« Brez prodaje."
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Karta se izteka",
+          "besedilo": "Opomnik teden prej, z možnostjo podaljšanja."
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Zakaj se splača",
+          "tocke": [
+            "obdržati je ceneje kot pridobiti",
+            "redne stranke pripeljejo prijatelje"
+          ]
+        },
+        {
+          "tip": "konec",
+          "naslov": "Studio: vidiš, kdo ne prihaja več",
+          "cta": "studio.optisejv.si"
+        }
+      ],
+      "opis": "Kdaj stranka tiho odide iz studia? 🧘\n\nRedko z razlogom. Navadno se samo neha pojavljati.\n\n1. Opazi: dva tedna brez obiska pri nekom, ki je hodil redno.\n2. Pokliči ali piši osebno: »Pogrešamo te. Ti ustreza drug termin?« Brez prodaje.\n3. Ko se karta izteka, opomni teden prej.\n\nObdržati stranko je ceneje kot pridobiti novo.\n\n🔖 Shrani za ponedeljkov pregled.",
+      "kljucniki": [
+        "#optisejv",
+        "#pilatesslovenija",
+        "#jogaslovenija",
+        "#vodenjestudia",
+        "#stranke"
+      ],
+      "alt": "Trije koraki, kako opaziti in obdržati stranko, ki neha prihajati."
+    },
+    {
+      "id": "k02-trubar",
+      "datum": "2027-06-08",
+      "ura": "19:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "aplikacija": "optisejv",
+      "steber": "Kratki video",
+      "serija": "Praznik",
+      "fiksno": true,
+      "prizori": [
+        {
+          "tip": "foto",
+          "foto": "preseren-ljubljana",
+          "nadnaslov": "8. junij · dan Primoža Trubarja",
+          "naslov": "Stati inu obstati",
+          "besedilo": "Tudi v aplikacijah.",
+          "velik": true,
+          "trajanje": 2.8,
+          "govor": "Osmi junij je dan Primoža Trubarja. Stati inu obstati. Tudi v aplikacijah."
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Pri nas vse v slovenščini",
+          "tocke": [
+            "vmesnik in pomoč",
+            "računi in obračuni",
+            "več kot 150 člankov"
+          ],
+          "trajanje": 3.0,
+          "govor": "Pri nas je vse v slovenščini: vmesnik, pomoč, računi in več kot sto petdeset člankov."
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "In po slovenskih pravilih",
+          "tocke": [
+            "DDV in e-računi",
+            "gradbeni dnevnik",
+            "barve matic in karenca"
+          ],
+          "trajanje": 3.0,
+          "govor": "In po slovenskih pravilih, od davka do gradbenega dnevnika."
+        },
+        {
+          "tip": "konec",
+          "naslov": "Slovenske aplikacije za tvoj poklic",
+          "cta": "portal.optisejv.si",
+          "trajanje": 2.6,
+          "govor": "Slovenske aplikacije za tvoj poklic."
+        }
+      ],
+      "zvok": "Mirna, optimistična instrumentalna glasba.",
+      "opis": "Stati inu obstati 📖🇸🇮\n\nOb dnevu Primoža Trubarja: vse naše aplikacije so v slovenščini, od vmesnika in pomoči do računov in več kot 150 člankov. In narejene po slovenskih pravilih.\n\nportal.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#trubar",
+        "#slovenščina",
+        "#slovenija",
+        "#narejenovsloveniji"
+      ],
+      "alt": "Kratek video z govorom ob dnevu Primoža Trubarja o aplikacijah v slovenščini."
+    },
+    {
+      "id": "04-satje-donos",
+      "datum": "2027-06-10",
+      "ura": "12:00",
+      "vrsta": "reel",
+      "aplikacija": "satje",
+      "steber": "Orodje",
+      "serija": "Orodje tedna",
+      "prizori": [
+        {
+          "tip": "foto",
+          "foto": "med-kozarci",
+          "nadnaslov": "Za čebelarje",
+          "naslov": "Koliko ti prinese letina?",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "300 kg",
+          "naslov": "Pridelek",
+          "besedilo": "20 družin × 15 kg.",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "266 kozarcev",
+          "naslov": "80 % v kozarcih po 0,9 kg",
+          "besedilo": "Ostalo za dom in rezerve.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "2.953 €",
+          "naslov": "Po 12 € za kozarec",
+          "besedilo": "3.192 €, po odbitku 0,90 € embalaže.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "orodje",
+          "nadnaslov": "Brezplačno",
+          "aplikacija": "satje",
+          "naslov": "Kalkulator donosa medu",
+          "besedilo": "Vpiši svoje številke.",
+          "pot": "satje/orodja/kalkulator-donosa-medu",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "konec",
+          "naslov": "Satje: aplikacija za slovenske čebelarje",
+          "cta": "satje.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "zvok": "Lahkotna glasba z utripom.",
+      "opis": "Koliko ti prinese letošnja letina? 🍯\n\nPrimer:\n→ 20 družin × 15 kg = 300 kg medu\n→ 80 % v kozarcih po 0,9 kg: 266 kozarcev\n→ po 12 €: 3.192 €\n→ po odbitku 0,90 € embalaže na kozarec: okoli 2.953 €\n\nIzračunaj s svojimi številkami: kalkulator donosa medu na portalu (povezava v profilu).",
+      "kljucniki": [
+        "#optisejv",
+        "#čebelarstvo",
+        "#med",
+        "#čebelar",
+        "#prodajamedu"
+      ],
+      "alt": "Reel z izračunom donosa medu za 20 družin."
+    },
+    {
+      "id": "05-ritem-cas-zase",
+      "datum": "2027-06-14",
+      "ura": "07:30",
+      "vrsta": "carousel",
+      "aplikacija": "ritem",
+      "steber": "Nasvet",
+      "serija": "Nasvet",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Za pare z otroki",
+          "naslov": "Čas zase *ni* sebičen",
+          "podnaslov": "Kako ga dogovoriti"
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "V koledar, kot sestanek",
+          "besedilo": "Na primer dvakrat na teden po dve uri."
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Enako za oba",
+          "besedilo": "Če ima eden čas zase, ga ima tudi drugi."
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Brez pogajanja vsakič znova",
+          "besedilo": "Dogovor velja, dokler ga skupaj ne spremenita."
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Kdaj si imel/-a nazadnje dve uri samo zase?",
+          "odgovor": "Če ne veš, je čas za dogovor."
+        },
+        {
+          "tip": "konec",
+          "naslov": "Ritem: opravila in dogovori za dva",
+          "cta": "ritem.optisejv.si"
+        }
+      ],
+      "opis": "Čas zase ni sebičen. Je dogovor ⏳\n\n1. Vpišita ga v koledar kot sestanek, na primer dvakrat na teden po dve uri.\n2. Enako za oba.\n3. Brez pogajanja vsakič znova: dogovor velja, dokler ga skupaj ne spremenita.\n\nKdaj si imel ali imela nazadnje dve uri samo zase?\n\n🔖 Shrani in pokaži partnerju.",
+      "kljucniki": [
+        "#optisejv",
+        "#starši",
+        "#par",
+        "#družina",
+        "#časzase"
+      ],
+      "alt": "Trije koraki za dogovor o času zase v paru z otroki."
+    },
+    {
+      "id": "k03-pol-leta",
+      "datum": "2027-06-15",
+      "ura": "19:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "aplikacija": "optisejv",
+      "steber": "Znamka",
+      "serija": "Praznik",
+      "fiksno": true,
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "15. junij",
+          "naslov": "Pol leta *OptiSejv*",
+          "podnaslov": "Hvala, da si z nami",
+          "trajanje": 2.2,
+          "govor": "Danes mineva pol leta, odkar smo tukaj. Hvala, da si z nami."
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "8",
+          "naslov": "Aplikacij",
+          "besedilo": "Za studie, freelancerje, čebelarje, gradbince, pare in domove.",
+          "trajanje": 2.8,
+          "govor": "Osem aplikacij za studie, freelancerje, čebelarje, gradbince, pare in študentske domove."
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "150+",
+          "naslov": "Brezplačnih člankov",
+          "besedilo": "In kalkulatorjev, brez registracije.",
+          "trajanje": 2.6,
+          "govor": "Več kot sto petdeset brezplačnih člankov in kalkulatorjev."
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Kaj naj naredimo naslednje?",
+          "odgovor": "Napiši v komentar.",
+          "trajanje": 2.6,
+          "govor": "Kaj naj naredimo naslednje? Napiši v komentar."
+        },
+        {
+          "tip": "konec",
+          "naslov": "Slovenske aplikacije za tvoj poklic",
+          "cta": "portal.optisejv.si",
+          "trajanje": 2.4,
+          "govor": "Opti sejv. Slovenske aplikacije za tvoj poklic."
+        }
+      ],
+      "zvok": "Lahkotna glasba z utripom.",
+      "opis": "Pol leta OptiSejv 🎉\n\nHvala vsem, ki sledite, shranjujete in pišete vprašanja.\n\n→ 8 aplikacij za konkretne poklice\n→ več kot 150 brezplačnih člankov in kalkulatorjev\n\nKaj naj naredimo naslednje? Napiši v komentar 👇",
+      "kljucniki": [
+        "#optisejv",
+        "#polleta",
+        "#hvala",
+        "#narejenovsloveniji",
+        "#slovenija"
+      ],
+      "alt": "Kratek video z govorom ob pol leta profila OptiSejv."
+    },
+    {
+      "id": "06-zidar-ponudba",
+      "datum": "2027-06-16",
+      "ura": "12:00",
+      "vrsta": "reel",
+      "aplikacija": "zidar",
+      "steber": "Orodje",
+      "serija": "Orodje tedna",
+      "prizori": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Za gradbince",
+          "naslov": "Ponudba, ki se ne vrne kot spor",
+          "podnaslov": "5 stvari, ki morajo biti v njej",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "V ponudbi",
+          "tocke": [
+            "popis del po postavkah",
+            "količine in cene na enoto",
+            "kaj ni vključeno",
+            "rok in pogoji plačila",
+            "veljavnost ponudbe"
+          ],
+          "trajanje": 3.8
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Najpogostejši spor?",
+          "odgovor": "»Mislil sem, da je to vključeno.«",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "zaslon",
+          "slika": "zidar-zaslon",
+          "aplikacija": "zidar",
+          "naslov": "Iz ponudbe v situacijo",
+          "besedilo": "Postavke se prenesejo naprej.",
+          "trajanje": 3.0
+        },
+        {
+          "tip": "konec",
+          "naslov": "Zidar: ponudbe, dnevnik in situacije",
+          "cta": "zidar.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "zvok": "Hitra elektronska glasba.",
+      "opis": "Ponudba za gradbena dela, ki se ne vrne kot spor 🏗️\n\nV njej mora biti:\n1. popis del po postavkah\n2. količine in cene na enoto\n3. kaj NI vključeno\n4. rok in pogoji plačila\n5. veljavnost ponudbe\n\nNajpogostejši spor je »mislil sem, da je to vključeno«. Točka 3 ga prepreči.\n\n🔖 Shrani za naslednjo ponudbo.",
+      "kljucniki": [
+        "#optisejv",
+        "#gradbeništvo",
+        "#ponudba",
+        "#izvajalec",
+        "#obnova"
+      ],
+      "alt": "Reel s petimi sestavinami ponudbe za gradbena dela."
+    },
+    {
+      "id": "07-dan-ocetov",
+      "datum": "2027-06-20",
+      "ura": "10:00",
+      "vrsta": "reel",
+      "govor": true,
+      "aplikacija": "midva",
+      "steber": "Nasvet",
+      "serija": "Praznik",
+      "fiksno": true,
+      "prizori": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Dan očetov",
+          "naslov": "Ena vaja za *ta* večer",
+          "podnaslov": "Tri stvari, ki jih ne rečeš na glas",
+          "trajanje": 2.8,
+          "govor": "Danes je dan očetov. Tukaj je ena vaja za ta večer."
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Vaja hvaležnosti",
+          "tocke": [
+            "vsak pove tri stvari",
+            "ki jih je drugi naredil ta teden",
+            "in jih ni nihče omenil"
+          ],
+          "trajanje": 3.2,
+          "govor": "Vsak pove tri stvari, ki jih je drugi naredil ta teden in jih ni nihče omenil."
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Pravila",
+          "tocke": [
+            "konkretno, ne »vedno si super«",
+            "drugi samo posluša in reče hvala"
+          ],
+          "trajanje": 3.0,
+          "govor": "Konkretno, ne splošno. Drugi samo posluša in reče hvala."
+        },
+        {
+          "tip": "konec",
+          "naslov": "Midva: za pare, ki se želijo slišati",
+          "cta": "midva.optisejv.si",
+          "trajanje": 2.6,
+          "govor": "Midva. Za pare, ki se želijo slišati."
+        }
+      ],
+      "zvok": "Mehka, topla glasba.",
+      "opis": "Vesel dan očetov 💛\n\nEna vaja za ta večer: vsak pove tri stvari, ki jih je drugi naredil ta teden in jih ni nihče omenil.\n\nKonkretno (»hvala, da si v sredo sam peljal otroke na trening«), ne splošno. Drugi samo posluša in reče hvala.\n\nTraja pet minut, učinek pa dlje.",
+      "kljucniki": [
+        "#optisejv",
+        "#danočetov",
+        "#očetje",
+        "#par",
+        "#hvaležnost"
+      ],
+      "alt": "Reel z govorom ob dnevu očetov z vajo hvaležnosti za pare."
+    },
+    {
+      "id": "08-studio-zasedenost",
+      "datum": "2027-06-21",
+      "ura": "07:30",
+      "vrsta": "carousel",
+      "aplikacija": "studio",
+      "steber": "Nasvet",
+      "serija": "Nasvet",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Prvi poletni dan",
+          "naslov": "Koliko te stane *prazen* prostor?",
+          "podnaslov": "Zasedenost urnika v številkah"
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "70 %",
+          "korak": "Primer",
+          "naslov": "Zasedenost",
+          "besedilo": "24 vadb × 10 mest, povprečno 7 ljudi."
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "72",
+          "korak": "Na teden",
+          "naslov": "Prostih mest",
+          "besedilo": "Mest, ki jih nihče ne zasede."
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "4.365 €",
+          "korak": "Na mesec",
+          "naslov": "Neizkoriščen prihodek",
+          "besedilo": "Pri 14 € za obisk."
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "+1.455 €",
+          "korak": "Cilj",
+          "naslov": "Pri 80 % zasedenosti",
+          "besedilo": "Brez nove vadbe v urniku."
+        },
+        {
+          "tip": "konec",
+          "naslov": "Studio: zasedenost vsake vadbe",
+          "cta": "studio.optisejv.si"
+        }
+      ],
+      "opis": "Koliko te na mesec stane prazen prostor v studiu? ☀️\n\nPrimer: 24 vadb na teden po 10 mest, povprečno pride 7 ljudi\n→ zasedenost 70 %\n→ 72 prostih mest na teden\n→ pri 14 € za obisk okoli 4.365 € neizkoriščenega prihodka na mesec\n→ pri 80 % zasedenosti: +1.455 € brez nove vadbe\n\nPoleti je pravi čas, da pregledaš urnik in združiš prazne termine.\n\n🔖 Shrani za poletni pregled.",
+      "kljucniki": [
+        "#optisejv",
+        "#pilatesslovenija",
+        "#vodenjestudia",
+        "#urnik",
+        "#jogaslovenija"
+      ],
+      "alt": "Izračun zasedenosti urnika studia in neizkoriščenega prihodka."
+    },
+    {
+      "id": "k04-vlaga-medu",
+      "datum": "2027-06-22",
+      "ura": "19:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "aplikacija": "satje",
+      "steber": "Kratki video",
+      "serija": "60 sekund",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Pred točenjem",
+          "naslov": "Je tvoj med *prevlažen*?",
+          "podnaslov": "Preveri v 10 sekundah",
+          "trajanje": 2.0,
+          "govor": "Je tvoj med prevlažen? Preveri, preden ga natočiš."
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "20 %",
+          "naslov": "Največ vode",
+          "besedilo": "Za večino vrst medu.",
+          "trajanje": 2.2,
+          "govor": "Med sme imeti največ dvajset odstotkov vode."
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "23 %",
+          "naslov": "Izjema: resin med",
+          "besedilo": "Calluna.",
+          "trajanje": 2.2,
+          "govor": "Izjema je resin med, do triindvajset odstotkov."
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Prevlažen med",
+          "tocke": [
+            "lahko fermentira",
+            "ni za prodajo kot med"
+          ],
+          "trajanje": 2.4,
+          "govor": "Prevlažen med lahko fermentira."
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Refraktometer *pred* točenjem",
+          "besedilo": "Vrednost zapiši v dnevnik.",
+          "cta": "satje.optisejv.si",
+          "trajanje": 2.6,
+          "govor": "Zato vlago izmeri z refraktometrom pred točenjem in jo zapiši v dnevnik."
+        }
+      ],
+      "zvok": "Hitra, jasna instrumentalna glasba.",
+      "opis": "Je tvoj med prevlažen? 💧\n\n→ večina vrst medu: največ 20 % vode\n→ resin med: do 23 %\n\nPrevlažen med lahko fermentira. Vlago izmeri z refraktometrom pred točenjem in vrednost zapiši v dnevnik.\n\n🔖 Shrani za točenje.",
+      "kljucniki": [
+        "#optisejv",
+        "#čebelarstvo",
+        "#med",
+        "#točenjemedu",
+        "#čebelar"
+      ],
+      "alt": "Kratek video z govorom o največji vlagi v medu."
+    },
+    {
+      "id": "09-dan-drzavnosti",
+      "datum": "2027-06-25",
+      "ura": "09:00",
+      "vrsta": "slika",
+      "aplikacija": "optisejv",
+      "steber": "Znamka",
+      "serija": "Praznik",
+      "fiksno": true,
+      "strani": [
+        {
+          "tip": "foto",
+          "foto": "triglav-jutro",
+          "nadnaslov": "25. junij",
+          "naslov": "Vse najboljše, Slovenija",
+          "besedilo": "Dan državnosti.",
+          "velik": true
+        }
+      ],
+      "opis": "Vse najboljše, Slovenija 🇸🇮\n\nOb dnevu državnosti hvala vsem, ki tu ustvarjate: v studiih, na gradbiščih, pri panjih in za prenosnikom.\n\nLep praznik!",
+      "kljucniki": [
+        "#optisejv",
+        "#dandržavnosti",
+        "#slovenija",
+        "#triglav",
+        "#praznik"
+      ],
+      "alt": "Triglav v jutranji svetlobi in voščilo ob dnevu državnosti."
+    },
+    {
+      "id": "10-cimer-novi",
+      "datum": "2027-06-28",
+      "ura": "07:30",
+      "vrsta": "carousel",
+      "aplikacija": "cimer",
+      "steber": "Nasvet",
+      "serija": "Nasvet",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Za skupna stanovanja",
+          "naslov": "Nov cimer? Dogovor *prvi* dan",
+          "podnaslov": "Pet stvari"
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Stroški",
+          "besedilo": "Kako delite najemnino, elektriko in internet."
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Čiščenje",
+          "besedilo": "Razpored po tednih, ne »kdor ima čas«."
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Gostje",
+          "besedilo": "Koliko noči in z obvestilom vnaprej."
+        },
+        {
+          "tip": "korak",
+          "stevilka": "4",
+          "naslov": "Tišina",
+          "besedilo": "Od kdaj do kdaj."
+        },
+        {
+          "tip": "korak",
+          "stevilka": "5",
+          "naslov": "Skupne stvari",
+          "besedilo": "Kaj je skupno, kaj ne."
+        },
+        {
+          "tip": "konec",
+          "naslov": "Cimer: dogovori za skupno življenje",
+          "cta": "cimer.optisejv.si"
+        }
+      ],
+      "opis": "Nov cimer? Dogovor naredite prvi dan 🏠\n\n1. stroški: kako delite najemnino, elektriko in internet\n2. čiščenje: razpored po tednih\n3. gostje: koliko noči in z obvestilom\n4. tišina: od kdaj do kdaj\n5. skupne stvari: kaj je skupno, kaj ne\n\nVse, kar ni dogovorjeno prvi dan, postane spor tretji mesec.\n\n🔖 Shrani za selitev.",
+      "kljucniki": [
+        "#optisejv",
+        "#cimri",
+        "#študenti",
+        "#skupnostanovanje",
+        "#najem"
+      ],
+      "alt": "Pet stvari za dogovor z novim cimrom."
+    },
+    {
+      "id": "k05-tedenski-pogovor",
+      "datum": "2027-06-29",
+      "ura": "19:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "aplikacija": "midva",
+      "steber": "Kratki video",
+      "serija": "60 sekund",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "20 minut na teden",
+          "naslov": "Pogovor, ki *prepreči* prepir",
+          "podnaslov": "Štirje deli",
+          "trajanje": 2.0,
+          "govor": "Dvajset minut na teden, ki preprečijo marsikateri prepir."
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Kaj je bilo lepo",
+          "besedilo": "Začnita s pohvalo.",
+          "trajanje": 2.0,
+          "govor": "Ena: kaj je bilo ta teden lepo."
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Kaj je bilo težko",
+          "besedilo": "Brez obtoževanja.",
+          "trajanje": 2.0,
+          "govor": "Dva: kaj je bilo težko, brez obtoževanja."
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Kaj potrebuješ",
+          "besedilo": "Ena konkretna prošnja.",
+          "trajanje": 2.0,
+          "govor": "Tri: kaj potrebuješ naslednji teden."
+        },
+        {
+          "tip": "korak",
+          "stevilka": "4",
+          "naslov": "Kaj načrtujeta",
+          "besedilo": "Termini, obveznosti, čas za dva.",
+          "trajanje": 2.0,
+          "govor": "Štiri: kaj načrtujeta."
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Vsako nedeljo *ob isti uri*",
+          "besedilo": "Shrani in poskusita.",
+          "cta": "midva.optisejv.si",
+          "trajanje": 2.4,
+          "govor": "Vsako nedeljo ob isti uri. Shrani in poskusita."
+        }
+      ],
+      "zvok": "Mehka, topla glasba.",
+      "opis": "20 minut na teden, ki preprečijo marsikateri prepir 💬\n\nTedenski pogovor v štirih delih:\n1. kaj je bilo lepo\n2. kaj je bilo težko (brez obtoževanja)\n3. kaj potrebuješ naslednji teden\n4. kaj načrtujeta\n\nVsako nedeljo ob isti uri, telefona na stran.\n\n🔖 Shrani in poskusita to nedeljo.",
+      "kljucniki": [
+        "#optisejv",
+        "#odnosi",
+        "#par",
+        "#komunikacija",
+        "#partnerstvo"
+      ],
+      "alt": "Kratek video z govorom o tedenskem pogovoru za pare."
+    }
+  ],
+  "zgodbe": [
+    {
+      "id": "z01-izpiti",
+      "datum": "2027-06-01",
+      "naslov": "Izpitno obdobje",
+      "besedilo": "Koliko izpitov te čaka?",
+      "nalepka": "Drsnik: 0 → 6",
+      "aplikacija": "cimer"
+    },
+    {
+      "id": "z02-trubar",
+      "datum": "2027-06-08",
+      "naslov": "Dan Primoža Trubarja",
+      "besedilo": "Raje uporabljaš aplikacije v slovenščini?",
+      "nalepka": "Anketa: Da · Vseeno",
+      "aplikacija": "optisejv"
+    },
+    {
+      "id": "z03-pol-leta",
+      "datum": "2027-06-15",
+      "naslov": "Pol leta OptiSejv",
+      "besedilo": "Katero aplikacijo uporabljaš?",
+      "nalepka": "Vprašanje: Napiši nam",
+      "aplikacija": "optisejv"
+    },
+    {
+      "id": "z04-poletje",
+      "datum": "2027-06-21",
+      "naslov": "Prvi poletni dan",
+      "besedilo": "Boš poleti delal manj?",
+      "nalepka": "Anketa: Ja · Ne · Več",
+      "aplikacija": "freelancer"
+    },
+    {
+      "id": "z05-drzavnost",
+      "datum": "2027-06-25",
+      "naslov": "Dan državnosti",
+      "besedilo": "Vse najboljše, Slovenija 🇸🇮",
+      "nalepka": "Emoji drsnik: ❤️",
+      "aplikacija": "optisejv"
+    }
+  ]
+}

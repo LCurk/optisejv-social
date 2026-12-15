@@ -73,3 +73,69 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   }
   console.log(`✓ glasba dodana ${n} reelom`);
 }
+
+// ── Govor (slovenski glas Artur, Piper TTS, podatki CC BY 4.0) ──────────────────────────────
+// Reel z o.govor: true ima glas, ki prebere besedilo prizorov (p.govor ali iz naslova in točk),
+// glasba je tiho pod njim. Trajanje prizora se podaljša, da glas ne zaostaja.
+const GLAS = path.join(process.env.PIPER_GLAS ?? path.join(process.env.HOME ?? "/root", ".cache/piper"), "sl_SI-artur-medium.onnx");
+const IZGOVOR = [
+  [/portal\.optisejv\.si/g, "portal pika opti sejv pika es i"],
+  [/([a-z]+)\.optisejv\.si/g, "$1 pika opti sejv pika es i"],
+  [/OptiSejv/g, "Opti sejv"],
+  [/([Ff])reelanc/g, (_, f) => (f === "F" ? "F" : "f") + "rilens"],
+  [/\bSMS\b/g, "esemes"],
+  [/\bbarre\b/g, "bar"],
+  [/\bs\.p\./g, "es pe"],
+  [/\bDDV\b/g, "de de ve"],
+  [/€/g, " evrov"],
+  [/%/g, " odstotkov"],
+  [/→/g, ", "],
+];
+const brezOznak = (t) => String(t ?? "").replace(/\*/g, "").replace(/[»«"]/g, "").trim();
+export function besediloGovora(p) {
+  if (p.govor) return p.govor;
+  const deli = [p.nadnaslov, p.naslov, p.vprasanje, p.stevilka && p.naslov ? null : p.stevilka, p.podnaslov, p.besedilo, ...(p.tocke ?? []), p.odgovor];
+  return deli.filter(Boolean).map(brezOznak).map((x) => (/[.!?…:]$/.test(x) ? x : x + ".")).join(" ");
+}
+export function sintetiziraj(besedilo, cilj) {
+  let t = besedilo;
+  for (const [v, z] of IZGOVOR) t = t.replace(v, z);
+  execFileSync("python3", ["-m", "piper", "-m", GLAS, "-f", cilj, "--sentence-silence", "0.2", "--length-scale", "0.98"], {
+    input: t,
+    stdio: ["pipe", "ignore", "ignore"],
+  });
+  return Number(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", cilj], { encoding: "utf8" }));
+}
+// segmenti: [{ wav, zacetek }] v sekundah od začetka videa. Govor -16 LUFS, glasba ~-31 LUFS pod njim.
+export function dodajGovorInGlasbo(datoteka, o, segmenti) {
+  const d = Number(
+    execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", datoteka], { encoding: "utf8" }),
+  );
+  const zac = datoteka.replace(/\.mp4$/, ".brez-zvoka.mp4");
+  fs.renameSync(datoteka, zac);
+  const vhodi = segmenti.flatMap((s) => ["-i", s.wav]);
+  const n = segmenti.length;
+  const zamiki = segmenti
+    .map((s, i) => `[${i + 2}:a]aresample=48000,adelay=${Math.round(s.zacetek * 1000)}|${Math.round(s.zacetek * 1000)}[g${i}]`)
+    .join(";");
+  const graf =
+    `${zamiki};${segmenti.map((_, i) => `[g${i}]`).join("")}amix=inputs=${n}:normalize=0,apad,atrim=0:${d.toFixed(2)},loudnorm=I=-16:TP=-1.5:LRA=9,aresample=48000[gl];` +
+    `[1:a]atrim=0:${d.toFixed(2)},asetpts=N/SR/TB,afade=t=in:d=0.3,afade=t=out:st=${Math.max(0, d - 1.2).toFixed(2)}:d=1.2,loudnorm=I=-31:TP=-8:LRA=7,aresample=48000[gb];` +
+    `[gl][gb]amix=inputs=2:normalize=0,alimiter=limit=0.89[a]`;
+  execFileSync(
+    "ffmpeg",
+    [
+      "-v", "error", "-y",
+      "-i", zac,
+      "-stream_loop", "-1", "-i", path.join(koren, "glasba", glasbaZa(o) + ".m4a"),
+      ...vhodi,
+      "-filter_complex", graf,
+      "-map", "0:v", "-map", "[a]",
+      "-c:v", "copy", "-c:a", "aac", "-b:a", "112k", "-ac", "2",
+      "-t", d.toFixed(2), "-movflags", "+faststart",
+      datoteka,
+    ],
+    { stdio: "inherit" },
+  );
+  fs.rmSync(zac);
+}
