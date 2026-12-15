@@ -18,7 +18,7 @@ Vsebina je samo marketinško gradivo: nič zasebnega, nobenih podatkov strank.
 | `zasloni/` | posnetki zaslonov aplikacij |
 | `razpored.csv` | vse objave vseh kanalov v eni tabeli (pregled) |
 | `razpored/vse-objave.csv` | vse objave vseh kanalov s povezavami: mapa objave na GitHubu in neposredna povezava do vsake slike, videa ali PDF-ja (pregled, Google Sheets) |
-| `reddit/` | objave za Reddit: `PLAN.md`, ena datoteka na objavo z naslovom, besedilom, prvim komentarjem in odgovori (vir `reddit/objave.json`) |
+| `reddit/` | objave za Reddit: vse v eni datoteki (`vse-objave.md` za kopiranje, `vse-objave.csv` za preglednico), `PLAN.md`, ena datoteka na objavo z naslovom, besedilom, prvim komentarjem in odgovori (vir `reddit/objave.json`) |
 | `razpored/metricool/<omrežje>/` | datoteke za uvoz v Metricool, ena mapa na omrežje: `instagram-facebook`, `tiktok`, `linkedin`, `youtube` |
 | `razpored/buffer/` | datoteke za uvoz v Buffer |
 | `scripts/` | skripte, ki vse to izrišejo |
