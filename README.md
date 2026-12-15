@@ -46,7 +46,7 @@ Buffer pri množičnem uvozu sprejme samo besedilo in eno sliko (brez videov in 
 - `x`, `threads`, `bluesky`: vsaka objava z Instagrama v kratki obliki (začetek opisa do ~260 znakov in povezava), s prvo sliko ali naslovnico reela.
 - `linkedin`: besedilo LinkedIn objave s povezavo v besedilu (Buffer ne zna prvega komentarja), namesto dokumenta ali videa prva slika oziroma naslovnica.
 
-`razpored/buffer/mesecno/<mesec>-<kanal>.csv` za uvoz po mesecih, `razpored/buffer/vse/<kanal>.csv` za vse naenkrat. Objave, katerih čas je ob izrisu že minil, so izpuščene. V Bufferju: kanal → **Bulk upload** (ali Publish → … → Bulk upload) → naloži datoteko za ta kanal. Brezplačni paket sprejme do 10 objav na kanal naenkrat (in toliko, kolikor je prostih mest v vrsti), plačljivi do 100.
+`razpored/buffer/mesecno/<mesec>-<kanal>.csv` za uvoz po mesecih, `razpored/buffer/vse/<kanal>.csv` za vse naenkrat. Objave, katerih čas je ob izrisu že minil, so izpuščene. V Bufferju: kanal → **Bulk upload** (ali Publish → … → Bulk upload) → naloži datoteko za ta kanal. Brezplačni paket ima v vrsti največ 10 objav na kanal, zato ima vsak kanal **največ 10 objav na mesec**: izbor po točkah (nasveti in dokumenti najprej, kratke predstavitve »v 10 sekundah« in čestitke zadnje, aplikacije se izmenjujejo; polje `linkedin_prednost` v `objave.json` doda točke). Mesečno datoteko uvoziš, ko je prejšnji mesec objavljen.
 
 LinkedIn uvozi samo v eno orodje (Metricool ali Buffer), sicer se objave podvojijo.
 
