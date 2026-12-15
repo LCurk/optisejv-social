@@ -1,0 +1,7 @@
+Pokvarjena luč, puščajoča pipa, stroj v pralnici 🔧
+
+Težava ni okvara, ampak prijava, ki ne pride do pravega človeka. Dobra prijava vzame manj kot minuto: lokacija, kategorija, opis, fotografija in nujnost.
+
+Statusi: prijavljeno → prevzeto → v delu → odpravljeno. Stanovalec vidi, kaj se dogaja, in ne prijavlja znova.
+
+#optisejv #študentskidom #študenti #samouprava #dom

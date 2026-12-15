@@ -1,0 +1,557 @@
+# TikTok @optisejv · Februar 2027
+
+Ustvarjeno iz `instagram/2027-02/objave.json` z ukazom `node scripts/izdelaj.mjs 2027-02 --tiktok`. Iste teme kot na Instagramu, izrisane za TikTok (1080 × 1920, večji robovi za gumbe). Ne urejaj ročno.
+
+**Pred prvo objavo:** preklopi na poslovni račun (Nastavitve → Račun → Preklopi na poslovni račun), da lahko v profil dodaš povezavo portal.optisejv.si brez 1.000 sledilcev. Opis profila je isti kot na Instagramu.
+
+**Kako uporabljaš:** vsak dan odpri mapo `po-dnevih/<datum>-<dan>/` in sledi `NAVODILA.md`: tam so ura, datoteke, opis za kopiranje, glasba.
+
+Vsaka objava ima v levem zgornjem kotu oznako aplikacije (OPTISEJV, STUDIO, FREELANCER …) v barvi aplikacije. Profil je eden, izdelki so ločeni.
+
+**Tedenske serije** (sledilci vedo, kaj pride kdaj): ponedeljek »Nasvet«, torek »60 sekund« (kratek video s hookom), sreda ali četrtek »Orodje tedna« (kalkulator ali aplikacija), petek »Iz Slovenije«. Objave »Praznik« so vezane na datum.
+
+## Vsak dan
+
+| Dan | Kaj objaviš | Mapa |
+| --- | --- | --- |
+| **ponedeljek 1. 2.** | 19:00 video CIMER · Nasvet: [Pralnica v domu brez sporov](#01-cimer-pralnica) | `po-dnevih/2027-02-01-ponedeljek/` |
+| **torek 2. 2.** | 19:00 video STUDIO · 60 sekund: [Prazne blazine: *4.365 €* na mesec](#k4-prazne-blazine) | `po-dnevih/2027-02-02-torek/` |
+| **sreda 3. 2.** | 19:00 foto STUDIO · Nasvet: [Stranka redko odide nenadoma](#02-studio-zadrzevanje) | `po-dnevih/2027-02-03-sreda/` |
+| četrtek 4. 2. | brez objave: odgovori na komentarje in sporočila | |
+| **petek 5. 2.** | 19:00 foto FREELANCER · Nasvet: [»Samo še to malenkost …«](#03-freelancer-dodatne-zahteve) | `po-dnevih/2027-02-05-petek/` |
+| sobota 6. 2. | brez objave: odgovori na komentarje in sporočila | |
+| nedelja 7. 2. | brez objave: odgovori na komentarje in sporočila | |
+| **ponedeljek 8. 2.** | 19:00 foto OPTISEJV · Praznik: [Vse naše aplikacije govorijo slovensko.](#04-kulturni-praznik) | `po-dnevih/2027-02-08-ponedeljek/` |
+| **torek 9. 2.** | 19:00 video MIDVA · 60 sekund: [Shrani si za *naslednji prepir*](#k5-stirje-stavki) | `po-dnevih/2027-02-09-torek/` |
+| **sreda 10. 2.** | 19:00 video MIDVA · Nasvet: [Prepir uhaja iz rok?](#05-midva-premor) | `po-dnevih/2027-02-10-sreda/` |
+| četrtek 11. 2. | brez objave: odgovori na komentarje in sporočila | |
+| **petek 12. 2.** | 19:00 foto RITEM · Praznik: [Letos za valentinovo: en dogovor, ki res drži](#06-ritem-valentinovo) | `po-dnevih/2027-02-12-petek/` |
+| sobota 13. 2. | brez objave: odgovori na komentarje in sporočila | |
+| **nedelja 14. 2.** | 19:00 video MIDVA · Praznik: [Midva za valentinovo](#p-midva) | `po-dnevih/2027-02-14-nedelja/` |
+| **ponedeljek 15. 2.** | 19:00 foto SATJE · Nasvet: [Prvi pomladni pregled se bliža](#07-satje-zapis-pregleda) | `po-dnevih/2027-02-15-ponedeljek/` |
+| torek 16. 2. | brez objave: odgovori na komentarje in sporočila | |
+| **sreda 17. 2.** | 19:00 foto ZIDAR · Nasvet: [Kaj mora biti v dnevnem zapisu gradbenega dnevnika?](#08-zidar-dnevnik) | `po-dnevih/2027-02-17-sreda/` |
+| **četrtek 18. 2.** | 19:00 video STUDIO · Orodje tedna: [Studio v 13 sekundah](#p-studio) | `po-dnevih/2027-02-18-četrtek/` |
+| **petek 19. 2.** | 19:00 foto OPTISEJV · Iz Slovenije: [Preizkusi, preden se odločiš](#09-velika-planina-demo) | `po-dnevih/2027-02-19-petek/` |
+| sobota 20. 2. | brez objave: odgovori na komentarje in sporočila | |
+| nedelja 21. 2. | brez objave: odgovori na komentarje in sporočila | |
+| **ponedeljek 22. 2.** | 19:00 video STUDIO · Nasvet: [Bo stranka paket porabila pravočasno?](#10-studio-veljavnost-paketa) | `po-dnevih/2027-02-22-ponedeljek/` |
+| **torek 23. 2.** | 19:00 video RITEM · 60 sekund: [Dopust za dva brez dolga: *46 € na teden*](#k6-dopust-za-dva) | `po-dnevih/2027-02-23-torek/` |
+| **sreda 24. 2.** | 19:00 foto ARHITEKT TORTE · Orodje tedna: [Koliko te res stane ena torta?](#11-torta-cena) | `po-dnevih/2027-02-24-sreda/` |
+| četrtek 25. 2. | brez objave: odgovori na komentarje in sporočila | |
+| **petek 26. 2.** | 19:00 foto OPTISEJV · Iz Slovenije: [Kako izberemo, katero aplikacijo izdelamo naslednjo?](#12-kako-izberemo) | `po-dnevih/2027-02-26-petek/` |
+| sobota 27. 2. | brez objave: odgovori na komentarje in sporočila | |
+| nedelja 28. 2. | brez objave: odgovori na komentarje in sporočila | |
+
+📌 = pripni na profil.
+
+---
+
+## <a id="01-cimer-pralnica"></a>ponedeljek 1. 2. ob 19:00 · Reel · CIMER
+
+Steber: Nasvet · serija »Nasvet« · `po-dnevih/2027-02-01-ponedeljek/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 17 s):
+
+1. 2.8 s · Pralnica v domu brez sporov
+2. 2.6 s · Termini po urah · 1 · Vsak stroj ima svoje termine.
+3. 2.6 s · Dnevna omejitev · 2 · Vsak stanovalec ima omejeno število terminov.
+4. 2.6 s · Potrditev s kodo QR · 3 · Ob stroju. Brez potrditve se termin po nekaj minutah sprosti.
+5. 3 s · Tako je v Cimru · Rezervacija termina na telefonu.
+6. 3 s · Brezplačni kalkulator kvote pralnice · Povezava v profilu
+
+**Zvok:** Igriva, hitra glasba. Video je brez zvoka, glasbo izbereš ob objavi.
+
+**Opis** (v `opis.txt`):
+
+```text
+Pralnica je najpogostejši razlog za spor v študentskem domu 🧺
+
+Deluje s tremi pravili:
+1. vsak stroj ima termine po urah
+2. vsak stanovalec ima dnevno omejitev terminov
+3. prihod potrdiš s kodo QR ob stroju; če ga ne v nekaj minutah, se termin sprosti
+
+Koliko terminov na teden si zasluži vsak? Izračunaj v brezplačnem kalkulatorju kvote pralnice (povezava v profilu).
+
+#optisejv #študentskidom #študenti #pralnica #cimer
+```
+
+**Nadomestno besedilo (alt):** Reel s tremi pravili za pralnico v študentskem domu in zaslonom aplikacije Cimer.
+
+---
+
+## <a id="k4-prazne-blazine"></a>torek 2. 2. ob 19:00 · Reel · STUDIO
+
+Steber: Kratki video · serija »60 sekund« · `po-dnevih/2027-02-02-torek/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 12 s):
+
+1. 1.9 s · Prazne blazine: *4.365 €* na mesec · primer: 24 vadb po 10 mest
+2. 2.3 s · Zasedenost · 70 % · Povprečno pride 7 od 10.
+3. 2.3 s · Prostih mest na teden · 72 · Pri 14 € na obisk.
+4. 2.3 s · Na mesec pri 80 % · +1.455 € · Večina studiev cilja 70–85 %.
+5. 2.8 s · Shrani si in *preveri svoj urnik* · Povezava v profilu
+
+**Zvok:** Hiter, ritmičen zvok, ki je trenutno priljubljen. Video je brez zvoka, glasbo izbereš ob objavi.
+
+**Opis** (v `opis.txt`):
+
+```text
+Koliko te stanejo prazne blazine? 🧘
+
+Primer: 24 vadb na teden po 10 mest, povprečno pride 7. To je 70 % zasedenosti in 72 prostih mest na teden. Pri 14 € na obisk ostane na mesec neizkoriščenih okoli 4.365 €. Pri 80 % bi bilo okoli 1.455 € več.
+
+🔖 Shrani si in izračunaj za svoj studio (štej prihode, ne rezervacij).
+
+Koliko imaš ti zasedenost? 👇
+
+Kalkulator: portal.optisejv.si/studio/orodja/kalkulator-zasedenosti-urnika
+
+#optisejv #pilatesslovenija #jogaslovenija #vodenjestudia #pilates
+```
+
+**Nadomestno besedilo (alt):** Kratek video z izračunom neizkoriščenih mest v studiu.
+
+---
+
+## <a id="02-studio-zadrzevanje"></a>sreda 3. 2. ob 19:00 · Carousel · STUDIO
+
+Steber: Nasvet · serija »Nasvet« · `po-dnevih/2027-02-03-sreda/objava/`: `01.jpg` … `06.jpg`
+
+**Strani:**
+
+1. 📷 Inštruktorica se po vadbi pogovarja s stranko · Za studie · Stranka redko odide nenadoma · Znaki se pokažejo tedne prej.
+2. Opozorilni znaki · hodi redkeje · ne podaljša paketa · pogosto odpoveduje
+3. Kaj pomaga · Stalni termin. · Opomnik pred iztekom paketa. · Osebni stik inštruktorja. · Jasen cilj vadbe.
+4. Pravilo za klic · 2 tedna · Stranko, ki je ni bilo dva tedna, pokličite.
+5. V Studiu · Paketi, obiski in prisotnost vsake stranke na enem mestu.
+6. Preizkusi demo · studio.optisejv.si
+
+**Opis** (v `opis.txt`):
+
+```text
+Februar je mesec, ko januarske stranke tiho odnehajo 📉
+
+Znaki so vidni prej: stranka hodi redkeje, ne podaljša paketa ali pogosto odpoveduje.
+
+Odhode najbolj zmanjšajo stalni termin, opomnik pred iztekom paketa, osebni stik inštruktorja in jasen cilj vadbe. Stranko, ki je ni bilo dva tedna, pokličite.
+
+Cel vodnik je na portalu, povezava v profilu.
+
+#optisejv #pilatesslovenija #jogaslovenija #vodenjestudia #zvestoba
+```
+
+**Nadomestno besedilo (alt):** Inštruktorica se pogovarja s stranko; znaki, da stranka odhaja, in kaj pomaga.
+
+---
+
+## <a id="03-freelancer-dodatne-zahteve"></a>petek 5. 2. ob 19:00 · Carousel · FREELANCER
+
+Steber: Nasvet · serija »Nasvet« · `po-dnevih/2027-02-05-petek/objava/`: `01.jpg` … `06.jpg`
+
+**Strani:**
+
+1. Freelancer · »Samo še to malenkost …« · Kako ostati prijazen in plačan
+2. Težava ni zahteva · Dodatne zahteve so naravne. · Težava je delo brez dogovora.
+3. Obseg zapiši v ponudbo · 1 · Brez tega se ni s čim primerjati.
+4. Novo zahtevo ovrednoti · 2 · Preden začneš, ne potem.
+5. Stranki ponudi izbiro · dodatek za ceno · zamenjavo za drug del · prestavitev v naslednjo fazo
+6. Generator povzetka pogovora: dogovor črno na belem · Povezava v profilu
+
+**Opis** (v `opis.txt`):
+
+```text
+»Samo še to malenkost …« 🙃
+
+Dodatne zahteve so naravne, problem nastane, ko jih opraviš brez dogovora.
+
+1. obseg zapiši v ponudbo
+2. vsako novo zahtevo primerjaj z njim in jo ovrednoti, preden začneš
+3. stranki ponudi izbiro: dodatek za ceno, zamenjavo za drug del ali prestavitev v naslednjo fazo
+
+Tako ostaneš prijazen in plačan. Oznaci kolega, ki to potrebuje 👇
+
+#optisejv #freelancer #samostojnipodjetnik #stranke #sp
+```
+
+**Nadomestno besedilo (alt):** Carousel o dodatnih zahtevah strank in treh možnostih, ki jih ponudiš.
+
+---
+
+## <a id="04-kulturni-praznik"></a>ponedeljek 8. 2. ob 19:00 · Slika · OPTISEJV
+
+Steber: Znamka · serija »Praznik« · vezano na datum · `po-dnevih/2027-02-08-ponedeljek/objava/`: `01.jpg`
+
+**Strani:**
+
+1. 📷 Prešernov spomenik v Ljubljani · Vse naše aplikacije govorijo slovensko. · Lep slovenski kulturni praznik.
+
+**Opis** (v `opis.txt`):
+
+```text
+Lep slovenski kulturni praznik 📖
+
+Vse naše aplikacije, vodniki in članki so v slovenščini. Ne kot prevod, ampak napisani za slovenske poklice, z izrazi, ki jih uporabljate vsak dan.
+
+Katero slovensko besedo bi rad videl namesto angleške v aplikacijah, ki jih uporabljaš? 👇
+
+#optisejv #prešernovdan #kulturnipraznik #slovenščina #ljubljana
+```
+
+**Nadomestno besedilo (alt):** Prešernov spomenik v Ljubljani in voščilo za slovenski kulturni praznik.
+
+---
+
+## <a id="k5-stirje-stavki"></a>torek 9. 2. ob 19:00 · Reel · MIDVA
+
+Steber: Kratki video · serija »60 sekund« · `po-dnevih/2027-02-09-torek/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 13 s):
+
+1. 1.9 s · Shrani si za *naslednji prepir* · 4 stavki, da se partner počuti slišanega
+2. 2.1 s · »Slišim, da …« · Pokaže, da si poslušal.
+3. 2.1 s · »Ali sem prav razumel?« · Da možnost popravka.
+4. 2.1 s · »Razumem, da si se počutil …« · Prizna občutek.
+5. 2.1 s · »Kaj bi ti zdaj pomagalo?« · Odpre pot k rešitvi.
+6. 2.8 s · Pošlji *partnerju* 💬 · Svoje povej šele, ko partner reče »ja, to je to«. · midva.optisejv.si
+
+**Zvok:** Mehka, topla glasba. Video je brez zvoka, glasbo izbereš ob objavi.
+
+**Opis** (v `opis.txt`):
+
+```text
+Shrani si za naslednji prepir 💬
+
+1. »Slišim, da …«
+2. »Ali sem prav razumel?«
+3. »Razumem, da si se počutil …«
+4. »Kaj bi ti zdaj pomagalo?«
+
+Razumeti ne pomeni strinjati se. Svoje povej šele, ko partner reče »ja, to je to«.
+
+Pošlji osebi, s katero bi to rad preizkusil 👇
+
+To ni terapija. Če si v stiski, pokliči 116 123.
+
+#optisejv #par #odnosi #komunikacija #valentinovo
+```
+
+**Nadomestno besedilo (alt):** Kratek video s štirimi stavki za poslušanje partnerja.
+
+---
+
+## <a id="05-midva-premor"></a>sreda 10. 2. ob 19:00 · Reel · MIDVA
+
+Steber: Nasvet · serija »Nasvet« · `po-dnevih/2027-02-10-sreda/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 16 s):
+
+1. 2.8 s · Prepir uhaja iz rok? · Premor, ki deluje
+2. 2.6 s · Napovej ga · 1 · Ko eden ne more več poslušati.
+3. 2.6 s · Povej razlog in čas · 2 · »Potrebujem 30 minut, potem nadaljujeva.«
+4. 2.6 s · Umiri se · 3 · Ne pripravljaj argumentov.
+5. 2.6 s · Vrni se ob dogovorjenem času · 4 · Tudi če samo dogovorita nov čas.
+6. 3 s · Brezplačni časovnik premora · Povezava v profilu
+
+**Zvok:** Nežna klavirska glasba. Video je brez zvoka, glasbo izbereš ob objavi.
+
+**Opis** (v `opis.txt`):
+
+```text
+Premor v prepiru ni beg. Je dogovor ⏸️
+
+Vzemi ga, ko eden od vaju ne more več poslušati, ker so čustva previsoka. Napovej ga z razlogom in časom vrnitve: »potrebujem 30 minut, potem nadaljujeva«.
+
+Med premorom se umiri, ne pripravljaj argumentov. In se vrni ob dogovorjenem času.
+
+Shrani za težke dni 🤍
+
+#optisejv #odnosi #par #komunikacija #valentinovo
+```
+
+**Nadomestno besedilo (alt):** Reel s štirimi koraki za premor v prepiru.
+
+---
+
+## <a id="06-ritem-valentinovo"></a>petek 12. 2. ob 19:00 · Carousel · RITEM
+
+Steber: Nasvet · serija »Praznik« · vezano na datum · `po-dnevih/2027-02-12-petek/objava/`: `01.jpg` … `05.jpg`
+
+**Strani:**
+
+1. 📷 Par skupaj kuha · Za pare · Letos za valentinovo: en dogovor, ki res drži
+2. Dogovor zdrži, ko je · konkreten · ima pogostost · ima merilo »deluje, ko« · ga potrdita oba
+3. Primer · »Vsak četrtek kuhava skupaj.« · Deluje, ko: vsaj trikrat na mesec.
+4. Kdo opominja? · Koledar, ne partner. · Enkrat na mesec skupaj odločita: ohraniva, spremeniva ali opustiva.
+5. Brezplačni generator dogovora · Povezava v profilu
+
+**Opis** (v `opis.txt`):
+
+```text
+Rože ovenijo, dober dogovor ostane 💐
+
+Dogovor v paru zdrži, ko je konkreten, ima pogostost, merilo »deluje, ko« in ga potrdita oba.
+
+Primer: »Vsak četrtek kuhava skupaj. Deluje, ko je to vsaj trikrat na mesec.«
+
+Opominja koledar, ne partner. Enkrat na mesec skupaj odločita, ali ga ohranita, spremenita ali opustita.
+
+Kaj bi bil vajin dogovor? 👇
+
+#optisejv #valentinovo #par #odnosi #ljubezen
+```
+
+**Nadomestno besedilo (alt):** Par skupaj kuha; štiri lastnosti dogovora, ki zdrži.
+
+---
+
+## <a id="p-midva"></a>nedelja 14. 2. ob 19:00 · Reel · MIDVA
+
+Steber: Predstavitev aplikacije · serija »Praznik« · vezano na datum · `po-dnevih/2027-02-14-nedelja/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Predstavitveni video** iz `videi/midva/` (11 s, z glasbo), izris: `node scripts/predstavitve.mjs midva`.
+
+**Opis** (v `opis.txt`):
+
+```text
+Vesel valentinov 💛
+
+Najlepše darilo je pogovor, po katerem se oba počutita slišana. Midva je vajin skupni prostor za dogodke, ki vaju zbodejo, in dogovore, ki jih rešujeta skupaj.
+
+Za par brezplačno. Povezava v profilu 👆
+
+#optisejv #valentinovo #par #odnosi
+```
+
+**Nadomestno besedilo (alt):** Video s posnetki zaslonov aplikacije Midva ob valentinovem.
+
+---
+
+## <a id="07-satje-zapis-pregleda"></a>ponedeljek 15. 2. ob 19:00 · Carousel · SATJE
+
+Steber: Nasvet · serija »Nasvet« · `po-dnevih/2027-02-15-ponedeljek/objava/`: `01.jpg` … `05.jpg`
+
+**Strani:**
+
+1. Čebelarji · Prvi pomladni pregled se bliža · Pripravi zapis zdaj
+2. 7 polj za vsak pregled · datum · moč družine · matica ali sveža zalega · zaloga hrane · mirnost · znaki rojenja ali bolezni · kaj si naredil
+3. Zakaj vedno ista polja · Primerjaš preglede in družine. · Pravočasno odločiš o rojenju, krmljenju in zdravljenju.
+4. V Satju · Zapis ob panju, tudi brez papirja.
+5. Preizkusi Satje · satje.optisejv.si
+
+**Opis** (v `opis.txt`):
+
+```text
+Prvi pomladni pregled bo hitro tu 🐝
+
+Pripravi si zapis z vedno istimi polji: datum, moč družine, matica ali sveža zalega, zaloga hrane, mirnost, znaki rojenja ali bolezni ter kaj si naredil.
+
+Enak zapis omogoči primerjavo med pregledi in družinami ter pravočasne odločitve. Satje ga ima pripravljenega za vsak panj.
+
+#optisejv #čebelarstvo #čebelar #čebele #pomlad
+```
+
+**Nadomestno besedilo (alt):** Carousel s sedmimi polji zapisa pregleda panja.
+
+---
+
+## <a id="08-zidar-dnevnik"></a>sreda 17. 2. ob 19:00 · Carousel · ZIDAR
+
+Steber: Nasvet · serija »Nasvet« · `po-dnevih/2027-02-17-sreda/objava/`: `01.jpg` … `05.jpg`
+
+**Strani:**
+
+1. 📷 Vodja gradbišča s tablico ob novogradnji · Gradbinci · Kaj mora biti v dnevnem zapisu gradbenega dnevnika?
+2. Vsak dan · datum in vreme · delovna sila po poklicih · stroji · opravljena dela po postavkah s količinami · ovire in zastoji · navodila nadzornika · fotografije
+3. Pravilo · Zapis naredi isti dan, na gradbišču. · Nadzornik ga potrdi ali vrne s pripombo.
+4. V Zidarju · Dnevnik, postavke in situacije na enem mestu.
+5. Preizkusi Zidar · zidar.optisejv.si
+
+**Opis** (v `opis.txt`):
+
+```text
+Gradbeni dnevnik, ki ga pišeš v petek za cel teden, ne pomaga nikomur 🏗️
+
+Dnevni zapis ima: datum, vreme, delovno silo po poklicih, stroje, opravljena dela po postavkah s količinami, ovire in zastoje, navodila nadzornika in fotografije.
+
+Zapiši ga isti dan, na gradbišču. Nadzornik ga potrdi ali vrne s pripombo.
+
+#optisejv #gradbeništvo #gradbenidnevnik #gradbinci #gradbišče
+```
+
+**Nadomestno besedilo (alt):** Vodja gradbišča s tablico in kaj vsebuje dnevni zapis gradbenega dnevnika.
+
+---
+
+## <a id="p-studio"></a>četrtek 18. 2. ob 19:00 · Reel · STUDIO
+
+Steber: Predstavitev aplikacije · serija »Orodje tedna« · `po-dnevih/2027-02-18-četrtek/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Predstavitveni video** iz `videi/studio/` (13 s, z glasbo), izris: `node scripts/predstavitve.mjs studio`.
+
+**Opis** (v `opis.txt`):
+
+```text
+Urnik, rezervacije in paketi na enem mestu 🧘
+
+Zjutraj vidiš današnje vadbe in zasedenost, stranke same rezervirajo na telefonu in vidijo, do kdaj lahko brezplačno odpovejo.
+
+Preizkusi brez prijave. Povezava v profilu 👆
+
+#optisejv #pilatesstudio #jogastudio #rezervacije
+```
+
+**Nadomestno besedilo (alt):** Video s posnetki zaslonov aplikacije Studio: pregled, urnik in rezervacije na telefonu.
+
+---
+
+## <a id="09-velika-planina-demo"></a>petek 19. 2. ob 19:00 · Carousel · OPTISEJV
+
+Steber: Znamka · serija »Iz Slovenije« · `po-dnevih/2027-02-19-petek/objava/`: `01.jpg` … `03.jpg`
+
+**Strani:**
+
+1. 📷 Pastirske koče na Veliki planini · OptiSejv · Preizkusi, preden se odločiš · Vsaka aplikacija ima demo brez prijave.
+2. Kako deluje demo · Odpreš ga brez e-pošte in gesla. · Podatki so izmišljeni. · Klikaš, kolikor želiš.
+3. Izberi aplikacijo in klikni »Odpri demo« · portal.optisejv.si
+
+**Opis** (v `opis.txt`):
+
+```text
+Nič registracije, nič kartice, nič e-pošte 🏔️
+
+Vsaka aplikacija OptiSejv ima demo z izmišljenimi podatki. Odpreš ga, klikaš in vidiš, ali je za tvoj poklic.
+
+portal.optisejv.si → izberi aplikacijo → Odpri demo.
+
+#optisejv #velikaplanina #slovenija #ifeelslovenia #demo
+```
+
+**Nadomestno besedilo (alt):** Pastirske koče na Veliki planini in besedilo o demu brez prijave.
+
+---
+
+## <a id="10-studio-veljavnost-paketa"></a>ponedeljek 22. 2. ob 19:00 · Reel · STUDIO
+
+Steber: Nasvet · serija »Nasvet« · `po-dnevih/2027-02-22-ponedeljek/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 16 s):
+
+1. 3 s · Bo stranka paket porabila pravočasno? · Primer: karta za 10 obiskov, 12 tednov
+2. 2.6 s · Porabljeni obiski · 4 · Po 5 tednih.
+3. 2.6 s · Ostane obiskov · 6 · Ostane še 7 tednov.
+4. 2.6 s · Obiskov na teden · 0,86 · Da porabi paket. Realno.
+5. 2.6 s · Kdaj ukrepati
+6. 3 s · Brezplačni kalkulator veljavnosti paketa · Povezava v profilu
+
+**Zvok:** Lahkotna glasba z utripom. Video je brez zvoka, glasbo izbereš ob objavi.
+
+**Opis** (v `opis.txt`):
+
+```text
+Stranka ima kartico za 10 obiskov, veljavno 12 tednov. Po 5 tednih je porabila 4 obiske 🤔
+
+Ostane ji 6 obiskov in 7 tednov, torej 0,86 obiska na teden. Realno.
+
+Če bi morala priti več kot trikrat na teden, ji predlagaj podaljšanje, preden paket poteče. Stranka bo hvaležna, ti pa je ne izgubiš.
+
+Kalkulator veljavnosti paketa je brezplačen (povezava v profilu).
+
+#optisejv #pilatesslovenija #jogaslovenija #paketi #vodenjestudia
+```
+
+**Nadomestno besedilo (alt):** Reel z izračunom, ali bo stranka porabila paket obiskov pred iztekom.
+
+---
+
+## <a id="k6-dopust-za-dva"></a>torek 23. 2. ob 19:00 · Reel · RITEM
+
+Steber: Kratki video · serija »60 sekund« · `po-dnevih/2027-02-23-torek/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 12 s):
+
+1. 1.9 s · Dopust za dva brez dolga: *46 € na teden*
+2. 2.3 s · Skupni cilj · 2.400 € · Teden na morju za dva.
+3. 2.3 s · Že prihranjeno · 600 € · Ostane 1.800 €.
+4. 2.3 s · V 9 mesecih · 200 € / mesec · 100 € na osebo.
+5. 2.8 s · Shrani si in *vpišita svoj cilj* · Povezava v profilu
+
+**Zvok:** Vesela poletna glasba. Video je brez zvoka, glasbo izbereš ob objavi.
+
+**Opis** (v `opis.txt`):
+
+```text
+Dopust za dva brez dolga 🏖️
+
+Cilj 2.400 €, prihranjeno 600 €, rok 9 mesecev:
+→ 200 € na mesec skupaj
+→ 100 € na osebo
+→ približno 46 € na teden
+
+Nastavita trajni nalog na dan plače in enkrat na mesec preverita, kje sta.
+
+🔖 Shrani in označi osebo, s katero greš na dopust 👇
+
+Kalkulator varčevalnega cilja: portal.optisejv.si/ritem/orodja/kalkulator-varcevalnega-cilja
+
+#optisejv #par #varčevanje #dopust #financevparu
+```
+
+**Nadomestno besedilo (alt):** Kratek video z izračunom varčevanja za dopust v paru.
+
+---
+
+## <a id="11-torta-cena"></a>sreda 24. 2. ob 19:00 · Carousel · ARHITEKT TORTE
+
+Steber: Predstavitev aplikacije · serija »Orodje tedna« · `po-dnevih/2027-02-24-sreda/objava/`: `01.jpg` … `05.jpg`
+
+**Strani:**
+
+1. 📷 Slaščičarka pri izdelavi torte · Arhitekt torte · Koliko te res stane ena torta? · Od recepta do cene brez ročnega računanja.
+2. Brez Excela · Torta iz plasti se sama preračuna za izbrani pekač. · Cena in food cost sta vidna, ko sestavljaš torto.
+3. Surovine · S cenami na enem mestu. · Uvoziš jih lahko tudi iz Excela.
+4. Za koga · Slaščičarne. · Domače peke po naročilu. · Peke z več recepti.
+5. Preizkusi Arhitekta torte · torta.optisejv.si
+
+**Opis** (v `opis.txt`):
+
+```text
+Torta za 12 oseb v drugem pekaču. Koliko moke, koliko masla in koliko jo zaračunati? 🎂
+
+Arhitekt torte sestavi torto iz plasti in jo sam preračuna za izbrani pekač. Cena in food cost sta vidna, ko torto sestavljaš, surovine s cenami pa so na enem mestu, tudi uvožene iz Excela.
+
+Za slaščičarne in domače peke po naročilu. Povezava v profilu.
+
+#optisejv #torte #slaščičarna #peka #torteponaročilu
+```
+
+**Nadomestno besedilo (alt):** Slaščičarka okrašuje torto; predstavitev aplikacije Arhitekt torte.
+
+---
+
+## <a id="12-kako-izberemo"></a>petek 26. 2. ob 19:00 · Carousel · OPTISEJV
+
+Steber: Zgodbe · serija »Iz Slovenije« · `po-dnevih/2027-02-26-petek/objava/`: `01.jpg` … `05.jpg`
+
+**Strani:**
+
+1. Za zaodrjem · Kako izberemo, katero aplikacijo izdelamo naslednjo?
+2. Poklic z veliko administracije · 1 · In brez orodja v slovenščini.
+3. Prvi uporabniki · 2 · Orodje gradimo skupaj z ljudmi iz poklica.
+4. Resnično delo · 3 · Preizkusimo ga na pravem delu, ne v predstavitvi.
+5. Kateri poklic naj bo naslednji? · Napiši v komentar
+
+**Opis** (v `opis.txt`):
+
+```text
+Kako nastane nova aplikacija OptiSejv? 🛠️
+
+Izberemo poklic, ki ima veliko administracije in nima orodja v slovenščini. Orodje gradimo skupaj s prvimi uporabniki iz tega poklica in ga preizkusimo na resničnem delu.
+
+Tvoj poklic potrebuje svoje orodje? Napiši ga v komentar. Najbolj zanimive predloge preverimo z vami 👇
+
+#optisejv #zazaodrjem #startup #slovenskopodjetje #razvoj
+```
+
+**Nadomestno besedilo (alt):** Carousel o tem, kako OptiSejv izbere poklic za novo aplikacijo.
