@@ -32,6 +32,74 @@
       "alt": "Pastirske koče na Veliki planini in voščilo za praznik dela."
     },
     {
+      "id": "bf33-zidar",
+      "datum": "2027-05-02",
+      "ura": "20:30",
+      "aplikacija": "zidar",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "carousel",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Lestvica",
+          "naslov": "Najdražje napake na *prenovi*",
+          "podnaslov": "Od majhnih do bolečih"
+        },
+        {
+          "tip": "korak",
+          "stevilka": "5",
+          "naslov": "Ni zaščite tal",
+          "besedilo": "Nov parket z madeži barve.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "4",
+          "naslov": "Ni popisa",
+          "besedilo": "Spor o tem, kaj je bilo v ceni.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Ni rezerve v roku",
+          "besedilo": "Selitev pade v vodo.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Ni fotografij inštalacij",
+          "besedilo": "Vrtanje v cev.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Ni pisne pogodbe",
+          "besedilo": "Vse našteto skupaj.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani, preden *začneš*",
+          "besedilo": "Pošlji nekomu, ki prenavlja.",
+          "cta": "zidar.optisejv.si"
+        }
+      ],
+      "opis": "Najdražje napake na prenovi 👀\n\nOd majhnih do bolečih.\n\n5. Ni zaščite tal: Nov parket z madeži barve.\n\n4. Ni popisa: Spor o tem, kaj je bilo v ceni.\n\n3. Ni rezerve v roku: Selitev pade v vodo.\n\n2. Ni fotografij inštalacij: Vrtanje v cev.\n\n1. Ni pisne pogodbe: Vse našteto skupaj.\n\n🔖 Shrani si, da ne iščeš znova. Pošlji nekomu, ki prenavlja.\n\nNaslednja objava: ponedeljek – Katere stranke se ti res splačajo?\n\nzidar.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#prenova",
+        "#napake",
+        "#gradnja",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Najdražje napake na prenovi. Od majhnih do bolečih."
+    },
+    {
       "id": "02-freelancer-stranke",
       "datum": "2027-05-03",
       "ura": "07:30",
@@ -223,6 +291,60 @@
       "alt": "Reel z izračunom ploščic in lepila za kopalnico."
     },
     {
+      "id": "bf34-freelancer",
+      "datum": "2027-05-06",
+      "ura": "20:30",
+      "aplikacija": "freelancer",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Brez filtra",
+          "naslov": "Če ne veš, *koliko delaš*, ne veš, koliko zaslužiš",
+          "podnaslov": "Merjenje ur ni nadzor",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Kaj izveš",
+          "tocke": [
+            "koliko te res stane projekt",
+            "katera stranka se ne splača",
+            "kje izgubljaš čas"
+          ],
+          "trajanje": 3.4
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Kdo meri?",
+          "odgovor": "Tisti, ki hoče dvigniti ceno.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Ure so *podatek*",
+          "besedilo": "Pošlji nekomu, ki »ne rabi časovnika«.",
+          "cta": "freelancer.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "zvok": "Hiter, ritmičen zvok.",
+      "opis": "Če ne veš, koliko delaš, ne veš, koliko zaslužiš 👀\n\nMerjenje ur ni nadzor.\n\nKaj izveš:\n• koliko te res stane projekt\n• katera stranka se ne splača\n• kje izgubljaš čas\n\nKdo meri? Tisti, ki hoče dvigniti ceno.\n\n🔖 Shrani si za pozneje. Pošlji nekomu, ki »ne rabi časovnika«.\n\nNaslednja objava: petek – Zapri prenosnik, odpri okno\n\nfreelancer.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#freelancer",
+        "#ure",
+        "#produktivnost",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Če ne veš, koliko delaš, ne veš, koliko zaslužiš. Merjenje ur ni nadzor."
+    },
+    {
       "id": "04-pohorje-maj",
       "datum": "2027-05-07",
       "ura": "18:00",
@@ -249,6 +371,74 @@
         "#samostojni"
       ],
       "alt": "Gozd na Pohorju in sporočilo za petek popoldne."
+    },
+    {
+      "id": "bf35-freelancer",
+      "datum": "2027-05-08",
+      "ura": "20:30",
+      "aplikacija": "freelancer",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "carousel",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Lestvica",
+          "naslov": "Kako freelancerji *izgubijo denar*",
+          "podnaslov": "Od majhnega do velikega"
+        },
+        {
+          "tip": "korak",
+          "stevilka": "5",
+          "naslov": "Brez avansa",
+          "besedilo": "Projekt odpade po mesecu dela.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "4",
+          "naslov": "Ne štejejo ur",
+          "besedilo": "Projekt je trajal dvakrat dlje.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Neskončni popravki",
+          "besedilo": "Brez meje v ponudbi.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Ne opominjajo",
+          "besedilo": "Račun čaka pol leta.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Prenizka cena",
+          "besedilo": "Vsak mesec znova.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani in *popravi eno*",
+          "besedilo": "Pošlji freelancerju, ki vedno »nima denarja«.",
+          "cta": "freelancer.optisejv.si"
+        }
+      ],
+      "opis": "Kako freelancerji izgubijo denar 👀\n\nOd majhnega do velikega.\n\n5. Brez avansa: Projekt odpade po mesecu dela.\n\n4. Ne štejejo ur: Projekt je trajal dvakrat dlje.\n\n3. Neskončni popravki: Brez meje v ponudbi.\n\n2. Ne opominjajo: Račun čaka pol leta.\n\n1. Prenizka cena: Vsak mesec znova.\n\n🔖 Shrani si, da ne iščeš znova. Pošlji freelancerju, ki vedno »nima denarja«.\n\nNaslednja objava: nedelja – Telefon za večerjo: da ali ne?\n\nfreelancer.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#freelancer",
+        "#denar",
+        "#sp",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Kako freelancerji izgubijo denar. Od majhnega do velikega."
     },
     {
       "id": "v15-zasloni",
@@ -439,6 +629,60 @@
       "alt": "Kratek video z govorom o tem, kako odgovoriti na dodatne zahteve stranke."
     },
     {
+      "id": "bf36-satje",
+      "datum": "2027-05-12",
+      "ura": "20:30",
+      "aplikacija": "satje",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Brez filtra",
+          "naslov": "Če ne tehtaš panja, *ugibaš*",
+          "podnaslov": "Teža pove vse",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Kaj pove teža",
+          "tocke": [
+            "kdaj je paša",
+            "kdaj zmanjka hrane",
+            "kdaj je čas za točenje"
+          ],
+          "trajanje": 3.4
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Kako pogosto?",
+          "odgovor": "Enkrat na teden je dovolj.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Zapiši težo, *ne ugibaj*",
+          "besedilo": "Pošlji čebelarju z več panji.",
+          "cta": "satje.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "zvok": "Hiter, ritmičen zvok.",
+      "opis": "Če ne tehtaš panja, ugibaš 👀\n\nTeža pove vse.\n\nKaj pove teža:\n• kdaj je paša\n• kdaj zmanjka hrane\n• kdaj je čas za točenje\n\nKako pogosto? Enkrat na teden je dovolj.\n\n🔖 Shrani si za pozneje. Pošlji čebelarju z več panji.\n\nNaslednja objava: četrtek – Vzemi premor, ne pobegni\n\nsatje.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#čebelarstvo",
+        "#tehtnica",
+        "#panj",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Če ne tehtaš panja, ugibaš. Teža pove vse."
+    },
+    {
       "id": "06-midva-premor",
       "datum": "2027-05-13",
       "ura": "12:00",
@@ -505,6 +749,74 @@
         "#prepir"
       ],
       "alt": "Reel o premoru v prepiru in časovniku premora."
+    },
+    {
+      "id": "bf37-satje",
+      "datum": "2027-05-14",
+      "ura": "20:30",
+      "aplikacija": "satje",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "carousel",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Lestvica",
+          "naslov": "Najpogostejše napake *začetnika*",
+          "podnaslov": "Vsi smo jih naredili"
+        },
+        {
+          "tip": "korak",
+          "stevilka": "5",
+          "naslov": "Preveč pregledov",
+          "besedilo": "Čebele potrebujejo mir.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "4",
+          "naslov": "Brez zapiskov",
+          "besedilo": "Ne spomniš se, kateri panj je kaj.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Pozno zatiranje varoje",
+          "besedilo": "Družina ne preživi zime.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Premalo prostora maja",
+          "besedilo": "Roj odleti.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Pobrana vsa hrana",
+          "besedilo": "Lačna zima.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani, *preden začneš*",
+          "besedilo": "Označi začetnika.",
+          "cta": "satje.optisejv.si"
+        }
+      ],
+      "opis": "Najpogostejše napake začetnika 👀\n\nVsi smo jih naredili.\n\n5. Preveč pregledov: Čebele potrebujejo mir.\n\n4. Brez zapiskov: Ne spomniš se, kateri panj je kaj.\n\n3. Pozno zatiranje varoje: Družina ne preživi zime.\n\n2. Premalo prostora maja: Roj odleti.\n\n1. Pobrana vsa hrana: Lačna zima.\n\n🔖 Shrani si, da ne iščeš znova. Označi začetnika.\n\nNaslednja objava: sobota – Kdo pri vas opominja?\n\nsatje.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#čebelarstvo",
+        "#začetnik",
+        "#čebele",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Najpogostejše napake začetnika. Vsi smo jih naredili."
     },
     {
       "id": "07-dan-druzin",
@@ -577,6 +889,60 @@
         "#par"
       ],
       "alt": "Reel z govorom o opominjanju v družini in treh korakih iz te vloge."
+    },
+    {
+      "id": "bf38-satje",
+      "datum": "2027-05-16",
+      "ura": "20:30",
+      "aplikacija": "satje",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "POV",
+          "naslov": "Maj, roj na *sosedovi češnji*",
+          "podnaslov": "Ob osmih zjutraj",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Kaj imaš pripravljeno",
+          "tocke": [
+            "prazen panj ali rojnico",
+            "lestev in krtačo",
+            "telefon soseda"
+          ],
+          "trajanje": 3.4
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Kaj pomaga naslednjič?",
+          "odgovor": "Pregled matičnikov vsak teden v maju.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Roj je *opozorilo*",
+          "besedilo": "Pošlji čebelarju pred majem.",
+          "cta": "satje.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "zvok": "Hiter, ritmičen zvok.",
+      "opis": "Maj, roj na sosedovi češnji 👀\n\nOb osmih zjutraj.\n\nKaj imaš pripravljeno:\n• prazen panj ali rojnico\n• lestev in krtačo\n• telefon soseda\n\nKaj pomaga naslednjič? Pregled matičnikov vsak teden v maju.\n\n🔖 Shrani si za pozneje. Pošlji čebelarju pred majem.\n\nNaslednja objava: ponedeljek – Pralnica brez sporov\n\nsatje.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#roj",
+        "#čebele",
+        "#čebelarstvo",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Maj, roj na sosedovi češnji. Ob osmih zjutraj."
     },
     {
       "id": "08-cimer-pralnica",
@@ -692,6 +1058,74 @@
       "alt": "Kratek video o karenci po zdravljenju čebel."
     },
     {
+      "id": "bf39-satje",
+      "datum": "2027-05-19",
+      "ura": "20:30",
+      "aplikacija": "satje",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "carousel",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Shrani si",
+          "naslov": "Cena medu: *ne podcenjuj se*",
+          "podnaslov": "Kaj mora pokriti"
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Kozarci in etikete",
+          "besedilo": "Strošek na kozarec.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Zdravila in satnice",
+          "besedilo": "Na panj na leto.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Prevoz na pašo",
+          "besedilo": "Gorivo in čas.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "4",
+          "naslov": "Tvoje ure",
+          "besedilo": "Tudi te so strošek.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "5",
+          "naslov": "Rezerva",
+          "besedilo": "Za slabo leto.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani in *preračunaj*",
+          "besedilo": "Pošlji čebelarju, ki prodaja prepoceni.",
+          "cta": "satje.optisejv.si"
+        }
+      ],
+      "opis": "Cena medu: ne podcenjuj se 👀\n\nKaj mora pokriti.\n\n1. Kozarci in etikete: Strošek na kozarec.\n\n2. Zdravila in satnice: Na panj na leto.\n\n3. Prevoz na pašo: Gorivo in čas.\n\n4. Tvoje ure: Tudi te so strošek.\n\n5. Rezerva: Za slabo leto.\n\n🔖 Shrani si, da ne iščeš znova. Pošlji čebelarju, ki prodaja prepoceni.\n\nNaslednja objava: četrtek – Svetovni dan čebel\n\nsatje.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#med",
+        "#cena",
+        "#čebelarstvo",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Cena medu: ne podcenjuj se. Kaj mora pokriti."
+    },
+    {
       "id": "09-dan-cebel",
       "datum": "2027-05-20",
       "ura": "09:00",
@@ -780,6 +1214,60 @@
         "#aplikacije"
       ],
       "alt": "Vinogradi v Brdih in sporočilo o aplikacijah za posamezne poklice."
+    },
+    {
+      "id": "bf40-satje",
+      "datum": "2027-05-22",
+      "ura": "20:30",
+      "aplikacija": "satje",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Nepopularno mnenje",
+          "naslov": "Panjske končnice niso *samo okras*",
+          "podnaslov": "So naša zgodba",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Kaj povedo",
+          "tocke": [
+            "humor naših prednikov",
+            "vsakdanje življenje",
+            "kako pomembne so bile čebele"
+          ],
+          "trajanje": 3.4
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Kaj z njimi danes?",
+          "odgovor": "Pokaži jih kupcem. Zgodba prodaja.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Dediščina, ki *prodaja*",
+          "besedilo": "Pošlji nekomu, ki ima čebelnjak.",
+          "cta": "satje.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "zvok": "Hiter, ritmičen zvok.",
+      "opis": "Panjske končnice niso samo okras 👀\n\nSo naša zgodba.\n\nKaj povedo:\n• humor naših prednikov\n• vsakdanje življenje\n• kako pomembne so bile čebele\n\nKaj z njimi danes? Pokaži jih kupcem. Zgodba prodaja.\n\n🔖 Shrani si za pozneje. Pošlji nekomu, ki ima čebelnjak.\n\nNaslednja objava: nedelja – Inštruktor zboli zjutraj. Kaj zdaj?\n\nsatje.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#panjskekončnice",
+        "#dediščina",
+        "#slovenija",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Panjske končnice niso samo okras. So naša zgodba."
     },
     {
       "id": "v16-nadomescanje",
@@ -1032,6 +1520,60 @@
       "alt": "Reel s primerjavo treh modelov plačila inštruktorja."
     },
     {
+      "id": "bf41-zidar",
+      "datum": "2027-05-27",
+      "ura": "20:30",
+      "aplikacija": "zidar",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Nepopularno mnenje",
+          "naslov": "Avans ni *nezaupanje*",
+          "podnaslov": "Avans je red",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Kaj pokrije avans",
+          "tocke": [
+            "material",
+            "rezervacijo termina",
+            "prvi teden dela"
+          ],
+          "trajanje": 3.4
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Kdo se ga boji?",
+          "odgovor": "Tisti, ki ne namerava plačati.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Avans *zaščiti* oba",
+          "besedilo": "Pošlji kolegu, ki dela brez avansa.",
+          "cta": "zidar.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "zvok": "Hiter, ritmičen zvok.",
+      "opis": "Avans ni nezaupanje 👀\n\nAvans je red.\n\nKaj pokrije avans:\n• material\n• rezervacijo termina\n• prvi teden dela\n\nKdo se ga boji? Tisti, ki ne namerava plačati.\n\n🔖 Shrani si za pozneje. Pošlji kolegu, ki dela brez avansa.\n\nNaslednja objava: petek – Več kot 150 člankov za tvoj poklic\n\nzidar.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#avans",
+        "#sp",
+        "#gradbeništvo",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Avans ni nezaupanje. Avans je red."
+    },
+    {
       "id": "13-ljubljana-maj",
       "datum": "2027-05-28",
       "ura": "18:00",
@@ -1058,6 +1600,64 @@
         "#znanje"
       ],
       "alt": "Ljubljanski grad in sporočilo o brezplačnih člankih na portalu."
+    },
+    {
+      "id": "bf42-zidar",
+      "datum": "2027-05-29",
+      "ura": "20:30",
+      "aplikacija": "zidar",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "carousel",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Šablona",
+          "naslov": "Opomin za *neplačan račun*",
+          "podnaslov": "Vljudno, a jasno"
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Prvi opomin",
+          "tocke": [
+            "»Račun št. … z rokom … še ni poravnan.«",
+            "»Prosim za plačilo do …«"
+          ],
+          "trajanje": 3.0
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Drugi opomin",
+          "tocke": [
+            "»Ker plačila nismo prejeli, obračunamo zamudne obresti.«"
+          ],
+          "trajanje": 3.0
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Zadnji",
+          "tocke": [
+            "»Če plačila ne prejmemo do …, zadevo predamo izterjavi.«"
+          ],
+          "trajanje": 3.0
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani šablono *za vsak primer*",
+          "besedilo": "Pošlji nekomu, ki čaka na denar.",
+          "cta": "zidar.optisejv.si"
+        }
+      ],
+      "opis": "Opomin za neplačan račun 👀\n\nVljudno, a jasno.\n\nPrvi opomin:\n• »Račun št. … z rokom … še ni poravnan.«\n• »Prosim za plačilo do …«\n\nDrugi opomin:\n• »Ker plačila nismo prejeli, obračunamo zamudne obresti.«\n\nZadnji:\n• »Če plačila ne prejmemo do …, zadevo predamo izterjavi.«\n\n🔖 Shrani si, da ne iščeš znova. Pošlji nekomu, ki čaka na denar.\n\nNaslednja objava: nedelja – Zakaj stres iz službe pristane na partnerju?\n\nzidar.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#opomin",
+        "#izterjava",
+        "#sp",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Opomin za neplačan račun. Vljudno, a jasno."
     },
     {
       "id": "v17-stres",

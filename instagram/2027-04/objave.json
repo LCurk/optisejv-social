@@ -74,6 +74,66 @@
       "fiksno": true
     },
     {
+      "id": "bf26-zidar",
+      "datum": "2027-04-02",
+      "ura": "20:30",
+      "aplikacija": "zidar",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "carousel",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Šablona",
+          "naslov": "Sporočilo za *dodatna dela*",
+          "podnaslov": "Kopiraj in pošlji"
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Pred začetkom",
+          "tocke": [
+            "»Pri delu smo naleteli na …«",
+            "»Predlagam rešitev: …«"
+          ],
+          "trajanje": 3.0
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Cena in rok",
+          "tocke": [
+            "»Dodatno delo stane … € brez DDV«",
+            "»Rok se podaljša za … dni«"
+          ],
+          "trajanje": 3.0
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Potrditev",
+          "tocke": [
+            "»Prosim za pisno potrditev do …«",
+            "»Brez potrditve dela ne izvedemo.«"
+          ],
+          "trajanje": 3.0
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani šablono *za naslednjič*",
+          "besedilo": "Pošlji podizvajalcu.",
+          "cta": "zidar.optisejv.si"
+        }
+      ],
+      "opis": "Sporočilo za dodatna dela 👀\n\nKopiraj in pošlji.\n\nPred začetkom:\n• »Pri delu smo naleteli na …«\n• »Predlagam rešitev: …«\n\nCena in rok:\n• »Dodatno delo stane … € brez DDV«\n• »Rok se podaljša za … dni«\n\nPotrditev:\n• »Prosim za pisno potrditev do …«\n• »Brez potrditve dela ne izvedemo.«\n\n🔖 Shrani si, da ne iščeš znova. Pošlji podizvajalcu.\n\nNaslednja objava: sobota – Kaj vprašati stranko v prvih 30 minutah?\n\nzidar.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#gradbeništvo",
+        "#aneks",
+        "#dodatnadela",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Sporočilo za dodatna dela. Kopiraj in pošlji."
+    },
+    {
       "id": "v12-prvi-pogovor",
       "datum": "2027-04-03",
       "ura": "11:00",
@@ -138,6 +198,62 @@
         "#ponudba"
       ],
       "alt": "Kratek video z govorom o štirih vprašanjih za prvi pogovor s stranko."
+    },
+    {
+      "id": "bf27-zidar",
+      "datum": "2027-04-04",
+      "ura": "20:30",
+      "aplikacija": "zidar",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Mit ali resnica",
+          "naslov": "»Saj se dogovorimo *ustno*«",
+          "podnaslov": "Najdražji stavek na gradbišču",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Ustni dogovor velja?",
+          "odgovor": "Velja, a ga ne dokažeš.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Kaj pomaga?",
+          "odgovor": "Fotografija, datum in kratek zapis po vsakem dogovoru.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Koliko časa vzame?",
+          "odgovor": "Dve minuti na dan.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Dnevnik te *reši* spora",
+          "besedilo": "Pošlji nekomu, ki vse »zmeni« po telefonu.",
+          "cta": "zidar.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "zvok": "Hiter, ritmičen zvok.",
+      "opis": "»Saj se dogovorimo ustno« 👀\n\nNajdražji stavek na gradbišču.\n\nUstni dogovor velja? Velja, a ga ne dokažeš.\n\nKaj pomaga? Fotografija, datum in kratek zapis po vsakem dogovoru.\n\nKoliko časa vzame? Dve minuti na dan.\n\n🔖 Shrani si za pozneje. Pošlji nekomu, ki vse »zmeni« po telefonu.\n\nNaslednja objava: ponedeljek – Do kdaj je odpoved vadbe brezplačna?\n\nzidar.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#gradbenidnevnik",
+        "#gradnja",
+        "#obrtnik",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "»Saj se dogovorimo ustno«. Najdražji stavek na gradbišču."
     },
     {
       "id": "03-studio-odpoved",
@@ -416,6 +532,74 @@
       "serija": "Orodje tedna"
     },
     {
+      "id": "bf28-zidar",
+      "datum": "2027-04-10",
+      "ura": "20:30",
+      "aplikacija": "zidar",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "carousel",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Shrani si",
+          "naslov": "Fotografiraj to, *preden zapreš*",
+          "podnaslov": "Seznam za vsako gradbišče"
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Napeljave v steni",
+          "besedilo": "Elektrika, voda, odtoki z metrom ob strani.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Hidroizolacija",
+          "besedilo": "Pred ploščicami, vsi koti.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Armatura",
+          "besedilo": "Pred betoniranjem.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "4",
+          "naslov": "Obstoječe stanje",
+          "besedilo": "Razpoke in poškodbe ob prihodu.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "5",
+          "naslov": "Dobavnice",
+          "besedilo": "Material, ki je res prišel.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani za *naslednje gradbišče*",
+          "besedilo": "Pošlji ekipi.",
+          "cta": "zidar.optisejv.si"
+        }
+      ],
+      "opis": "Fotografiraj to, preden zapreš 👀\n\nSeznam za vsako gradbišče.\n\n1. Napeljave v steni: Elektrika, voda, odtoki z metrom ob strani.\n\n2. Hidroizolacija: Pred ploščicami, vsi koti.\n\n3. Armatura: Pred betoniranjem.\n\n4. Obstoječe stanje: Razpoke in poškodbe ob prihodu.\n\n5. Dobavnice: Material, ki je res prišel.\n\n🔖 Shrani si, da ne iščeš znova. Pošlji ekipi.\n\nNaslednja objava: nedelja – Kdo je zadnji uporabljal učilnico?\n\nzidar.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#gradbišče",
+        "#fotografije",
+        "#gradnja",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Fotografiraj to, preden zapreš. Seznam za vsako gradbišče."
+    },
+    {
       "id": "v13-skupni-prostori",
       "datum": "2027-04-11",
       "ura": "18:00",
@@ -679,6 +863,60 @@
       "serija": "Nasvet"
     },
     {
+      "id": "bf29-zidar",
+      "datum": "2027-04-15",
+      "ura": "20:30",
+      "aplikacija": "zidar",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Brez filtra",
+          "naslov": "Obrtnik, ki *ne odgovori*, izgubi posel",
+          "podnaslov": "Ne zaradi cene",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Kaj stranke res ocenjujejo",
+          "tocke": [
+            "odzivnost",
+            "jasno ponudbo",
+            "dogovorjen rok"
+          ],
+          "trajanje": 3.4
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "In cena?",
+          "odgovor": "Šele četrta.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Hiter odgovor je *reklama*",
+          "besedilo": "Pošlji obrtniku, ki ne vrača klicev.",
+          "cta": "zidar.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "zvok": "Hiter, ritmičen zvok.",
+      "opis": "Obrtnik, ki ne odgovori, izgubi posel 👀\n\nNe zaradi cene.\n\nKaj stranke res ocenjujejo:\n• odzivnost\n• jasno ponudbo\n• dogovorjen rok\n\nIn cena? Šele četrta.\n\n🔖 Shrani si za pozneje. Pošlji obrtniku, ki ne vrača klicev.\n\nNaslednja objava: petek – Izračunaš v brskalniku\n\nzidar.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#obrtnik",
+        "#stranke",
+        "#gradnja",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Obrtnik, ki ne odgovori, izgubi posel. Ne zaradi cene."
+    },
+    {
       "id": "07-savica-brskalnik",
       "datum": "2027-04-16",
       "ura": "18:00",
@@ -705,6 +943,74 @@
       ],
       "alt": "Slap Savica nad Bohinjem in sporočilo, da orodja računajo v brskalniku.",
       "serija": "Iz Slovenije"
+    },
+    {
+      "id": "bf30-zidar",
+      "datum": "2027-04-17",
+      "ura": "20:30",
+      "aplikacija": "zidar",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "carousel",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Shrani si",
+          "naslov": "Primopredaja *brez prepira*",
+          "podnaslov": "Seznam za zadnji dan"
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Skupni ogled",
+          "besedilo": "Investitor in izvajalec, ista ura.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Zapisnik napak",
+          "besedilo": "Vsaka napaka s fotografijo in rokom.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Podpis",
+          "besedilo": "Brez podpisa ni primopredaje.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "4",
+          "naslov": "Garancija",
+          "besedilo": "Kdaj začne teči in za kaj.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "5",
+          "naslov": "Končni račun",
+          "besedilo": "Šele po podpisu.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani pred *koncem del*",
+          "besedilo": "Pošlji investitorju.",
+          "cta": "zidar.optisejv.si"
+        }
+      ],
+      "opis": "Primopredaja brez prepira 👀\n\nSeznam za zadnji dan.\n\n1. Skupni ogled: Investitor in izvajalec, ista ura.\n\n2. Zapisnik napak: Vsaka napaka s fotografijo in rokom.\n\n3. Podpis: Brez podpisa ni primopredaje.\n\n4. Garancija: Kdaj začne teči in za kaj.\n\n5. Končni račun: Šele po podpisu.\n\n🔖 Shrani si, da ne iščeš znova. Pošlji investitorju.\n\nNaslednja objava: nedelja – Kdaj se zadržek sprosti?\n\nzidar.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#primopredaja",
+        "#gradnja",
+        "#prenova",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Primopredaja brez prepira. Seznam za zadnji dan."
     },
     {
       "id": "v14-primopredaja",
@@ -1049,6 +1355,60 @@
       "serija": "Nasvet"
     },
     {
+      "id": "bf31-midva",
+      "datum": "2027-04-25",
+      "ura": "20:30",
+      "aplikacija": "midva",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Nepopularno mnenje",
+          "naslov": "Ni vsak prepir *slab*",
+          "podnaslov": "Tišina je hujša",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Kdaj je prepir dober",
+          "tocke": [
+            "ko oba povesta, kaj čutita",
+            "ko se končata z dogovorom",
+            "ko ne žalita"
+          ],
+          "trajanje": 3.4
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Kaj je nevarno?",
+          "odgovor": "Ko se nehata prepirati, ker vama je vseeno.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Prepir je *priložnost*",
+          "besedilo": "Pošlji nekomu, ki se izogiba konfliktom.",
+          "cta": "midva.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "zvok": "Hiter, ritmičen zvok.",
+      "opis": "Ni vsak prepir slab 👀\n\nTišina je hujša.\n\nKdaj je prepir dober:\n• ko oba povesta, kaj čutita\n• ko se končata z dogovorom\n• ko ne žalita\n\nKaj je nevarno? Ko se nehata prepirati, ker vama je vseeno.\n\n🔖 Shrani si za pozneje. Pošlji nekomu, ki se izogiba konfliktom.\n\nNaslednja objava: ponedeljek – Primopredaja brez klicev čez leto dni\n\nmidva.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#par",
+        "#odnosi",
+        "#ljubezen",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Ni vsak prepir slab. Tišina je hujša."
+    },
+    {
       "id": "13-zidar-primopredaja",
       "datum": "2027-04-26",
       "ura": "07:30",
@@ -1206,6 +1566,60 @@
       ],
       "alt": "Reel z izračunom zasedenosti urnika studia.",
       "serija": "Orodje tedna"
+    },
+    {
+      "id": "bf32-zidar",
+      "datum": "2027-04-29",
+      "ura": "20:30",
+      "aplikacija": "zidar",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "POV",
+          "naslov": "»Še to steno bi *prestavili*«",
+          "podnaslov": "Teden pred koncem",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Kaj naredi profesionalec",
+          "tocke": [
+            "ustavi delo na tem delu",
+            "pripravi aneks s ceno in rokom",
+            "nadaljuje po podpisu"
+          ],
+          "trajanje": 3.4
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Kaj naredi amater?",
+          "odgovor": "Prestavi steno in čaka plačilo.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Vsaka sprememba ima *ceno*",
+          "besedilo": "Označi nekoga, ki rad prestavlja stene.",
+          "cta": "zidar.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "zvok": "Hiter, ritmičen zvok.",
+      "opis": "»Še to steno bi prestavili« 👀\n\nTeden pred koncem.\n\nKaj naredi profesionalec:\n• ustavi delo na tem delu\n• pripravi aneks s ceno in rokom\n• nadaljuje po podpisu\n\nKaj naredi amater? Prestavi steno in čaka plačilo.\n\n🔖 Shrani si za pozneje. Označi nekoga, ki rad prestavlja stene.\n\nNaslednja objava: petek – Lep prvomajski oddih\n\nzidar.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#prenova",
+        "#aneks",
+        "#gradnja",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "»Še to steno bi prestavili«. Teden pred koncem."
     },
     {
       "id": "14-prvi-maj",

@@ -186,6 +186,60 @@
       "serija": "Nasvet"
     },
     {
+      "id": "bf10-studio",
+      "datum": "2027-02-04",
+      "ura": "20:30",
+      "aplikacija": "studio",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Nepopularno mnenje",
+          "naslov": "Brezplačna prva vadba *ne prinese strank*",
+          "podnaslov": "Prinese radovedneže",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Kaj deluje bolje",
+          "tocke": [
+            "poskusni paket po nižji ceni",
+            "jasna pot do rednega paketa",
+            "osebni klic po prvi vadbi"
+          ],
+          "trajanje": 3.4
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Zakaj?",
+          "odgovor": "Kdor plača, pride znova.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Brezplačno *ni vabilo*",
+          "besedilo": "Pošlji lastnici studia.",
+          "cta": "studio.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "zvok": "Hiter, ritmičen zvok.",
+      "opis": "Brezplačna prva vadba ne prinese strank 👀\n\nPrinese radovedneže.\n\nKaj deluje bolje:\n• poskusni paket po nižji ceni\n• jasna pot do rednega paketa\n• osebni klic po prvi vadbi\n\nZakaj? Kdor plača, pride znova.\n\n🔖 Shrani si za pozneje. Pošlji lastnici studia.\n\nNaslednja objava: petek – »Samo še to malenkost …«\n\nstudio.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#studio",
+        "#pilates",
+        "#joga",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Brezplačna prva vadba ne prinese strank. Prinese radovedneže."
+    },
+    {
       "id": "03-freelancer-dodatne-zahteve",
       "datum": "2027-02-05",
       "ura": "07:30",
@@ -244,6 +298,74 @@
       ],
       "alt": "Carousel o dodatnih zahtevah strank in treh možnostih, ki jih ponudiš.",
       "serija": "Nasvet"
+    },
+    {
+      "id": "bf11-studio",
+      "datum": "2027-02-06",
+      "ura": "20:30",
+      "aplikacija": "studio",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "carousel",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Shrani si",
+          "naslov": "Rdeče zastavice *studia*",
+          "podnaslov": "Ki odženejo stranke"
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Rezervacija po telefonu",
+          "besedilo": "Ob 22h ne dobi nikogar.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Ni čakalne vrste",
+          "besedilo": "Prosta mesta ostanejo prazna.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Ni pravil odpovedi",
+          "besedilo": "Prazni termini.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "4",
+          "naslov": "Brez opomnikov",
+          "besedilo": "Pozabljene vadbe.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "5",
+          "naslov": "Plačilo samo z gotovino",
+          "besedilo": "Leto 2027 je.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani in *preveri svoj studio*",
+          "besedilo": "Pošlji inštruktorici.",
+          "cta": "studio.optisejv.si"
+        }
+      ],
+      "opis": "Rdeče zastavice studia 👀\n\nKi odženejo stranke.\n\n1. Rezervacija po telefonu: Ob 22h ne dobi nikogar.\n\n2. Ni čakalne vrste: Prosta mesta ostanejo prazna.\n\n3. Ni pravil odpovedi: Prazni termini.\n\n4. Brez opomnikov: Pozabljene vadbe.\n\n5. Plačilo samo z gotovino: Leto 2027 je.\n\n🔖 Shrani si, da ne iščeš znova. Pošlji inštruktorici.\n\nNaslednja objava: nedelja – Kdaj fotografija vzdrži spor?\n\nstudio.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#studio",
+        "#vodenjestudia",
+        "#pilates",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Rdeče zastavice studia. Ki odženejo stranke."
     },
     {
       "id": "v06-fotografije-gradbisce",
@@ -462,6 +584,60 @@
       "serija": "Nasvet"
     },
     {
+      "id": "bf12-midva",
+      "datum": "2027-02-11",
+      "ura": "20:30",
+      "aplikacija": "midva",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "POV",
+          "naslov": "»Nič mi ni.« *Nekaj mu je.*",
+          "podnaslov": "Vsi poznamo",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Kaj pomaga",
+          "tocke": [
+            "»Vidim, da si slabe volje.«",
+            "»Ko boš pripravljen, sem tu.«",
+            "brez pritiska"
+          ],
+          "trajanje": 3.4
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Kaj ne pomaga?",
+          "odgovor": "»Kaj ti je spet?«",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Prostor, *ne zasliševanje*",
+          "besedilo": "Pošlji partnerju.",
+          "cta": "midva.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "zvok": "Hiter, ritmičen zvok.",
+      "opis": "»Nič mi ni.« Nekaj mu je. 👀\n\nVsi poznamo.\n\nKaj pomaga:\n• »Vidim, da si slabe volje.«\n• »Ko boš pripravljen, sem tu.«\n• brez pritiska\n\nKaj ne pomaga? »Kaj ti je spet?«\n\n🔖 Shrani si za pozneje. Pošlji partnerju.\n\nNaslednja objava: petek – Letos za valentinovo: en dogovor, ki res drži\n\nmidva.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#par",
+        "#odnosi",
+        "#komunikacija",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "»Nič mi ni.« Nekaj mu je.. Vsi poznamo."
+    },
+    {
       "id": "06-ritem-valentinovo",
       "datum": "2027-02-12",
       "ura": "18:00",
@@ -519,6 +695,60 @@
       "alt": "Par skupaj kuha; štiri lastnosti dogovora, ki zdrži.",
       "serija": "Praznik",
       "fiksno": true
+    },
+    {
+      "id": "bf13-ritem",
+      "datum": "2027-02-13",
+      "ura": "20:30",
+      "aplikacija": "ritem",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Nepopularno mnenje",
+          "naslov": "Prepir ni zaradi *posode*",
+          "podnaslov": "Je zaradi občutka",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Za kaj gre v resnici",
+          "tocke": [
+            "»Sam nosim vse«",
+            "»Ne vidiš, kaj delam«",
+            "»Nisem slišan«"
+          ],
+          "trajanje": 3.4
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Kaj pomaga?",
+          "odgovor": "Pogovor o občutku, ne o krožnikih.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Posoda je *samo povod*",
+          "besedilo": "Pošlji nekomu po prepiru.",
+          "cta": "ritem.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "zvok": "Hiter, ritmičen zvok.",
+      "opis": "Prepir ni zaradi posode 👀\n\nJe zaradi občutka.\n\nZa kaj gre v resnici:\n• »Sam nosim vse«\n• »Ne vidiš, kaj delam«\n• »Nisem slišan«\n\nKaj pomaga? Pogovor o občutku, ne o krožnikih.\n\n🔖 Shrani si za pozneje. Pošlji nekomu po prepiru.\n\nNaslednja objava: nedelja – Midva za valentinovo\n\nritem.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#par",
+        "#odnosi",
+        "#prepir",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Prepir ni zaradi posode. Je zaradi občutka."
     },
     {
       "id": "p-midva",
@@ -598,6 +828,60 @@
       ],
       "alt": "Carousel s sedmimi polji zapisa pregleda panja.",
       "serija": "Nasvet"
+    },
+    {
+      "id": "bf14-satje",
+      "datum": "2027-02-16",
+      "ura": "20:30",
+      "aplikacija": "satje",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Nepopularno mnenje",
+          "naslov": "Med iz trgovine ni *tvoja konkurenca*",
+          "podnaslov": "Tvoja zgodba je",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Kaj kupec plača pri tebi",
+          "tocke": [
+            "poreklo, ki ga vidi",
+            "čebelarja, ki ga pozna",
+            "okus svoje okolice"
+          ],
+          "trajanje": 3.4
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Kaj torej prodajaš?",
+          "odgovor": "Zaupanje v kozarcu.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Povej, *od kod* je med",
+          "besedilo": "Pošlji čebelarju, ki se boji nizkih cen.",
+          "cta": "satje.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "zvok": "Hiter, ritmičen zvok.",
+      "opis": "Med iz trgovine ni tvoja konkurenca 👀\n\nTvoja zgodba je.\n\nKaj kupec plača pri tebi:\n• poreklo, ki ga vidi\n• čebelarja, ki ga pozna\n• okus svoje okolice\n\nKaj torej prodajaš? Zaupanje v kozarcu.\n\n🔖 Shrani si za pozneje. Pošlji čebelarju, ki se boji nizkih cen.\n\nNaslednja objava: sreda – Kaj mora biti v dnevnem zapisu gradbenega dnevnika?\n\nsatje.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#čebelarstvo",
+        "#med",
+        "#slovenskimed",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Med iz trgovine ni tvoja konkurenca. Tvoja zgodba je."
     },
     {
       "id": "08-zidar-dnevnik",
@@ -719,6 +1003,74 @@
       ],
       "alt": "Pastirske koče na Veliki planini in besedilo o demu brez prijave.",
       "serija": "Iz Slovenije"
+    },
+    {
+      "id": "bf15-satje",
+      "datum": "2027-02-20",
+      "ura": "20:30",
+      "aplikacija": "satje",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "carousel",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Shrani si",
+          "naslov": "Rdeče zastavice *v panju*",
+          "podnaslov": "Kdaj ukrepati takoj"
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Ni zalege",
+          "besedilo": "Matica morda manjka.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Raztresena zalega",
+          "besedilo": "Preveri bolezni.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Mrtve čebele pred panjem",
+          "besedilo": "Več kot običajno.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "4",
+          "naslov": "Ropanje",
+          "besedilo": "Zoži žrelo.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "5",
+          "naslov": "Malo hrane",
+          "besedilo": "Preveri težo panja.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani *za pregled*",
+          "besedilo": "Pošlji začetniku.",
+          "cta": "satje.optisejv.si"
+        }
+      ],
+      "opis": "Rdeče zastavice v panju 👀\n\nKdaj ukrepati takoj.\n\n1. Ni zalege: Matica morda manjka.\n\n2. Raztresena zalega: Preveri bolezni.\n\n3. Mrtve čebele pred panjem: Več kot običajno.\n\n4. Ropanje: Zoži žrelo.\n\n5. Malo hrane: Preveri težo panja.\n\n🔖 Shrani si, da ne iščeš znova. Pošlji začetniku.\n\nNaslednja objava: nedelja – Zakaj sestanek sveta doma traja dve uri?\n\nsatje.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#čebelarstvo",
+        "#čebele",
+        "#panj",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Rdeče zastavice v panju. Kdaj ukrepati takoj."
     },
     {
       "id": "v07-sestanek-sveta",
@@ -974,6 +1326,63 @@
       "serija": "Orodje tedna"
     },
     {
+      "id": "bf16-ritem",
+      "datum": "2027-02-25",
+      "ura": "20:30",
+      "aplikacija": "ritem",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "carousel",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Test",
+          "naslov": "Kdo v vašem paru *…*",
+          "podnaslov": "Igra za dva"
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "… opazi, da zmanjka toaletnega papirja?",
+          "odgovor": "Ti ali partner?",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "… ve, kdaj je roditeljski sestanek?",
+          "odgovor": "Ti ali partner?",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "… kupi darilo za tašče?",
+          "odgovor": "Ti ali partner?",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "… plača položnice?",
+          "odgovor": "Ti ali partner?",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani in *igrajta zvečer*",
+          "besedilo": "Označi partnerja in preštej.",
+          "cta": "ritem.optisejv.si"
+        }
+      ],
+      "opis": "Kdo v vašem paru … 👀\n\nIgra za dva.\n\n… opazi, da zmanjka toaletnega papirja? Ti ali partner?\n\n… ve, kdaj je roditeljski sestanek? Ti ali partner?\n\n… kupi darilo za tašče? Ti ali partner?\n\n… plača položnice? Ti ali partner?\n\n🔖 Shrani si, da ne iščeš znova. Označi partnerja in preštej.\n\nNaslednja objava: petek – Kako izberemo, katero aplikacijo izdelamo naslednjo?\n\nritem.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#par",
+        "#igra",
+        "#odnosi",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Kdo v vašem paru …. Igra za dva."
+    },
+    {
       "id": "12-kako-izberemo",
       "datum": "2027-02-26",
       "ura": "18:00",
@@ -1021,6 +1430,74 @@
       ],
       "alt": "Carousel o tem, kako OptiSejv izbere poklic za novo aplikacijo.",
       "serija": "Iz Slovenije"
+    },
+    {
+      "id": "bf17-midva",
+      "datum": "2027-02-27",
+      "ura": "20:30",
+      "aplikacija": "midva",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "carousel",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Shrani si",
+          "naslov": "Stavki, ki *rešijo prepir*",
+          "podnaslov": "Shrani za vroče trenutke"
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "»Prav imaš glede …«",
+          "besedilo": "Tudi če le deloma.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "»Kaj potrebuješ od mene?«",
+          "besedilo": "Ne ugibaj.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "»Odmor 20 minut?«",
+          "besedilo": "Potem nadaljujta.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "4",
+          "naslov": "»Razumem, da te je prizadelo.«",
+          "besedilo": "Brez »ampak«.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "5",
+          "naslov": "»Midva proti problemu.«",
+          "besedilo": "Ne drug proti drugemu.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani *pred prepirom*",
+          "besedilo": "Označi partnerja.",
+          "cta": "midva.optisejv.si"
+        }
+      ],
+      "opis": "Stavki, ki rešijo prepir 👀\n\nShrani za vroče trenutke.\n\n1. »Prav imaš glede …«: Tudi če le deloma.\n\n2. »Kaj potrebuješ od mene?«: Ne ugibaj.\n\n3. »Odmor 20 minut?«: Potem nadaljujta.\n\n4. »Razumem, da te je prizadelo.«: Brez »ampak«.\n\n5. »Midva proti problemu.«: Ne drug proti drugemu.\n\n🔖 Shrani si, da ne iščeš znova. Označi partnerja.\n\nNaslednja objava: nedelja – Skupen račun ali ločen?\n\nmidva.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#par",
+        "#prepir",
+        "#odnosi",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Stavki, ki rešijo prepir. Shrani za vroče trenutke."
     },
     {
       "id": "v08-skupne-finance",

@@ -3,6 +3,74 @@
   "profil": "@optisejv",
   "objave": [
     {
+      "id": "bf67-freelancer",
+      "datum": "2027-08-01",
+      "ura": "20:30",
+      "aplikacija": "freelancer",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "carousel",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Shrani si",
+          "naslov": "Poletje brez stresa *za freelancerje*",
+          "podnaslov": "Pred dopustom"
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Napovej odsotnost",
+          "besedilo": "Mesec prej, vsem strankam.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Izstavi račune",
+          "besedilo": "Pred odhodom.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Samodejni odgovor",
+          "besedilo": "Z datumom vrnitve.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "4",
+          "naslov": "Nujni kontakt",
+          "besedilo": "Ali pa jasno: ni ga.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "5",
+          "naslov": "Prvi dan nazaj",
+          "besedilo": "Brez sestankov.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani *pred dopustom*",
+          "besedilo": "Pošlji freelancerju, ki gre na morje.",
+          "cta": "freelancer.optisejv.si"
+        }
+      ],
+      "opis": "Poletje brez stresa za freelancerje 👀\n\nPred dopustom.\n\n1. Napovej odsotnost: Mesec prej, vsem strankam.\n\n2. Izstavi račune: Pred odhodom.\n\n3. Samodejni odgovor: Z datumom vrnitve.\n\n4. Nujni kontakt: Ali pa jasno: ni ga.\n\n5. Prvi dan nazaj: Brez sestankov.\n\n🔖 Shrani si, da ne iščeš znova. Pošlji freelancerju, ki gre na morje.\n\nNaslednja objava: ponedeljek – Zazimitev se začne zdaj\n\nfreelancer.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#freelancer",
+        "#dopust",
+        "#poletje",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Poletje brez stresa za freelancerje. Pred dopustom."
+    },
+    {
       "id": "01-zazimitev",
       "datum": "2027-08-02",
       "ura": "07:30",
@@ -132,6 +200,60 @@
       "alt": "Kratek video z govorom o izračunu sladkorja za zimsko krmljenje."
     },
     {
+      "id": "bf68-satje",
+      "datum": "2027-08-04",
+      "ura": "20:30",
+      "aplikacija": "satje",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "POV",
+          "naslov": "Točiš med, *kuhinja je lepljiva*",
+          "podnaslov": "Do stropa",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Kaj pomaga",
+          "tocke": [
+            "točenje v enem prostoru",
+            "folija na tleh",
+            "topla voda in krpa pri roki"
+          ],
+          "trajanje": 3.4
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Najboljši nasvet?",
+          "odgovor": "Točiš z nekom. Dva sta hitrejša kot eden.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Lepljivo, a *vredno*",
+          "besedilo": "Označi pomočnika pri točenju.",
+          "cta": "satje.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "zvok": "Hiter, ritmičen zvok.",
+      "opis": "Točiš med, kuhinja je lepljiva 👀\n\nDo stropa.\n\nKaj pomaga:\n• točenje v enem prostoru\n• folija na tleh\n• topla voda in krpa pri roki\n\nNajboljši nasvet? Točiš z nekom. Dva sta hitrejša kot eden.\n\n🔖 Shrani si za pozneje. Označi pomočnika pri točenju.\n\nNaslednja objava: četrtek – Koliko medu še imaš?\n\nsatje.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#točenje",
+        "#med",
+        "#čebelar",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Točiš med, kuhinja je lepljiva. Do stropa."
+    },
+    {
       "id": "03-zaloga-medu",
       "datum": "2027-08-05",
       "ura": "12:00",
@@ -205,6 +327,63 @@
       "alt": "Reel o vodenju zaloge medu po serijah."
     },
     {
+      "id": "bf69-satje",
+      "datum": "2027-08-06",
+      "ura": "20:30",
+      "aplikacija": "satje",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "carousel",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Test",
+          "naslov": "Si že *pravi čebelar*?",
+          "podnaslov": "Če prepoznaš tri, si"
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Avto diši po vosku?",
+          "odgovor": "Seveda.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Med deliš za vsak rojstni dan?",
+          "odgovor": "Že leta.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Vreme spremljaš zaradi paše?",
+          "odgovor": "Bolj kot zaradi dopusta.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Imaš pik, ki ga ne opaziš več?",
+          "odgovor": "Dva.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani in *pošlji čebelarju*",
+          "besedilo": "Označi čebelarja v svojem življenju.",
+          "cta": "satje.optisejv.si"
+        }
+      ],
+      "opis": "Si že pravi čebelar? 👀\n\nČe prepoznaš tri, si.\n\nAvto diši po vosku? Seveda.\n\nMed deliš za vsak rojstni dan? Že leta.\n\nVreme spremljaš zaradi paše? Bolj kot zaradi dopusta.\n\nImaš pik, ki ga ne opaziš več? Dva.\n\n🔖 Shrani si, da ne iščeš znova. Označi čebelarja v svojem življenju.\n\nNaslednja objava: sobota – Letošnji med\n\nsatje.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#čebelar",
+        "#humor",
+        "#čebelarstvo",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Si že pravi čebelar?. Če prepoznaš tri, si."
+    },
+    {
       "id": "04-med-avgust",
       "datum": "2027-08-07",
       "ura": "18:00",
@@ -231,6 +410,60 @@
         "#vikend"
       ],
       "alt": "Kozarci medu."
+    },
+    {
+      "id": "bf70-satje",
+      "datum": "2027-08-08",
+      "ura": "20:30",
+      "aplikacija": "satje",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Nepopularno mnenje",
+          "naslov": "Avgust je *najpomembnejši mesec*",
+          "podnaslov": "Ne maj",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Zakaj avgust",
+          "tocke": [
+            "zatiranje varoje po točenju",
+            "zimske čebele se rodijo zdaj",
+            "zaloga hrane za zimo"
+          ],
+          "trajanje": 3.4
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Kaj zamudiš, če čakaš?",
+          "odgovor": "Zimo.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Zima se začne *avgusta*",
+          "besedilo": "Pošlji čebelarju na dopustu.",
+          "cta": "satje.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "zvok": "Hiter, ritmičen zvok.",
+      "opis": "Avgust je najpomembnejši mesec 👀\n\nNe maj.\n\nZakaj avgust:\n• zatiranje varoje po točenju\n• zimske čebele se rodijo zdaj\n• zaloga hrane za zimo\n\nKaj zamudiš, če čakaš? Zimo.\n\n🔖 Shrani si za pozneje. Pošlji čebelarju na dopustu.\n\nNaslednja objava: ponedeljek – Študenti na izmenjavi: tri stvari\n\nsatje.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#varoja",
+        "#čebelarstvo",
+        "#avgust",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Avgust je najpomembnejši mesec. Ne maj."
     },
     {
       "id": "05-izmenjava",
@@ -364,6 +597,60 @@
       "alt": "Kratek video z govorom o izračunu cene enega pranja."
     },
     {
+      "id": "bf71-cimer",
+      "datum": "2027-08-11",
+      "ura": "20:30",
+      "aplikacija": "cimer",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Nepopularno mnenje",
+          "naslov": "Večja soba *plača več*",
+          "podnaslov": "Pošteno je",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Kako deliti",
+          "tocke": [
+            "skupni prostori po glavah",
+            "sobe po kvadraturi",
+            "položnice po glavah"
+          ],
+          "trajanje": 3.4
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Kaj, če se ne strinjajo?",
+          "odgovor": "Naj se zamenjajo za sobo.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Pošteno, *ne enako*",
+          "besedilo": "Pošlji cimru z največjo sobo.",
+          "cta": "cimer.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "zvok": "Hiter, ritmičen zvok.",
+      "opis": "Večja soba plača več 👀\n\nPošteno je.\n\nKako deliti:\n• skupni prostori po glavah\n• sobe po kvadraturi\n• položnice po glavah\n\nKaj, če se ne strinjajo? Naj se zamenjajo za sobo.\n\n🔖 Shrani si za pozneje. Pošlji cimru z največjo sobo.\n\nNaslednja objava: četrtek – Razpored dežurstev v minuti\n\ncimer.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#cimri",
+        "#najemnina",
+        "#stanovanje",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Večja soba plača več. Pošteno je."
+    },
+    {
       "id": "07-razpored-dezurstev",
       "datum": "2027-08-12",
       "ura": "12:00",
@@ -425,6 +712,60 @@
         "#samouprava"
       ],
       "alt": "Reel s predstavitvijo generatorja razporeda dežurstev."
+    },
+    {
+      "id": "bf72-cimer",
+      "datum": "2027-08-13",
+      "ura": "20:30",
+      "aplikacija": "cimer",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "POV",
+          "naslov": "Konec meseca. *Kdo komu dolguje?*",
+          "podnaslov": "Nihče ne ve",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Kaj pomaga",
+          "tocke": [
+            "vsak strošek takoj vpiši",
+            "aplikacija izračuna, kdo komu",
+            "poravnava enkrat na mesec"
+          ],
+          "trajanje": 3.4
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Rezultat?",
+          "odgovor": "Manj sporočil »a si že nakazal«.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Dolgovi *na enem mestu*",
+          "besedilo": "Pošlji v skupino stanovanja.",
+          "cta": "cimer.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "zvok": "Hiter, ritmičen zvok.",
+      "opis": "Konec meseca. Kdo komu dolguje? 👀\n\nNihče ne ve.\n\nKaj pomaga:\n• vsak strošek takoj vpiši\n• aplikacija izračuna, kdo komu\n• poravnava enkrat na mesec\n\nRezultat? Manj sporočil »a si že nakazal«.\n\n🔖 Shrani si za pozneje. Pošlji v skupino stanovanja.\n\nNaslednja objava: sobota – Avgust v mestu\n\ncimer.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#cimri",
+        "#stroški",
+        "#študent",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Konec meseca. Kdo komu dolguje?. Nihče ne ve."
     },
     {
       "id": "08-ljubljana-avgust",
@@ -614,6 +955,74 @@
       "alt": "Kratek video z govorom o točki preloma studia."
     },
     {
+      "id": "bf73-studio",
+      "datum": "2027-08-18",
+      "ura": "20:30",
+      "aplikacija": "studio",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "carousel",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Shrani si",
+          "naslov": "Kako napolniti *jutranje termine*",
+          "podnaslov": "Ki so vedno prazni"
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Krajša vadba",
+          "besedilo": "45 minut pred službo.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Nižja cena",
+          "besedilo": "Za termine pred osmo.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Stalna skupina",
+          "besedilo": "Iste obraze motivira.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "4",
+          "naslov": "Opomnik zvečer",
+          "besedilo": "Dan prej.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "5",
+          "naslov": "Kava po vadbi",
+          "besedilo": "Majhna stvar, velik učinek.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani za *nov urnik*",
+          "besedilo": "Pošlji inštruktorici.",
+          "cta": "studio.optisejv.si"
+        }
+      ],
+      "opis": "Kako napolniti jutranje termine 👀\n\nKi so vedno prazni.\n\n1. Krajša vadba: 45 minut pred službo.\n\n2. Nižja cena: Za termine pred osmo.\n\n3. Stalna skupina: Iste obraze motivira.\n\n4. Opomnik zvečer: Dan prej.\n\n5. Kava po vadbi: Majhna stvar, velik učinek.\n\n🔖 Shrani si, da ne iščeš znova. Pošlji inštruktorici.\n\nNaslednja objava: četrtek – Koliko zaračunati individualno uro?\n\nstudio.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#studio",
+        "#urnik",
+        "#joga",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Kako napolniti jutranje termine. Ki so vedno prazni."
+    },
+    {
       "id": "12-individualna-ura",
       "datum": "2027-08-19",
       "ura": "12:00",
@@ -678,6 +1087,60 @@
       "alt": "Reel z izračunom cene individualne ure v studiu."
     },
     {
+      "id": "bf74-studio",
+      "datum": "2027-08-20",
+      "ura": "20:30",
+      "aplikacija": "studio",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Nepopularno mnenje",
+          "naslov": "Popust *uniči* tvoj paket",
+          "podnaslov": "Dodaj vrednost",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Namesto popusta",
+          "tocke": [
+            "dodatna vadba v paketu",
+            "daljša veljavnost",
+            "vadba za prijatelja"
+          ],
+          "trajanje": 3.4
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Zakaj?",
+          "odgovor": "Cena ostane, stranka dobi več.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Dodaj, *ne odštevaj*",
+          "besedilo": "Pošlji lastnici studia.",
+          "cta": "studio.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "zvok": "Hiter, ritmičen zvok.",
+      "opis": "Popust uniči tvoj paket 👀\n\nDodaj vrednost.\n\nNamesto popusta:\n• dodatna vadba v paketu\n• daljša veljavnost\n• vadba za prijatelja\n\nZakaj? Cena ostane, stranka dobi več.\n\n🔖 Shrani si za pozneje. Pošlji lastnici studia.\n\nNaslednja objava: sobota – Brda pred trgatvijo\n\nstudio.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#studio",
+        "#cena",
+        "#paketi",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Popust uniči tvoj paket. Dodaj vrednost."
+    },
+    {
       "id": "13-brda-avgust",
       "datum": "2027-08-21",
       "ura": "18:00",
@@ -704,6 +1167,63 @@
         "#vinogradi"
       ],
       "alt": "Vinogradi v Brdih."
+    },
+    {
+      "id": "bf75-studio",
+      "datum": "2027-08-22",
+      "ura": "20:30",
+      "aplikacija": "studio",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "carousel",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Test",
+          "naslov": "Ali tvoj studio *raste*?",
+          "podnaslov": "Štiri vprašanja"
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Veš, koliko strank je odšlo ta mesec?",
+          "odgovor": "Če ne, ne rasteš.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Imaš čakalno vrsto?",
+          "odgovor": "Dober znak.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Stranke kupijo drugi paket?",
+          "odgovor": "Najboljši znak.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Veš, kateri termin se ne splača?",
+          "odgovor": "Potem lahko ukrepaš.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani in *preveri številke*",
+          "besedilo": "Pošlji lastniku studia.",
+          "cta": "studio.optisejv.si"
+        }
+      ],
+      "opis": "Ali tvoj studio raste? 👀\n\nŠtiri vprašanja.\n\nVeš, koliko strank je odšlo ta mesec? Če ne, ne rasteš.\n\nImaš čakalno vrsto? Dober znak.\n\nStranke kupijo drugi paket? Najboljši znak.\n\nVeš, kateri termin se ne splača? Potem lahko ukrepaš.\n\n🔖 Shrani si, da ne iščeš znova. Pošlji lastniku studia.\n\nNaslednja objava: ponedeljek – Začasna situacija brez napak\n\nstudio.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#studio",
+        "#rast",
+        "#pilates",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Ali tvoj studio raste?. Štiri vprašanja."
     },
     {
       "id": "14-zacasna-situacija",
@@ -835,6 +1355,74 @@
       "alt": "Kratek video z govorom o izračunu blokov in palet za zid."
     },
     {
+      "id": "bf76-zidar",
+      "datum": "2027-08-25",
+      "ura": "20:30",
+      "aplikacija": "zidar",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "carousel",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Shrani si",
+          "naslov": "Kaj mora imeti *ponudba*",
+          "podnaslov": "Da ne bo spora"
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Popis del",
+          "besedilo": "Kaj je in kaj ni v ceni.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Material",
+          "besedilo": "Kdo ga kupi in kateri.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Rok",
+          "besedilo": "Z rezervo za vreme.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "4",
+          "naslov": "Plačila",
+          "besedilo": "Avans, situacije, končni račun.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "5",
+          "naslov": "Veljavnost",
+          "besedilo": "Do kdaj velja cena.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani za *naslednjo ponudbo*",
+          "besedilo": "Pošlji nekomu, ki piše ponudbe na roko.",
+          "cta": "zidar.optisejv.si"
+        }
+      ],
+      "opis": "Kaj mora imeti ponudba 👀\n\nDa ne bo spora.\n\n1. Popis del: Kaj je in kaj ni v ceni.\n\n2. Material: Kdo ga kupi in kateri.\n\n3. Rok: Z rezervo za vreme.\n\n4. Plačila: Avans, situacije, končni račun.\n\n5. Veljavnost: Do kdaj velja cena.\n\n🔖 Shrani si, da ne iščeš znova. Pošlji nekomu, ki piše ponudbe na roko.\n\nNaslednja objava: četrtek – Situacija podizvajalca v petih korakih\n\nzidar.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#ponudba",
+        "#gradbeništvo",
+        "#sp",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Kaj mora imeti ponudba. Da ne bo spora."
+    },
+    {
       "id": "16-podizvajalec",
       "datum": "2027-08-26",
       "ura": "12:00",
@@ -913,6 +1501,63 @@
       "alt": "Reel s petimi koraki za preverjanje situacije podizvajalca."
     },
     {
+      "id": "bf77-zidar",
+      "datum": "2027-08-27",
+      "ura": "20:30",
+      "aplikacija": "zidar",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Nepopularno mnenje",
+          "naslov": "»Zmenimo se za *keš*« je past",
+          "podnaslov": "Za obe strani",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Kaj izgubi investitor",
+          "tocke": [
+            "garancijo",
+            "dokaz o plačilu",
+            "možnost reklamacije"
+          ],
+          "trajanje": 3.4
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Kaj izgubiš ti",
+          "tocke": [
+            "dokaz o opravljenem delu",
+            "zaščito pri sporu"
+          ],
+          "trajanje": 3.4
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Račun ščiti *oba*",
+          "besedilo": "Pošlji nekomu, ki gradi hišo.",
+          "cta": "zidar.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "zvok": "Hiter, ritmičen zvok.",
+      "opis": "»Zmenimo se za keš« je past 👀\n\nZa obe strani.\n\nKaj izgubi investitor:\n• garancijo\n• dokaz o plačilu\n• možnost reklamacije\n\nKaj izgubiš ti:\n• dokaz o opravljenem delu\n• zaščito pri sporu\n\n🔖 Shrani si za pozneje. Pošlji nekomu, ki gradi hišo.\n\nNaslednja objava: sobota – Zadnji poletni vikend\n\nzidar.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#gradnja",
+        "#račun",
+        "#investitor",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "»Zmenimo se za keš« je past. Za obe strani."
+    },
+    {
       "id": "17-soca-avgust",
       "datum": "2027-08-28",
       "ura": "18:00",
@@ -939,6 +1584,74 @@
         "#vikend"
       ],
       "alt": "Reka Soča konec poletja."
+    },
+    {
+      "id": "bf78-zidar",
+      "datum": "2027-08-29",
+      "ura": "20:30",
+      "aplikacija": "zidar",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "carousel",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Shrani si",
+          "naslov": "Poletje na gradbišču",
+          "podnaslov": "Pet pravil za vročino"
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Začni ob šestih",
+          "besedilo": "Najtežje delo do enajstih.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Beton zalivaj",
+          "besedilo": "Ne pusti ga na soncu.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Senca in voda",
+          "besedilo": "Za vsakega delavca.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "4",
+          "naslov": "Odmor ob vročini",
+          "besedilo": "Pisno v dnevnik.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "5",
+          "naslov": "Material v senco",
+          "besedilo": "Lepila in silikoni ne marajo sonca.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani za *vroče dni*",
+          "besedilo": "Pošlji ekipi.",
+          "cta": "zidar.optisejv.si"
+        }
+      ],
+      "opis": "Poletje na gradbišču 👀\n\nPet pravil za vročino.\n\n1. Začni ob šestih: Najtežje delo do enajstih.\n\n2. Beton zalivaj: Ne pusti ga na soncu.\n\n3. Senca in voda: Za vsakega delavca.\n\n4. Odmor ob vročini: Pisno v dnevnik.\n\n5. Material v senco: Lepila in silikoni ne marajo sonca.\n\n🔖 Shrani si, da ne iščeš znova. Pošlji ekipi.\n\nNaslednja objava: ponedeljek – Pobotanje po prepiru v štirih korakih\n\nzidar.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#gradbišče",
+        "#poletje",
+        "#vročina",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Poletje na gradbišču. Pet pravil za vročino."
     },
     {
       "id": "18-pobotanje",
