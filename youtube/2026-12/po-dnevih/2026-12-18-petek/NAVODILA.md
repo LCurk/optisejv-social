@@ -1,0 +1,26 @@
+# YouTube Shorts · petek 18. 12. ob 17:00
+
+1. YouTube Studio → **Ustvari** → **Naloži videoposnetke** → `tiktok/2026-12/po-dnevih/2026-12-18-petek/objava/reel.mp4`. Pokončen video do 60 s YouTube sam objavi kot Short.
+2. **Naslov:** Kakšna naj bo tvoja urna postavka v 2027? #shorts
+3. **Opis:** spodaj. Povezava v opisu Shorta ni klikljiva, zato v **Povezani videoposnetek** izberi daljši video ali podcast, ko ga imaš.
+4. **Občinstvo:** »Ne, ni za otroke«.
+5. Video je brez zvoka: v urejevalniku Shortov dodaj zvok iz knjižnice YouTube (glasnost nizko).
+6. Objavi ob 17:00.
+
+**Opis:**
+
+```text
+Najpogostejša napaka freelancerjev: postavka po tem, koliko zaračunajo drugi 🙈
+
+Izračunaj jo iz svojih številk:
+1️⃣ letni znesek = (želeni prihodek + stroški) × 12
+2️⃣ zaračunljive ure = tedni dela × ure na teden × delež zaračunljivega časa
+3️⃣ stroškovna cena ure = letni znesek ÷ zaračunljive ure
+4️⃣ postavka = stroškovna cena ÷ (1 − rezerva)
+
+Primer: 2.500 € zase, 900 € stroškov na mesec, 6 tednov dopusta, 30 % nezaračunljivega časa, 15 % rezerve → 37,27 € na uro.
+
+Kalkulator urne postavke je brezplačen, Več: https://freelancer.optisejv.si.
+
+#optisejv #freelancer #samostojnipodjetnik
+```

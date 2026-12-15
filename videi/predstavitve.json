@@ -1,0 +1,99 @@
+{
+  "opomba": "Predstavitveni videi iz zaslonov aplikacij (zasloni). Izris: node scripts/predstavitve.mjs [ime]. Napisi so iz opisov zaslonov v člankih portala.",
+  "videi": [
+    {
+      "ime": "studio",
+      "aplikacija": "studio",
+      "glasba": "svetla",
+      "uvod": ["Studio", "Urnik, rezervacije in paketi vašega studia na enem mestu."],
+      "zasloni": [
+        ["studio-pregled", "Zjutraj vidiš današnje vadbe in zasedenost"],
+        ["studio-urnik", "Tedenski urnik z inštruktorji in prostori"],
+        ["studio-rezervacije", "Stranka sama rezervira in vidi rok za odpoved"]
+      ],
+      "konec": ["Preizkusi brez prijave", "studio.optisejv.si"]
+    },
+    {
+      "ime": "freelancer",
+      "aplikacija": "freelancer",
+      "glasba": "odlocna",
+      "uvod": ["Freelancer", "Manj administracije, boljši pregled nad zaslužkom."],
+      "zasloni": [
+        ["freelancer-zaslon", "Ure, nezaračunano delo in odprti računi na enem zaslonu"],
+        ["freelancer-ukrepanje", "Seznam: kaj zaračunati in kdo zamuja s plačilom"]
+      ],
+      "konec": ["Preizkusi brez prijave", "freelancer.optisejv.si"]
+    },
+    {
+      "ime": "satje",
+      "aplikacija": "satje",
+      "glasba": "mirna",
+      "uvod": ["Satje", "Od panja do kozarca do računa."],
+      "zasloni": [
+        ["satje-zaslon", "Opozorila za zdravljenje in popis na enem mestu"],
+        ["satje-cebelnjaki", "Barva družine pokaže stanje vsakega panja"]
+      ],
+      "konec": ["Preizkusi brez prijave", "satje.optisejv.si"]
+    },
+    {
+      "ime": "zidar",
+      "aplikacija": "zidar",
+      "glasba": "odlocna",
+      "uvod": ["Zidar", "Od gradbišča do situacije brez papirja."],
+      "zasloni": [
+        ["zidar-zaslon", "Dnevnik, postavke s količinami in neobračunana dela"],
+        ["zidar-situacija", "Potrjene količine gredo naravnost v situacijo"]
+      ],
+      "konec": ["Preizkusi brez prijave", "zidar.optisejv.si"]
+    },
+    {
+      "ime": "ritem",
+      "aplikacija": "ritem",
+      "glasba": "svetla",
+      "uvod": ["Ritem", "Vajini dogovori, ki res živijo."],
+      "zasloni": [
+        ["ritem-telefon", "Teden dogovorov in tedenski občutek"],
+        ["ritem-zaslon", "Koliko dogovorov ta teden in kaj je na vrsti"]
+      ],
+      "konec": ["Brezplačno za par", "ritem.optisejv.si"]
+    },
+    {
+      "ime": "midva",
+      "aplikacija": "midva",
+      "glasba": "mirna",
+      "uvod": ["Midva", "Odnos, v katerem se oba počutita slišana."],
+      "zasloni": [
+        ["midva-telefon", "Vajin skupni prostor na telefonu"],
+        ["midva-zaslon", "Dogodki, izzivi in dogovori, ki jih rešujeta skupaj"]
+      ],
+      "konec": ["Brezplačno za par", "midva.optisejv.si"]
+    },
+    {
+      "ime": "cimer",
+      "aplikacija": "cimer",
+      "glasba": "svetla",
+      "uvod": ["Cimer", "Samouprava študentskega doma v eni aplikaciji."],
+      "zasloni": [
+        ["cimer-zaslon", "Dežurstva, pralnica in obvestila doma"],
+        ["cimer-preference", "Stanovalec označi, kdaj lahko dežura"],
+        ["cimer-razpored", "Predstavnik vidi pokritost terminov"]
+      ],
+      "konec": ["Preizkusi brez prijave", "cimer.optisejv.si"]
+    },
+    {
+      "ime": "vse-aplikacije",
+      "aplikacija": "optisejv",
+      "glasba": "odlocna",
+      "uvod": ["OptiSejv", "Majhne aplikacije za en poklic ali eno skupnost. Narejene v Sloveniji."],
+      "zasloni": [
+        ["studio-pregled", "Studio: za vadbene studie", "studio"],
+        ["freelancer-zaslon", "Freelancer: za samostojne", "freelancer"],
+        ["zidar-zaslon", "Zidar: za gradbišče", "zidar"],
+        ["satje-cebelnjaki", "Satje: za čebelarje", "satje"],
+        ["cimer-zaslon", "Cimer: za študentske domove", "cimer"],
+        ["ritem-telefon", "Ritem: za pare", "ritem"]
+      ],
+      "konec": ["Najdi svojo", "portal.optisejv.si"]
+    }
+  ]
+}

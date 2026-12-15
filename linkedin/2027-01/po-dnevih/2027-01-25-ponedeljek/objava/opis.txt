@@ -1,0 +1,12 @@
+E-računi so bliže, kot se zdi 🧾
+
+Od 1. januarja 2028 morajo vsi poslovni subjekti, tudi samostojni podjetniki in normiranci, drugim podjetjem pošiljati in od njih prejemati e-račune.
+
+• e-račun je strukturiran XML (npr. e-SLOG 2.0)
+• PDF ni e-račun
+• pošiljanje po e-pošti ni dovoljeno
+• pri strankah potrošnikih obveznosti ni
+
+Do takrat izberi kanal in uredi podatke strank. Podrobnosti preveri pri FURS ali računovodji.
+
+#optisejv #samostojnipodjetnik #eračun

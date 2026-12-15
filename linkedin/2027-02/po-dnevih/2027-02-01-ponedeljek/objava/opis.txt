@@ -1,0 +1,10 @@
+Pralnica je najpogostejši razlog za spor v študentskem domu 🧺
+
+Deluje s tremi pravili:
+1. vsak stroj ima termine po urah
+2. vsak stanovalec ima dnevno omejitev terminov
+3. prihod potrdiš s kodo QR ob stroju; če ga ne v nekaj minutah, se termin sprosti
+
+Koliko terminov na teden si zasluži vsak? Izračunaj v brezplačnem kalkulatorju kvote pralnice (Povezava v prvem komentarju 👇).
+
+#optisejv #študentskidom #študenti

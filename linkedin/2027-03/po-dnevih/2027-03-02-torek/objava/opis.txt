@@ -1,0 +1,16 @@
+Prodajaš med? Na nalepki mora biti 6 podatkov 🍯
+
+1. ime živila: »med« ali vrsta medu
+2. neto količina
+3. datum najboljše uporabe
+4. oznaka serije
+5. ime in naslov čebelarja
+6. država porekla
+
+Vrsto (kostanjev, lipov …) napišeš le, če med pretežno izvira iz te paše.
+
+🔖 Shrani si pred naslednjim točenjem.
+
+Generator nalepke (brezplačno): portal.optisejv.si/satje/orodja/generator-nalepke-za-med
+
+#optisejv #čebelarstvo #med

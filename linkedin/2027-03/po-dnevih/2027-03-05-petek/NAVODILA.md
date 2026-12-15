@@ -1,0 +1,26 @@
+# LinkedIn · petek 5. 3. ob 08:00
+
+**Nove stranke pridejo iz bližine** · STUDIO · Nasvet
+
+1. LinkedIn → stran OptiSejv → **Začni objavo** → **+** → **Dodaj dokument** → `objava/dokument.pdf`.
+2. **Naslov dokumenta:** Nove stranke pridejo iz bližine
+3. **Besedilo:** kopiraj iz `objava/opis.txt` (spodaj je isto).
+4. Objavi ob 08:00.
+5. **Takoj prvi komentar** s povezavo iz `objava/komentar.txt`: https://studio.optisejv.si
+6. Deli objavo še s svojega osebnega profila z enim stavkom, zakaj je uporabna. Osebni profil doseže več ljudi kot stran podjetja.
+
+**Besedilo:**
+
+```text
+Pomlad je čas, ko ljudje iščejo novo vadbo 🌿
+
+Manjši studio nove stranke najhitreje pridobi lokalno:
+1. urejen Google profil in ocene
+2. priporočila obstoječih strank
+3. preprosta prva vadba
+4. spletna rezervacija, ki deluje tudi zvečer
+
+Oglasi pomagajo šele, ko je pot od ogleda do rezervacije kratka.
+
+#optisejv #jogaslovenija #pilatesslovenija
+```
