@@ -1,0 +1,11 @@
+Koliko škatel ploščic naročiti za kopalnico? 🧱
+
+Primer: 42 m² sten, od tega 3,5 m² odprtin
+→ neto 38,5 m²
+→ z 10 % rezerve za rez in lom 42,35 m²
+→ pri 1,44 m² v škatli: 30 škatel
+→ pri 4 kg lepila na m²: 7 vreč po 25 kg
+
+Brezplačen kalkulator ploščic: portal.optisejv.si/zidar/orodja/kalkulator-ploscic
+
+#optisejv #gradbeništvo #keramika #ploščice #obnova
