@@ -105,6 +105,7 @@ function metricool(mesec, r) {
   (mc[`${r.skupina}/${mesec}`] ??= []).push({ k: r.datum + r.ura, vrstica: MC_STOLPCI.map((k) => mcCelica(v[k])).join(",") });
 }
 // Buffer: samo besedilo in ena slika (brez videov in carouselov). Ena vrstica na objavo in kanal.
+const liIzbor = []; // vzporedno z bf.linkedin: točke za izbor
 function buffer(kanal, besedilo, slika, datum, ura) {
   (bf[kanal] ??= []).push([besedilo, slika ? javno(slika) : "", "", `${datum} ${ura}`]);
 }
@@ -330,6 +331,13 @@ for (const mesec of meseci) {
       },
     });
     // Buffer nima prvega komentarja, zato gre povezava v besedilo; namesto dokumenta ali videa prva slika oz. naslovnica.
+    // Točke za izbor 10 najboljših na mesec v Bufferju (brezplačni paket sprejme 10 objav naenkrat).
+    const tocke =
+      ({ Nasvet: 4, "60 sekund": 3, "Orodje tedna": 2, "Iz Slovenije": 2, Praznik: 1 }[o.serija] ?? 2) +
+      (o.vrsta === "carousel" ? 1 : 0) -
+      (/v \d+ sekundah/.test(bezNaslov(o.naslov ?? (o.strani?.[0] ?? o.prizori[0]).naslov)) ? 3 : 0) +
+      (o.linkedin_prednost ?? 0);
+    liIzbor.push({ datum: o.datum, aplikacija: o.aplikacija, tocke });
     buffer(
       "linkedin",
       `${prevediOpis(o.opis, "Povezava spodaj 👇")}\n\n${url}\n\n${kljucniki}`,
@@ -541,6 +549,23 @@ const bfMapa = path.join(MAR, "razpored/buffer");
   const mesMapa = path.join(bfMapa, "mesecno");
   const vseMapa = path.join(bfMapa, "vse");
   fs.mkdirSync(mesMapa, { recursive: true });
+  // LinkedIn: največ 10 objav na mesec, najprej uporabni nasveti in dokumenti, z raznolikostjo aplikacij.
+  if (bf.linkedin) {
+    const izbrane = new Set();
+    const poMes = {};
+    bf.linkedin.forEach((x, i) => (poMes[x[3].slice(0, 7)] ??= []).push(i));
+    for (const idx of Object.values(poMes)) {
+      const ost = [...idx];
+      const izb = [];
+      while (ost.length && izb.length < 10) {
+        const ocena = (i) => liIzbor[i].tocke - izb.filter((j) => liIzbor[j].aplikacija === liIzbor[i].aplikacija).length;
+        ost.sort((a, b) => ocena(b) - ocena(a) || liIzbor[a].datum.localeCompare(liIzbor[b].datum));
+        izb.push(ost.shift());
+      }
+      izb.forEach((i) => izbrane.add(i));
+    }
+    bf.linkedin = bf.linkedin.filter((_, i) => izbrane.has(i));
+  }
   const po = Object.fromEntries(KANALI.map((k) => [k, [...(bf[k] ?? [])]]));
   for (const f of fs.readdirSync(mesMapa)) {
     const k = KANALI.find((x) => f === `${f.slice(0, 7)}-${x}.csv`);
