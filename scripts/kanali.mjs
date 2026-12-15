@@ -506,6 +506,21 @@ for (const [mesec, vrstice] of Object.entries(mc)) {
   for (const g of MC_SKUPINE) pisi(`${g}.csv`, [...po[g]]);
   const n = pisi("instagram-facebook-tiktok.csv", [...po["instagram-facebook"], ...po.tiktok]);
   pisi("vsa-omrezja.csv", MC_SKUPINE.flatMap((g) => po[g]));
+  // Ena datoteka na mesec za Instagram, Facebook in TikTok skupaj (pod 50 objav, kot priporoča Metricool).
+  const mesMapa = path.join(mcMapa, "mesecno");
+  fs.rmSync(mesMapa, { recursive: true, force: true });
+  fs.mkdirSync(mesMapa, { recursive: true });
+  const poMesecih = {};
+  for (const r of [...po["instagram-facebook"], ...po.tiktok]) (poMesecih[r[1].slice(0, 7)] ??= []).push(r);
+  for (const [m, vr] of Object.entries(poMesecih)) {
+    const st = Math.ceil(vr.length / 50);
+    vr.sort((x, y) => (x[1] + x[2]).localeCompare(y[1] + y[2]));
+    for (let i = 0; i < st; i++)
+      fs.writeFileSync(
+        path.join(mesMapa, `${m}-instagram-facebook-tiktok${st > 1 ? `-${i + 1}` : ""}.csv`),
+        "\uFEFF" + glavaMc + "\n" + vr.slice(i * 50, (i + 1) * 50).map((r) => r.map(mcCelica).join(",")).join("\n") + "\n",
+      );
+  }
   console.log(`✓ razpored/metricool/vse (od ${zdaj}: Instagram, Facebook in TikTok ${n} objav)`);
 }
 for (const [kljuc, vrstice] of Object.entries(bf))
