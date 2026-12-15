@@ -253,7 +253,78 @@
       "serija": "Nasvet"
     },
     {
-      "id": "04-dan-zena", "linkedin_prednost": 2,
+      "id": "v09-opravicilo",
+      "datum": "2027-03-07",
+      "ura": "18:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "aplikacija": "midva",
+      "steber": "Kratki video",
+      "serija": "Vprašanje",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Za pare",
+          "naslov": "Zakaj tvoje opravičilo *ne* deluje?",
+          "podnaslov": "Manjka mu en del",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Priznaj dejanje",
+          "besedilo": "Konkretno, kaj si naredil.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Razumi vpliv",
+          "besedilo": "Kako je to vplivalo na partnerja.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Obljubi spremembo",
+          "besedilo": "Kaj boš naredil drugače.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Izniči ga",
+          "tocke": [
+            "»ampak«",
+            "»če te je prizadelo«",
+            "razlaganje namena",
+            "pritisk, da ga sprejme takoj"
+          ],
+          "trajanje": 3.4
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Tri dele, *brez ampak*",
+          "besedilo": "Sledi za nov nasvet vsak ponedeljek.",
+          "cta": "midva.optisejv.si",
+          "trajanje": 2.6,
+          "govor": "Shrani si to in sledi za nov nasvet vsak ponedeljek."
+        }
+      ],
+      "zvok": "Mehka, topla glasba.",
+      "opis": "Zakaj tvoje opravičilo ne deluje? 🤝\n\nOpravičilo deluje, ko ima tri dele:\n1. priznanje konkretnega dejanja\n2. razumevanje, kako je vplivalo na partnerja\n3. obljubo konkretne spremembe\n\nIzničijo ga besede »ampak«, pogojni »če te je prizadelo«, razlaganje namena in pritisk, da ga partner takoj sprejme.\n\n🔖 Shrani in sledi za nov nasvet vsak ponedeljek.",
+      "kljucniki": [
+        "#optisejv",
+        "#odnosi",
+        "#par",
+        "#opravičilo",
+        "#komunikacija"
+      ],
+      "alt": "Kratek video z govorom o treh delih opravičila, ki deluje."
+    },
+    {
+      "id": "04-dan-zena",
+      "linkedin_prednost": 2,
       "datum": "2027-03-08",
       "ura": "09:00",
       "vrsta": "slika",
@@ -415,6 +486,81 @@
       ],
       "alt": "Smaragdna reka Soča in kako OptiSejv ravna s podatki.",
       "serija": "Iz Slovenije"
+    },
+    {
+      "id": "v10-paketi-studio",
+      "datum": "2027-03-14",
+      "ura": "18:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "aplikacija": "studio",
+      "steber": "Kratki video",
+      "serija": "Vprašanje",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Za studie",
+          "naslov": "Koliko paketov *res* potrebuješ?",
+          "podnaslov": "Tri do štiri",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Posamezen obisk",
+          "besedilo": "Za preizkus.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Karta za 10 obiskov",
+          "besedilo": "Veljavnost tri mesece.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Mesečna neomejena",
+          "besedilo": "Za redne.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "4",
+          "naslov": "Uvodni paket",
+          "besedilo": "Za nove stranke.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Pravilo",
+          "tocke": [
+            "cena na obisk pada z večjim paketom",
+            "veljavnost spodbuja redno prihajanje"
+          ],
+          "trajanje": 3.0
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Pravila zapiši *ob nakupu*",
+          "besedilo": "Sledi za nov nasvet vsak ponedeljek.",
+          "cta": "studio.optisejv.si",
+          "trajanje": 2.6,
+          "govor": "Shrani si to in sledi za nov nasvet vsak ponedeljek."
+        }
+      ],
+      "zvok": "Mirna, optimistična instrumentalna glasba.",
+      "opis": "Koliko paketov res potrebuje manjši studio? 🎟️\n\nTri do štiri:\n1. posamezen obisk\n2. karta za 10 obiskov z veljavnostjo treh mesecev\n3. mesečna neomejena vadba\n4. uvodni paket za nove stranke\n\nCena na obisk naj pada z večjim paketom, veljavnost pa naj spodbuja redno prihajanje. Vsa pravila zapiši ob nakupu.\n\n🔖 Shrani in sledi za nov nasvet vsak ponedeljek.",
+      "kljucniki": [
+        "#optisejv",
+        "#pilatesslovenija",
+        "#vodenjestudia",
+        "#paketi",
+        "#jogaslovenija"
+      ],
+      "alt": "Kratek video z govorom o paketih in kartah za manjši studio."
     },
     {
       "id": "07-cimer-dezurstva",
@@ -645,6 +791,73 @@
       ],
       "alt": "Reel: čebelarka pri panju, zasloni aplikacije Satje in polnjenje kozarcev medu.",
       "serija": "Orodje tedna"
+    },
+    {
+      "id": "v11-pomlad-panji",
+      "datum": "2027-03-20",
+      "ura": "10:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "aplikacija": "satje",
+      "steber": "Kratki video",
+      "serija": "Vprašanje",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "20. marec · prvi pomladni dan",
+          "naslov": "Kaj čebelarja čaka *to* pomlad?",
+          "podnaslov": "Čebelarsko leto v petih obdobjih",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Čebelarsko leto",
+          "tocke": [
+            "zimski mir",
+            "pomladni razvoj",
+            "rojilno obdobje in paša",
+            "točenje",
+            "priprava na zimo"
+          ],
+          "trajanje": 3.6
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Zapisi ob tem",
+          "tocke": [
+            "pregledi",
+            "zdravljenja s karenco",
+            "točenje s serijami",
+            "zimsko krmljenje"
+          ],
+          "trajanje": 3.2
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Kdaj točno?",
+          "odgovor": "Odvisno od lege, paše in vremena.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Prvi pomladni *pregled*",
+          "besedilo": "Sledi za nov nasvet vsak ponedeljek.",
+          "cta": "satje.optisejv.si",
+          "trajanje": 2.6,
+          "govor": "Shrani si to in sledi za nov nasvet vsak ponedeljek."
+        }
+      ],
+      "zvok": "Mirna, optimistična instrumentalna glasba.",
+      "opis": "Kaj čebelarja čaka to pomlad? 🌸\n\nČebelarsko leto se okvirno deli na zimski mir, pomladni razvoj, rojilno obdobje in pašo, točenje ter pripravo na zimo.\n\nZa vsako obdobje so značilna dela pri panjih in zapisi: pregledi, zdravljenja s karenco, točenje s serijami in zimsko krmljenje. Natančni časi so odvisni od lege, paše in vremena.\n\nVesel prvi pomladni dan!\n\n🔖 Shrani in sledi za nov nasvet vsak ponedeljek.",
+      "kljucniki": [
+        "#optisejv",
+        "#čebelarstvo",
+        "#pomlad",
+        "#čebelar",
+        "#kranjskačebela"
+      ],
+      "alt": "Kratek video z govorom o obdobjih čebelarskega leta ob prvem pomladnem dnevu."
     },
     {
       "id": "10-ritem-nevidno-delo",

@@ -246,6 +246,71 @@
       "serija": "Nasvet"
     },
     {
+      "id": "v06-fotografije-gradbisce",
+      "datum": "2027-02-07",
+      "ura": "18:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "aplikacija": "zidar",
+      "steber": "Kratki video",
+      "serija": "Vprašanje",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Za gradbince",
+          "naslov": "Kdaj fotografija *vzdrži* spor?",
+          "podnaslov": "Ko ima štiri stvari",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Fotografija ima",
+          "tocke": [
+            "datum",
+            "lokacijo",
+            "postavko popisa",
+            "merilo na posnetku"
+          ],
+          "trajanje": 3.2
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Fotografiraj",
+          "tocke": [
+            "kar boš prekril (armatura, inštalacije, izolacija)",
+            "stanje pred začetkom",
+            "ovire"
+          ],
+          "trajanje": 3.4
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Kje jih hraniš?",
+          "odgovor": "Pri dnevnem zapisu, ne v galeriji telefona.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Fotografija *pred* prekritjem",
+          "besedilo": "Sledi za nov nasvet vsak ponedeljek.",
+          "cta": "zidar.optisejv.si",
+          "trajanje": 2.6,
+          "govor": "Shrani si to in sledi za nov nasvet vsak ponedeljek."
+        }
+      ],
+      "zvok": "Hitra elektronska glasba.",
+      "opis": "Kdaj fotografija z gradbišča vzdrži spor? 📸\n\nKo ima datum, lokacijo, povezavo s postavko popisa in merilo na posnetku.\n\nFotografiraj predvsem dela, ki jih boš prekril (armatura, inštalacije, izolacija), stanje pred začetkom in ovire. Posnetke hrani pri dnevnem zapisu, ne v galeriji telefona.\n\n🔖 Shrani in sledi za nov nasvet vsak ponedeljek.",
+      "kljucniki": [
+        "#optisejv",
+        "#gradbeništvo",
+        "#gradbišče",
+        "#gradbenidnevnik",
+        "#izvajalec"
+      ],
+      "alt": "Kratek video z govorom o fotodokumentaciji gradbišča."
+    },
+    {
       "id": "04-kulturni-praznik",
       "datum": "2027-02-08",
       "ura": "10:00",
@@ -656,6 +721,79 @@
       "serija": "Iz Slovenije"
     },
     {
+      "id": "v07-sestanek-sveta",
+      "datum": "2027-02-21",
+      "ura": "18:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "aplikacija": "cimer",
+      "steber": "Kratki video",
+      "serija": "Vprašanje",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Za študentske domove",
+          "naslov": "Zakaj sestanek sveta doma traja *dve uri*?",
+          "podnaslov": "Ker manjka pet stvari",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Vabilo z dnevnim redom",
+          "besedilo": "Teden prej.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Preverjena sklepčnost",
+          "besedilo": "Pred glasovanjem.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Voditelj drži čas",
+          "besedilo": "Vsaka točka ima minute.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "4",
+          "naslov": "Glasovanje po pravilih",
+          "besedilo": "Večina, kot jo določajo pravila.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "5",
+          "naslov": "Zapisnik s sklepi",
+          "besedilo": "Odgovorni in roki, objavljen v nekaj dneh.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Na naslednjem sestanku najprej: *kaj je narejeno*",
+          "besedilo": "Sledi za nov nasvet vsak ponedeljek.",
+          "cta": "cimer.optisejv.si",
+          "trajanje": 2.6,
+          "govor": "Shrani si to in sledi za nov nasvet vsak ponedeljek."
+        }
+      ],
+      "zvok": "Mirna, optimistična instrumentalna glasba.",
+      "opis": "Zakaj sestanek sveta doma traja dve uri? 🗳️\n\nDober sestanek ima:\n1. vabilo z dnevnim redom teden prej\n2. preverjeno sklepčnost\n3. voditelja, ki drži čas\n4. glasovanje po pravilih\n5. zapisnik s sklepi, odgovornimi in roki\n\nZapisnik objavite v nekaj dneh, na naslednjem sestanku pa najprej preverite, kaj je bilo narejeno.\n\n🔖 Shrani in sledi za nov nasvet vsak ponedeljek.",
+      "kljucniki": [
+        "#optisejv",
+        "#študentskidom",
+        "#samouprava",
+        "#študenti",
+        "#sestanek"
+      ],
+      "alt": "Kratek video z govorom o petih sestavinah dobrega sestanka sveta doma."
+    },
+    {
       "id": "10-studio-veljavnost-paketa",
       "datum": "2027-02-22",
       "ura": "07:30",
@@ -883,6 +1021,71 @@
       ],
       "alt": "Carousel o tem, kako OptiSejv izbere poklic za novo aplikacijo.",
       "serija": "Iz Slovenije"
+    },
+    {
+      "id": "v08-skupne-finance",
+      "datum": "2027-02-28",
+      "ura": "18:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "aplikacija": "ritem",
+      "steber": "Kratki video",
+      "serija": "Vprašanje",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Za pare",
+          "naslov": "Skupen račun ali *ločen*?",
+          "podnaslov": "Trije modeli",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "korak",
+          "stevilka": "A",
+          "naslov": "Vse skupaj",
+          "besedilo": "En račun za vse.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "B",
+          "naslov": "Vse ločeno",
+          "besedilo": "Stroške delita sproti.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "C",
+          "naslov": "Mešani model",
+          "besedilo": "Skupni račun za skupne stroške, osebni denar za vsakega.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Različna dohodka?",
+          "odgovor": "Pogosto pravično: vsak prispeva sorazmerno dohodku.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Zapišita dogovor z merilom *»deluje, ko«*",
+          "besedilo": "Sledi za nov nasvet vsak ponedeljek.",
+          "cta": "ritem.optisejv.si",
+          "trajanje": 2.6,
+          "govor": "Shrani si to in sledi za nov nasvet vsak ponedeljek."
+        }
+      ],
+      "zvok": "Mirna, optimistična instrumentalna glasba.",
+      "opis": "Skupen račun ali ločen? 💳\n\nPari najpogosteje izberejo enega od treh modelov:\nA) vse skupaj\nB) vse ločeno\nC) mešani model: skupni račun za skupne stroške in osebni denar za vsakega\n\nPri različnih dohodkih je pogosto pravično, da vsak prispeva sorazmerno svojemu dohodku. Dogovor zapišita in ga enkrat na mesec preglejta.\n\n🔖 Shrani in sledi za nov nasvet vsak ponedeljek.",
+      "kljucniki": [
+        "#optisejv",
+        "#finance",
+        "#par",
+        "#skupnifinance",
+        "#denar"
+      ],
+      "alt": "Kratek video z govorom o treh modelih skupnih financ v paru."
     }
   ],
   "zgodbe": [

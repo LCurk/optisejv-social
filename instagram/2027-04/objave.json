@@ -74,6 +74,72 @@
       "fiksno": true
     },
     {
+      "id": "v12-prvi-pogovor",
+      "datum": "2027-04-03",
+      "ura": "11:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "aplikacija": "freelancer",
+      "steber": "Kratki video",
+      "serija": "Vprašanje",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Za freelancerje",
+          "naslov": "Kaj vprašati stranko v *prvih* 30 minutah?",
+          "podnaslov": "Štiri vprašanja",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Kaj želi doseči?",
+          "besedilo": "Cilj, ne samo naloga.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Kakšen je proračun?",
+          "besedilo": "Prej kot ponudba.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Do kdaj?",
+          "besedilo": "Rok rezultata.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "4",
+          "naslov": "Kdo odloča?",
+          "besedilo": "Da ne čakaš tednov.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Iz odgovorov *točna* ponudba",
+          "besedilo": "Sledi za nov nasvet vsak ponedeljek.",
+          "cta": "freelancer.optisejv.si",
+          "trajanje": 2.6,
+          "govor": "Shrani si to in sledi za nov nasvet vsak ponedeljek."
+        }
+      ],
+      "zvok": "Mirna, optimistična instrumentalna glasba.",
+      "opis": "Kaj vprašati stranko v prvih 30 minutah? ☎️\n\n1. Kaj želi doseči?\n2. Kakšen je proračun?\n3. Do kdaj potrebuje rezultat?\n4. Kdo odloča?\n\nIz odgovorov napišeš točno ponudbo in hitro prepoznaš projekte, ki se ne splačajo.\n\n🔖 Shrani in sledi za nov nasvet vsak ponedeljek.",
+      "kljucniki": [
+        "#optisejv",
+        "#freelancer",
+        "#sp",
+        "#stranke",
+        "#ponudba"
+      ],
+      "alt": "Kratek video z govorom o štirih vprašanjih za prvi pogovor s stranko."
+    },
+    {
       "id": "03-studio-odpoved",
       "datum": "2027-04-05",
       "ura": "07:30",
@@ -350,6 +416,71 @@
       "serija": "Orodje tedna"
     },
     {
+      "id": "v13-skupni-prostori",
+      "datum": "2027-04-11",
+      "ura": "18:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "aplikacija": "cimer",
+      "steber": "Kratki video",
+      "serija": "Vprašanje",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Za študentske domove",
+          "naslov": "Kdo je *zadnji* uporabljal učilnico?",
+          "podnaslov": "Tri pravila za skupne prostore",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Rezervacija vidna vsem",
+          "besedilo": "Ne v sporočilih, na enem mestu.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Odgovorna oseba",
+          "besedilo": "Za vsak termin.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Pravila pred uporabo",
+          "besedilo": "Zapisana, ne izrečena.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Prostor za zabave?",
+          "odgovor": "Odobri ga svet doma: čas, gostje, odgovorna oseba.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Rezervacija, oseba, *pravila*",
+          "besedilo": "Sledi za nov nasvet vsak ponedeljek.",
+          "cta": "cimer.optisejv.si",
+          "trajanje": 2.6,
+          "govor": "Shrani si to in sledi za nov nasvet vsak ponedeljek."
+        }
+      ],
+      "zvok": "Mirna, optimistična instrumentalna glasba.",
+      "opis": "Kdo je zadnji uporabljal učilnico? 🏫\n\nSkupni prostori potrebujejo tri stvari:\n1. rezervacijo, ki je vidna vsem\n2. odgovorno osebo za vsak termin\n3. pravila, zapisana pred uporabo\n\nUčilnico in fitnes stanovalci rezervirajo sami, prostor za zabave pa odobri svet doma, ki preveri čas, število gostov in odgovorno osebo.\n\n🔖 Shrani in sledi za nov nasvet vsak ponedeljek.",
+      "kljucniki": [
+        "#optisejv",
+        "#študentskidom",
+        "#študenti",
+        "#skupniprostori",
+        "#samouprava"
+      ],
+      "alt": "Kratek video z govorom o pravilih za skupne prostore v domu."
+    },
+    {
       "id": "05-freelancer-predujem",
       "datum": "2027-04-12",
       "ura": "07:30",
@@ -576,6 +707,71 @@
       "serija": "Iz Slovenije"
     },
     {
+      "id": "v14-primopredaja",
+      "datum": "2027-04-18",
+      "ura": "18:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "aplikacija": "zidar",
+      "steber": "Kratki video",
+      "serija": "Vprašanje",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Za gradbince",
+          "naslov": "Kdaj se zadržek *sprosti*?",
+          "podnaslov": "Po primopredaji in odpravi napak",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Skupni pregled",
+          "besedilo": "Izvajalec in investitor.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Zapisnik",
+          "besedilo": "Napake in roki za odpravo.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Končna situacija",
+          "besedilo": "Po zapisniku.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Zadržek?",
+          "odgovor": "Praviloma po odpravi napak.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Zapisnik *napiši na licu mesta*",
+          "besedilo": "Sledi za nov nasvet vsak ponedeljek.",
+          "cta": "zidar.optisejv.si",
+          "trajanje": 2.6,
+          "govor": "Shrani si to in sledi za nov nasvet vsak ponedeljek."
+        }
+      ],
+      "zvok": "Hitra elektronska glasba.",
+      "opis": "Kdaj se zadržek sprosti? 🏠\n\nPrimopredaja zaključi dela:\n1. izvajalec in investitor skupaj pregledata objekt\n2. v zapisnik vpišeta napake in roke za odpravo\n3. pripravi se končna situacija\n\nZadržek se praviloma sprosti po odpravi napak. Za skrite napake in solidnost gradbe veljajo zakonski roki, za dela pa dogovorjena garancija.\n\n🔖 Shrani in sledi za nov nasvet vsak ponedeljek.",
+      "kljucniki": [
+        "#optisejv",
+        "#gradbeništvo",
+        "#primopredaja",
+        "#izvajalec",
+        "#investitor"
+      ],
+      "alt": "Kratek video z govorom o primopredaji in sprostitvi zadržka."
+    },
+    {
       "id": "08-midva-poslusanje",
       "datum": "2027-04-19",
       "ura": "07:30",
@@ -759,7 +955,8 @@
       "fiksno": true
     },
     {
-      "id": "16-dan-knjige", "linkedin_prednost": 2,
+      "id": "16-dan-knjige",
+      "linkedin_prednost": 2,
       "datum": "2027-04-23",
       "ura": "12:00",
       "vrsta": "slika",

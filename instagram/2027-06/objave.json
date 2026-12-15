@@ -128,6 +128,66 @@
       "alt": "Kratek video z govorom o izračunu potrebnih ur za mesečni cilj."
     },
     {
+      "id": "v18-cenik",
+      "datum": "2027-06-03",
+      "ura": "19:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "aplikacija": "freelancer",
+      "steber": "Kratki video",
+      "serija": "Vprašanje",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Za freelancerje",
+          "naslov": "Ponudbe pišeš *od začetka*?",
+          "podnaslov": "Naredi cenik enkrat",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Za vsako storitev",
+          "tocke": [
+            "enota: ura, kos ali pavšal",
+            "privzeta cena",
+            "kaj je vključeno"
+          ],
+          "trajanje": 3.0
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Od kod cene?",
+          "odgovor": "Iz tvoje urne postavke.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Kdaj ga posodobiš?",
+          "odgovor": "Enkrat na leto ali ob novi postavki.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Ponudbe iz cenika, *dosledne* cene",
+          "besedilo": "Sledi za nov nasvet vsak ponedeljek.",
+          "cta": "freelancer.optisejv.si",
+          "trajanje": 2.6,
+          "govor": "Shrani si to in sledi za nov nasvet vsak ponedeljek."
+        }
+      ],
+      "zvok": "Mirna, optimistična instrumentalna glasba.",
+      "opis": "Ponudbe pišeš vsakič od začetka? 🗂️\n\nNaredi cenik storitev enkrat: za vsako storitev enota (ura, kos ali pavšal), privzeta cena in kaj je vključeno. Cene izhajajo iz tvoje urne postavke.\n\nIz cenika sestavljaš ponudbe, zato so cene dosledne. Posodobi ga enkrat na leto ali ob spremembi postavke.\n\n🔖 Shrani in sledi za nov nasvet vsak ponedeljek.",
+      "kljucniki": [
+        "#optisejv",
+        "#freelancer",
+        "#sp",
+        "#cenik",
+        "#ponudba"
+      ],
+      "alt": "Kratek video z govorom o ceniku storitev za freelancerje."
+    },
+    {
       "id": "02-dan-okolja",
       "datum": "2027-06-05",
       "ura": "09:00",
@@ -366,6 +426,69 @@
       "alt": "Reel z izračunom donosa medu za 20 družin."
     },
     {
+      "id": "v19-qr-kozarec",
+      "datum": "2027-06-12",
+      "ura": "11:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "aplikacija": "satje",
+      "steber": "Kratki video",
+      "serija": "Vprašanje",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Za čebelarje",
+          "naslov": "Kaj naj pokaže QR koda na *kozarcu* medu?",
+          "podnaslov": "Stran serije, ki gradi zaupanje",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Na strani serije",
+          "tocke": [
+            "vrsta medu",
+            "datum in širše območje točenja",
+            "čebelar in kontakt"
+          ],
+          "trajanje": 3.0
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Ne objavljaj",
+          "tocke": [
+            "natančne lokacije stojišč",
+            "osebnih podatkov"
+          ],
+          "trajanje": 2.6
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Pred tiskom?",
+          "odgovor": "Kodo preizkusi s telefonom.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Dovolj velika, *z mirno površino*",
+          "besedilo": "Sledi za nov nasvet vsak ponedeljek.",
+          "cta": "satje.optisejv.si",
+          "trajanje": 2.6,
+          "govor": "Shrani si to in sledi za nov nasvet vsak ponedeljek."
+        }
+      ],
+      "zvok": "Mirna, optimistična instrumentalna glasba.",
+      "opis": "Kaj naj pokaže QR koda na kozarcu medu? 🔳\n\nJavno stran serije: vrsta medu, datum in širše območje točenja, čebelar in kontakt. Natančnih lokacij stojišč in osebnih podatkov ne objavljaj.\n\nKodo natisni dovolj veliko, z mirno površino okoli nje, in jo pred tiskom preizkusi s telefonom.\n\n🔖 Shrani in sledi za nov nasvet vsak ponedeljek.",
+      "kljucniki": [
+        "#optisejv",
+        "#čebelarstvo",
+        "#med",
+        "#sledljivost",
+        "#čebelar"
+      ],
+      "alt": "Kratek video z govorom o QR kodi na kozarcu medu."
+    },
+    {
       "id": "05-ritem-cas-zase",
       "datum": "2027-06-14",
       "ura": "07:30",
@@ -540,6 +663,34 @@
         "#obnova"
       ],
       "alt": "Reel s petimi sestavinami ponudbe za gradbena dela."
+    },
+    {
+      "id": "v22-soca-poletje",
+      "datum": "2027-06-18",
+      "ura": "18:00",
+      "vrsta": "slika",
+      "aplikacija": "optisejv",
+      "steber": "Znamka",
+      "serija": "Iz Slovenije",
+      "strani": [
+        {
+          "tip": "foto",
+          "foto": "soca",
+          "nadnaslov": "Petek popoldne",
+          "naslov": "Poletje se začne, ko je delo zapisano",
+          "besedilo": "Lep vikend ob vodi.",
+          "velik": true
+        }
+      ],
+      "opis": "Smaragdna Soča 💚\n\nKo so termini, ure in računi zapisani, lahko poleti v petek popoldne res zapreš prenosnik.\n\nLep vikend!",
+      "kljucniki": [
+        "#optisejv",
+        "#soča",
+        "#slovenija",
+        "#poletje",
+        "#vikend"
+      ],
+      "alt": "Reka Soča in sporočilo za petek popoldne."
     },
     {
       "id": "07-dan-ocetov",
@@ -725,6 +876,70 @@
       "alt": "Kratek video z govorom o največji vlagi v medu."
     },
     {
+      "id": "v20-marza-projekt",
+      "datum": "2027-06-24",
+      "ura": "19:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "aplikacija": "zidar",
+      "steber": "Kratki video",
+      "serija": "Vprašanje",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Za gradbince",
+          "naslov": "Kdaj izveš, da projekt *ne* prinaša?",
+          "podnaslov": "Prepozno, če gledaš samo na koncu",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "15 %",
+          "naslov": "Načrtovana marža",
+          "besedilo": "Pogodba 200.000 €, stroški 170.000 €.",
+          "trajanje": 2.6,
+          "govor": "Pogodba dvesto tisoč evrov, načrtovani stroški sto sedemdeset tisoč. Načrtovana marža petnajst odstotkov."
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "8 %",
+          "naslov": "Dejanska marža",
+          "besedilo": "Obračunano 100.000 €, stroški 92.000 €.",
+          "trajanje": 2.6,
+          "govor": "Na polovici je obračunanih sto tisoč evrov, stroškov pa dvaindevetdeset tisoč. Dejanska marža le osem odstotkov."
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Spremljaj trikrat",
+          "tocke": [
+            "načrtovano",
+            "dejansko",
+            "napovedano do konca"
+          ],
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Ukrepaj, *ko je še čas*",
+          "besedilo": "Sledi za nov nasvet vsak ponedeljek.",
+          "cta": "zidar.optisejv.si",
+          "trajanje": 2.6,
+          "govor": "Shrani si to in sledi za nov nasvet vsak ponedeljek."
+        }
+      ],
+      "zvok": "Hitra elektronska glasba.",
+      "opis": "Kdaj izveš, da projekt ne prinaša? 📉\n\nPrimer: pogodba 200.000 €, proračun stroškov 170.000 €, načrtovana marža 15 %.\nNa polovici: obračunanih 100.000 €, stroškov 92.000 €, dejanska marža 8 %.\n\nMaržo spremljaj trikrat: načrtovano, dejansko in napovedano do konca. Ko napovedana pade pod mejo, je še čas za ukrep.\n\n🔖 Shrani in sledi za nov nasvet vsak ponedeljek.",
+      "kljucniki": [
+        "#optisejv",
+        "#gradbeništvo",
+        "#marža",
+        "#izvajalec",
+        "#gradbišče"
+      ],
+      "alt": "Kratek video z govorom o spremljanju marže na gradbenem projektu."
+    },
+    {
       "id": "09-dan-drzavnosti",
       "datum": "2027-06-25",
       "ura": "09:00",
@@ -752,6 +967,70 @@
         "#praznik"
       ],
       "alt": "Triglav v jutranji svetlobi in voščilo ob dnevu državnosti."
+    },
+    {
+      "id": "v21-skupno-bivanje",
+      "datum": "2027-06-27",
+      "ura": "18:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "aplikacija": "ritem",
+      "steber": "Kratki video",
+      "serija": "Vprašanje",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Za pare",
+          "naslov": "Se poleti selita *skupaj*?",
+          "podnaslov": "Dvanajst tem pred selitvijo",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Denar in dom",
+          "tocke": [
+            "najemnina in stroški",
+            "opravila in nakupi",
+            "čistoča in spanje"
+          ],
+          "trajanje": 3.0
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Ljudje in prostor",
+          "tocke": [
+            "gostje in družina",
+            "čas zase in prostor vsakega",
+            "delo od doma, hišni ljubljenčki"
+          ],
+          "trajanje": 3.2
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "In zadnja tema?",
+          "odgovor": "Kaj storita, ko se kaj ne obnese.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Odpreta *vsako* temo",
+          "besedilo": "Sledi za nov nasvet vsak ponedeljek.",
+          "cta": "ritem.optisejv.si",
+          "trajanje": 2.6,
+          "govor": "Shrani si to in sledi za nov nasvet vsak ponedeljek."
+        }
+      ],
+      "zvok": "Mirna, optimistična instrumentalna glasba.",
+      "opis": "Se poleti selita skupaj? 📦\n\nPred selitvijo se pogovorita o dvanajstih temah: najemnina in stroški, opravila, nakupi, gostje, čas zase, prostor vsakega, spanje, čistoča, hišni ljubljenčki, družina, delo od doma in kaj storita, ko se kaj ne obnese.\n\nNi treba rešiti vsega takoj, a vsaka tema naj bo vsaj odprta.\n\n🔖 Shrani in sledi za nov nasvet vsak ponedeljek.",
+      "kljucniki": [
+        "#optisejv",
+        "#par",
+        "#selitev",
+        "#skupnobivanje",
+        "#odnosi"
+      ],
+      "alt": "Kratek video z govorom o dvanajstih temah pred skupno selitvijo."
     },
     {
       "id": "10-cimer-novi",

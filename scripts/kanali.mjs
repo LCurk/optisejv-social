@@ -373,16 +373,21 @@ for (const mesec of meseci) {
   // ---------- YouTube Shorts ----------
   const ytKoren = path.join(MAR, "youtube", mesec);
   fs.rmSync(ytKoren, { recursive: true, force: true });
-  const kratki = objave.filter((o) => o.vrsta === "reel");
-  let ytPlan = `# YouTube Shorts · ${podatki.mesec}\n\nUstvarjeno z \`node scripts/kanali.mjs ${mesec}\`. Shorts so isti pokončni videi kot na TikToku (datoteke ostanejo v mapi TikTok, tu so samo navodila, naslov in opis). Objavi isti dan ob 17.00, dve uri pred TikTokom.\n\n| Dan | Naslov | Video |\n| --- | --- | --- |\n`;
+  // Vsaka objava dobi Short: reel (reel.mp4) ali video različico carousela oziroma slike (short.mp4).
+  const kratki = objave.filter((o) => fs.existsSync(path.join(ttMapa(o), o.vrsta === "reel" ? "reel.mp4" : "short.mp4")));
+  const ytUra = (o) => {
+    const isti = kratki.filter((x) => x.datum === o.datum);
+    return ["17:00", "17:30", "18:00", "18:30"][isti.indexOf(o)] ?? "17:00";
+  };
+  let ytPlan = `# YouTube Shorts · ${podatki.mesec}\n\nUstvarjeno z \`node scripts/kanali.mjs ${mesec}\`. Shorts so isti pokončni videi kot na TikToku (datoteke ostanejo v mapi TikTok, tu so samo navodila, naslov in opis). Vsaka objava z Instagrama ima svoj Short: reel ali video različico carousela (\`short.mp4\`). Objavi isti dan ob 17.00.\n\n| Dan | Naslov | Video |\n| --- | --- | --- |\n`;
   for (const o of kratki) {
     const d = path.join(ytKoren, "po-dnevih", imeDneva(o.datum));
     fs.mkdirSync(d, { recursive: true });
-    const video = path.join(ttMapa(o), "reel.mp4");
-    const naslov = bezNaslov(o.naslov ?? o.prizori[0].naslov).slice(0, 90) + " #shorts";
+    const video = path.join(ttMapa(o), o.vrsta === "reel" ? "reel.mp4" : "short.mp4");
+    const naslov = bezNaslov(o.naslov ?? (o.prizori ?? o.strani)[0].naslov).slice(0, 90) + " #shorts";
     const url = povezava(o);
     const opis = `${prevediOpis(o.opis, `Več: ${url}`)}\n\n${o.kljucniki.slice(0, 3).join(" ")}`;
-    const nav = `# YouTube Shorts · ${dan(o.datum)} ob 17:00\n\n1. YouTube Studio → **Ustvari** → **Naloži videoposnetke** → \`${video}\`. Pokončen video do 60 s YouTube sam objavi kot Short.\n2. **Naslov:** ${naslov}\n3. **Opis:** spodaj. Povezava v opisu Shorta ni klikljiva, zato v **Povezani videoposnetek** izberi daljši video ali podcast, ko ga imaš.\n4. **Občinstvo:** »Ne, ni za otroke«.\n5. Video že ima glasbo v ozadju (brez avtorskih pravic). Lahko jo zamenjaš z zvokom iz knjižnice YouTube.\n6. Objavi ob 17:00.\n\n**Opis:**\n\n\`\`\`text\n${opis}\n\`\`\`\n`;
+    const nav = `# YouTube Shorts · ${dan(o.datum)} ob ${ytUra(o)}\n\n1. YouTube Studio → **Ustvari** → **Naloži videoposnetke** → \`${video}\`. Pokončen video do 60 s YouTube sam objavi kot Short.\n2. **Naslov:** ${naslov}\n3. **Opis:** spodaj. Povezava v opisu Shorta ni klikljiva, zato v **Povezani videoposnetek** izberi daljši video ali podcast, ko ga imaš.\n4. **Občinstvo:** »Ne, ni za otroke«.\n5. Video že ima glasbo v ozadju (brez avtorskih pravic). Lahko jo zamenjaš z zvokom iz knjižnice YouTube.\n6. Objavi ob ${ytUra(o)}.\n\n**Opis:**\n\n\`\`\`text\n${opis}\n\`\`\`\n`;
     fs.appendFileSync(
       path.join(d, "NAVODILA.md"),
       (fs.existsSync(path.join(d, "NAVODILA.md")) ? "\n---\n\n" : "") + nav,
@@ -393,7 +398,7 @@ for (const mesec of meseci) {
       skupina: "youtube",
       besedilo: opis,
       datum: o.datum,
-      ura: "17:00",
+      ura: ytUra(o),
       mediji: [video],
       dodatno: {
         "Youtube Video Title": naslov.slice(0, 100),
@@ -402,12 +407,12 @@ for (const mesec of meseci) {
         "Youtube video for kids": "false",
         "Youtube Video Category": "EDUCATION",
         "Youtube notify subscribers": "true",
-        "Video Thumbnail Url": javno(path.join(ttMapa(o), "naslovnica.jpg")),
+        "Video Thumbnail Url": javno(path.join(ttMapa(o), o.vrsta === "reel" ? "naslovnica.jpg" : "01.jpg")),
       },
     });
     vrstica({
       datum: o.datum,
-      ura: "17:00",
+      ura: ytUra(o),
       kanal: "YouTube Shorts",
       vrsta: "short",
       aplikacija: APP[o.aplikacija].oznaka,

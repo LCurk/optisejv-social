@@ -274,7 +274,7 @@ Kako je pri vas letos, je bila spomladanska paša dobra? In za nečebelarje: kje
 
 **Besedilo:**
 
-Pred kratkim sem za zadnjih šest mesecev izračunal efektivno urno postavko po strankah in me je presenetilo.
+Izračun efektivne urne postavke po strankah za zadnjih šest mesecev pogosto preseneti.
 
 Postopek je preprost:
 
@@ -283,7 +283,7 @@ Postopek je preprost:
 3. prihodek ÷ ure = efektivna postavka
 4. povprečna zamuda pri plačilu
 
-Največja stranka po prometu se je izkazala za najslabšo po efektivni postavki, ker ima neskončno krogov popravkov in plačuje 30 dni po roku.
+Pogosto se izkaže, da je največja stranka po prometu najslabša po efektivni postavki, ker ima veliko krogov popravkov in plačuje po roku.
 
 Možnosti so potem višja cena, drugačni pogoji (predujem, omejeno število popravkov) ali slovo.
 
@@ -333,9 +333,9 @@ Kaj bi vi dodali? Kakšen je bil vaš najbolj absurden spor s cimrom?
 
 Zanima me, kako drugi rešujete poletni upad obiska.
 
-Sam sem lani izračunal zasedenost urnika in je bilo kar streznjujoče. Primer s podobnimi številkami: 24 vadb na teden po 10 mest, povprečno pride 7 ljudi. To je 70 % zasedenost in 72 praznih mest na teden. Pri 14 € za obisk je to okoli 4.365 € neizkoriščenega na mesec. Pri 80 % bi bilo +1.455 € brez ene same nove vadbe.
+Izračun zasedenosti urnika je lahko streznjujoč. Primer: 24 vadb na teden po 10 mest, povprečno pride 7 ljudi. To je 70 % zasedenost in 72 praznih mest na teden. Pri 14 € za obisk je to okoli 4.365 € neizkoriščenega na mesec. Pri 80 % bi bilo +1.455 € brez ene same nove vadbe.
 
-Kar je pri nas delovalo:
+Kar pogosto pomaga:
 
 - združevanje praznih terminov poleti
 - osebno sporočilo strankam, ki dva tedna ne pridejo (brez prodaje, samo »te pogrešamo«)
@@ -349,3 +349,113 @@ Kako je pri vas? Poletni urnik, zaprto avgusta, vadbe zunaj?
 
 - *Se splača zapreti avgusta?* Odvisno od stroškov najema: če jih plačuješ tudi zaprt, je skrajšan urnik navadno boljši od popolnega zaprtja.
 - *Kako izračunaš zasedenost?* Vsota udeležencev vseh vadb v tednu ÷ (število vadb × število mest).
+
+---
+
+## 2027-07-13 (torek) ob 20:00 · r/Slovenia
+
+**Naslov:** Obrtniki in gradbinci: ali v ponudbah računate maržo ali pribitek? Razlika je večja, kot zgleda
+
+**Besedilo:**
+
+Opažam, da se marža in pribitek pogosto mešata, kar pri večjih projektih hitro pomeni prenizko ponudbo.
+
+Primer s stroški 8.000 € (delo, material, podizvajalci):
+
+- **25 % pribitka** na stroške: cena 10.000 €. Marža od cene je pa samo **20 %**.
+- Za **25 % marže** mora biti cena **10.667 €**.
+
+Razlika 667 € na projekt, pri desetih projektih na leto skoraj 7.000 €.
+
+Pribitek se računa od stroškov, marža od prodajne cene. Če imaš v glavi »hočem 25 % marže« in na stroške prišteješ 25 %, si si sam znižal maržo.
+
+Kako računate vi? In ali maržo spremljate tudi med projektom ali šele na koncu?
+
+**Prvi komentar:** Razkritje: delam pri OptiSejv, kjer pišemo vodnike za gradbince. Brezplačen kalkulator marže in pribitka: https://portal.optisejv.si/zidar/orodja/kalkulator-marze-in-pribitka?utm_source=reddit&utm_medium=social
+
+**Pripravljeni odgovori:**
+
+- *Kako izračunam ceno za želeno maržo?* Cena = stroški ÷ (1 − marža). Za 25 % marže: 8.000 ÷ 0,75 = 10.667 €.
+- *Kaj pa DDV?* Maržo in pribitek računaj na zneske brez DDV, DDV dodaš na koncu.
+
+---
+
+## 2027-07-27 (torek) ob 20:00 · r/Slovenia
+
+**Naslov:** Pari: kako delite stroške dopusta, ko imata različni plači?
+
+**Besedilo:**
+
+Pred dopustom se pri marsikaterem paru odpre vprašanje, kdo plača kaj, zato me zanima, kako to rešujete.
+
+Kar poznam:
+
+- **Pol-pol:** preprosto, a pri različnih plačah lahko enega bolj boli.
+- **Sorazmerno dohodku:** na primer 55 : 45, če je razmerje plač tako.
+- **Mešano:** skupni stroški (nastanitev, gorivo) skupaj, osebne stvari vsak zase.
+
+Za poravnavo na koncu je dovolj, da vsak zapiše, kaj je plačal. Na primer: skupaj 148,30 €, eden je plačal 76,30 €, drugi 72 €. Pri enaki delitvi drugi nakaže prvemu 2,15 €. Brez Excela, brez prepira.
+
+Kako je pri vas? Skupen račun, Splitwise, ali kar na oko?
+
+**Prvi komentar:** Razkritje: delam pri OptiSejv. Kalkulator »Kdo komu dolguje« za pare (enaka ali sorazmerna delitev): https://portal.optisejv.si/ritem/orodja/kdo-komu-dolguje?utm_source=reddit&utm_medium=social
+
+**Pripravljeni odgovori:**
+
+- *Ni sorazmerna delitev nepoštena do tistega, ki zasluži več?* Odvisno od dogovora. Mnogim se zdi pošteno, da oba ostaneta z enakim deležem dohodka za osebno porabo.
+
+---
+
+## 2027-08-10 (torek) ob 20:00 · r/Slovenia
+
+**Naslov:** Čebelarji: koliko sladkorja letos kupujete za zimsko krmljenje?
+
+**Besedilo:**
+
+Točenje je za večino mimo in začenja se priprava na zimo, zato en hiter izračun.
+
+Primer za 12 družin:
+
+- potrebna zimska zaloga okoli 16 kg na družino, v panju je zdaj okoli 9 kg
+- manjka 7 kg na družino, skupaj **84 kg sladkorja**
+- za raztopino 3 : 2 potrebuješ **56 litrov vode**, raztopine bo okoli 109 litrov
+
+Potrebna zaloga je odvisna od lege, panja in moči družine, zato jo prilagodite.
+
+Zraven še pet korakov zazimitve: ocena moči in zaloge po zadnjem točenju, zatiranje varoje, krmljenje, združevanje šibkih družin in zaščita panja pred vlago, mišmi in vetrom.
+
+Kako je bilo pri vas letos, koliko je bilo medu?
+
+**Prvi komentar:** Razkritje: delam pri OptiSejv, kjer pišemo tudi vodnike za čebelarje. Kalkulator zimskega krmljenja: https://portal.optisejv.si/satje/orodja/kalkulator-zimskega-krmljenja?utm_source=reddit&utm_medium=social
+
+**Pripravljeni odgovori:**
+
+- *Zakaj ravno 3 : 2?* Gostejša raztopina je za jesensko krmljenje, ker jo čebele hitreje predelajo v zalogo. Za pomladno spodbujanje se uporablja redkejša.
+
+---
+
+## 2027-08-24 (torek) ob 20:00 · r/Slovenia
+
+**Naslov:** Razmišljate o odprtju manjšega studia (joga, pilates)? En izračun, ki bi ga naredil pred podpisom najemne pogodbe
+
+**Besedilo:**
+
+Ker je september čas, ko marsikdo začne s svojim studiem, en izračun, ki ga premalo ljudi naredi vnaprej: točka preloma.
+
+Primer:
+
+- fiksni stroški (najem, elektrika, programi, računovodstvo): 1.800 € na mesec
+- 100 vadb na mesec, inštruktor 25 € na vadbo: 2.500 €
+- skupaj **4.300 €** na mesec
+- pri 13 € na obisk potrebuješ **331 obiskov** na mesec
+- to je **3,3 udeleženca na vadbo** ali 33 % zasedenosti pri 10 mestih
+
+Vse nad tem je zaslužek, vse pod tem izguba. Številke so primer, a izračun je vreden pol ure pred podpisom pogodbe.
+
+Ali ima kdo izkušnje, koliko časa je trajalo, da je studio prišel čez to mejo?
+
+**Prvi komentar:** Razkritje: delam pri OptiSejv, kjer pišemo vodnike za studie. Kalkulator točke preloma: https://portal.optisejv.si/studio/orodja/kalkulator-tocke-preloma-studia?utm_source=reddit&utm_medium=social
+
+**Pripravljeni odgovori:**
+
+- *Kaj, če je zasedenost nižja?* Pomagata manj vadb v slabo zasedenih terminih ali višja cena paketov. Oboje se pokaže v izračunu.

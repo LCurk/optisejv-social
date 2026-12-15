@@ -13,9 +13,9 @@ Lastniki manjših studiev (joga, pilates, vadbe): kako pri vas izgleda poletje?
 
 Zanima me, kako drugi rešujete poletni upad obiska.
 
-Sam sem lani izračunal zasedenost urnika in je bilo kar streznjujoče. Primer s podobnimi številkami: 24 vadb na teden po 10 mest, povprečno pride 7 ljudi. To je 70 % zasedenost in 72 praznih mest na teden. Pri 14 € za obisk je to okoli 4.365 € neizkoriščenega na mesec. Pri 80 % bi bilo +1.455 € brez ene same nove vadbe.
+Izračun zasedenosti urnika je lahko streznjujoč. Primer: 24 vadb na teden po 10 mest, povprečno pride 7 ljudi. To je 70 % zasedenost in 72 praznih mest na teden. Pri 14 € za obisk je to okoli 4.365 € neizkoriščenega na mesec. Pri 80 % bi bilo +1.455 € brez ene same nove vadbe.
 
-Kar je pri nas delovalo:
+Kar pogosto pomaga:
 
 - združevanje praznih terminov poleti
 - osebno sporočilo strankam, ki dva tedna ne pridejo (brez prodaje, samo »te pogrešamo«)

@@ -251,6 +251,69 @@
       "alt": "Gozd na Pohorju in sporočilo za petek popoldne."
     },
     {
+      "id": "v15-zasloni",
+      "datum": "2027-05-09",
+      "ura": "18:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "aplikacija": "ritem",
+      "steber": "Kratki video",
+      "serija": "Vprašanje",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Za pare",
+          "naslov": "Telefon za večerjo: *da* ali ne?",
+          "podnaslov": "Dogovor, ki zdrži",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Konkretno in za oba",
+          "tocke": [
+            "brez telefona med večerjo",
+            "ne v spalnici",
+            "ali uro pred spanjem"
+          ],
+          "trajanje": 3.0
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Pomaga",
+          "tocke": [
+            "skupno mesto za polnjenje zunaj spalnice",
+            "jasna izjema za nujne klice"
+          ],
+          "trajanje": 3.0
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Kdaj preverita?",
+          "odgovor": "Po dveh tednih. Nato prilagodita.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Poskusita *dva tedna*",
+          "besedilo": "Sledi za nov nasvet vsak ponedeljek.",
+          "cta": "ritem.optisejv.si",
+          "trajanje": 2.6,
+          "govor": "Shrani si to in sledi za nov nasvet vsak ponedeljek."
+        }
+      ],
+      "zvok": "Mirna, optimistična instrumentalna glasba.",
+      "opis": "Telefon za večerjo: da ali ne? 📱\n\nDogovor o zaslonih deluje, ko je konkreten in obojestranski: brez telefona med večerjo, v spalnici ali uro pred spanjem.\n\nPomagata skupno mesto za polnjenje zunaj spalnice in jasna izjema za nujne klice. Po dveh tednih preverita, kako gre.\n\n🔖 Shrani in sledi za nov nasvet vsak ponedeljek.",
+      "kljucniki": [
+        "#optisejv",
+        "#par",
+        "#zasloni",
+        "#telefon",
+        "#družina"
+      ],
+      "alt": "Kratek video z govorom o dogovoru o zaslonih v paru."
+    },
+    {
       "id": "05-satje-matica",
       "datum": "2027-05-10",
       "ura": "07:30",
@@ -719,6 +782,65 @@
       "alt": "Vinogradi v Brdih in sporočilo o aplikacijah za posamezne poklice."
     },
     {
+      "id": "v16-nadomescanje",
+      "datum": "2027-05-23",
+      "ura": "18:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "aplikacija": "studio",
+      "steber": "Kratki video",
+      "serija": "Vprašanje",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Za studie",
+          "naslov": "Inštruktor zboli *zjutraj*. Kaj zdaj?",
+          "podnaslov": "Trije koraki",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Zamenjava z enakim znanjem",
+          "besedilo": "Kdo je ob tem času prost?",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Sicer spremeni ali odpovej",
+          "besedilo": "Raje kot slaba vadba.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Obvesti stranke takoj",
+          "besedilo": "Novi inštruktor ali vrnjen obisk.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Znanja zapiši *vnaprej*",
+          "besedilo": "Sledi za nov nasvet vsak ponedeljek.",
+          "cta": "studio.optisejv.si",
+          "trajanje": 2.6,
+          "govor": "Shrani si to in sledi za nov nasvet vsak ponedeljek."
+        }
+      ],
+      "zvok": "Mirna, optimistična instrumentalna glasba.",
+      "opis": "Inštruktor zboli zjutraj. Kaj zdaj? 🤒\n\n1. Poišči zamenjavo med inštruktorji z enakim znanjem, ki so ob tem času prosti.\n2. Če je ni, vadbo spremeni ali odpovej.\n3. Stranke z rezervacijo obvesti takoj: z novim inštruktorjem ali z vrnjenim obiskom na paketu.\n\nHitro gre, ko so znanja in razpoložljivost zapisani vnaprej.\n\n🔖 Shrani in sledi za nov nasvet vsak ponedeljek.",
+      "kljucniki": [
+        "#optisejv",
+        "#pilatesslovenija",
+        "#vodenjestudia",
+        "#inštruktor",
+        "#jogaslovenija"
+      ],
+      "alt": "Kratek video z govorom o nadomeščanju bolnega inštruktorja."
+    },
+    {
       "id": "11-zidar-kazen",
       "datum": "2027-05-24",
       "ura": "07:30",
@@ -936,6 +1058,71 @@
         "#znanje"
       ],
       "alt": "Ljubljanski grad in sporočilo o brezplačnih člankih na portalu."
+    },
+    {
+      "id": "v17-stres",
+      "datum": "2027-05-30",
+      "ura": "18:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "aplikacija": "midva",
+      "steber": "Kratki video",
+      "serija": "Vprašanje",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Za pare",
+          "naslov": "Zakaj stres iz službe *pristane* na partnerju?",
+          "podnaslov": "Ker je doma najvarneje",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Čas za prehod",
+          "besedilo": "Nekaj minut, preden začneta.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Pogovor o stresu",
+          "besedilo": "Partner posluša, ne svetuje.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Kaj spustita",
+          "besedilo": "Začasno, skupaj odločeno.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Kdo je nasprotnik?",
+          "odgovor": "Stres, ne partner.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Stres je *skupni* nasprotnik",
+          "besedilo": "Sledi za nov nasvet vsak ponedeljek.",
+          "cta": "midva.optisejv.si",
+          "trajanje": 2.6,
+          "govor": "Shrani si to in sledi za nov nasvet vsak ponedeljek."
+        }
+      ],
+      "zvok": "Mehka, topla glasba.",
+      "opis": "Zakaj stres iz službe pristane na partnerju? 😮‍💨\n\nKer je doma najvarneje. Pomagajo trije dogovori:\n1. kratek čas za prehod domov\n2. pogovor o stresu, v katerem partner posluša in ne svetuje\n3. skupna odločitev, kaj v obdobju stresa začasno spustita\n\nStres je skupni nasprotnik, ne partner.\n\n🔖 Shrani in sledi za nov nasvet vsak ponedeljek.",
+      "kljucniki": [
+        "#optisejv",
+        "#odnosi",
+        "#par",
+        "#stres",
+        "#službainodnos"
+      ],
+      "alt": "Kratek video z govorom o stresu od zunaj v odnosu."
     },
     {
       "id": "14-freelancer-porocilo",

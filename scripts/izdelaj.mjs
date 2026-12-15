@@ -117,6 +117,7 @@ li::before{content:"";position:absolute;left:0;top:.42em;width:24px;height:24px;
 .velika{font-family:Sora;font-weight:800;font-size:150px;line-height:1;letter-spacing:-.04em;color:#f0bd4f;font-variant-numeric:tabular-nums}
 .velika.dolga{font-size:112px}
 .korak{font-family:Sora;font-weight:700;font-size:34px;width:76px;height:76px;border-radius:50%;display:grid;place-items:center;background:#f0bd4f;color:#14292a}
+.korak.siroka{width:auto;min-width:76px;padding:0 28px;border-radius:38px;font-size:30px;white-space:nowrap;justify-self:start;align-self:flex-start}
 .besedilo{font-size:40px;line-height:1.35;opacity:.9;max-width:880px}
 .slika{border-radius:28px;overflow:hidden;background:#fff;box-shadow:0 40px 80px -30px rgba(0,0,0,.55);align-self:center;display:flex}
 .slika img{display:block;max-width:100%;max-height:100%;object-fit:contain}
@@ -166,14 +167,14 @@ function vsebina(s, app, visoka) {
     `<div class="slika" style="max-height:${h}px"><img src="${zaslon(s.slika)}"></div>`;
   switch (s.tip) {
     case "naslov":
-      return `<div class="sredina">${s.nadnaslov ? `<p class="nad">${esc(s.nadnaslov)}</p>` : ""}<h1>${esc(s.naslov)}</h1>${s.podnaslov ? `<p class="pod">${esc(s.podnaslov)}</p>` : ""}${visoka ? "" : `<p class="puscica">→</p>`}</div>`;
+      return `<div class="sredina">${s.nadnaslov ? `<p class="nad">${esc(s.nadnaslov)}</p>` : ""}<h1>${poudari(s.naslov)}</h1>${s.podnaslov ? `<p class="pod">${esc(s.podnaslov)}</p>` : ""}${visoka ? "" : `<p class="puscica">→</p>`}</div>`;
     case "besedilo":
     case "seznam":
       return `<div class="sredina"><h2>${esc(s.naslov)}</h2><ul>${s.tocke.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></div>`;
     case "korak":
-      return `<div class="sredina"><span class="korak">${esc(s.stevilka)}</span><h2>${esc(s.naslov)}</h2><p class="besedilo">${esc(s.besedilo)}</p></div>`;
+      return `<div class="sredina"><span class="korak${String(s.stevilka).length > 3 ? " siroka" : ""}">${esc(s.stevilka)}</span><h2>${esc(s.naslov)}</h2><p class="besedilo">${esc(s.besedilo)}</p></div>`;
     case "stevilka":
-      return `<div class="sredina">${s.korak ? `<span class="korak">${esc(s.korak)}</span>` : ""}<p class="velika${s.stevilka.length > 9 ? " dolga" : ""}">${esc(s.stevilka)}</p><h2>${esc(s.naslov)}</h2><p class="besedilo">${esc(s.besedilo)}</p></div>`;
+      return `<div class="sredina">${s.korak ? `<span class="korak${String(s.korak).length > 3 ? " siroka" : ""}">${esc(s.korak)}</span>` : ""}<p class="velika${s.stevilka.length > 9 ? " dolga" : ""}">${esc(s.stevilka)}</p><h2>${esc(s.naslov)}</h2><p class="besedilo">${esc(s.besedilo)}</p></div>`;
     case "zaslon":
       return `<div class="sredina" style="gap:28px"><h2>${esc(s.naslov)}</h2><p class="besedilo">${esc(s.besedilo)}</p>${sl(visoka ? 1020 : 640)}</div>`;
     case "orodje":
@@ -377,6 +378,58 @@ const ura = (o) => {
 };
 if (!filter) fs.rmSync(poDnevih, { recursive: true, force: true });
 
+// Video iz prizorov: sličice (Playwright) → ffmpeg s prehodi → glasba ali govor z glasbo.
+async function izdelajVideo(o, scene, cilj, izhod, naslovnica = true) {
+  const tmp = fs.mkdtempSync(path.join(cilj, ".prizori-"));
+  const prizori = [];
+  for (const [i, s] of scene.entries()) {
+    const ime = path.join(tmp, String(i + 1).padStart(2, "0"));
+    const p = { slika: ime + ".png", trajanje: s.trajanje };
+    if (o.kratek) p.zoom = s.tip === "hook" ? 0.07 : 0.035;
+    const imaFoto = Boolean(s.foto) && !vir(s.foto)?.brez;
+    if (imaFoto) {
+      p.ozadje = ime + "-ozadje.png";
+      await izrisi(page, ozadjeHtml(s.foto, s.aplikacija ?? o.aplikacija), OZ_W, OZ_H, p.ozadje);
+    }
+    const html = stran(s, o.aplikacija, { w: 1080, h: 1920, prekrivni: imaFoto });
+    await izrisi(page, html, 1080, 1920, p.slika, imaFoto);
+    prizori.push(p);
+  }
+  if (naslovnica) await izrisi(
+    page,
+    stran(scene[0], o.aplikacija, { w: 1080, h: 1920 }),
+    1080,
+    1920,
+    path.join(cilj, "naslovnica.jpg"),
+  );
+  // Govor: vsak prizor dobi glas; prizor traja vsaj toliko, kot glas govori (+ kratek premor).
+  const segmenti = [];
+  if (o.govor) {
+    let zacetek = 0;
+    for (const [i, s] of scene.entries()) {
+      const wav = path.join(tmp, `govor-${i}.wav`);
+      const d = sintetiziraj(besediloGovora(s), wav);
+      prizori[i].trajanje = Math.max(s.trajanje ?? 2, d + 0.55);
+      segmenti.push({ wav, zacetek: zacetek + 0.2 });
+      zacetek += prizori[i].trajanje;
+    }
+  }
+  reel(prizori, path.join(cilj, izhod), o.kratek);
+  // Uvoz prek Metricoola ne doda zvoka iz knjižnice omrežja, zato ima reel našo glasbo v ozadju (in govor, če ga ima).
+  if (o.govor) dodajGovorInGlasbo(path.join(cilj, izhod), o, segmenti);
+  else dodajGlasbo(path.join(cilj, izhod), o);
+  fs.rmSync(tmp, { recursive: true, force: true });
+}
+
+// Strani carousela ali slike → prizori za Short (trajanje po vrsti strani, na koncu poziv).
+const TRAJANJE = { naslov: 2.8, hook: 2.6, besedilo: 3.4, seznam: 3.4, korak: 2.6, stevilka: 2.6, foto: 3.4, "foto-kartica": 3.2, zaslon: 3.2, orodje: 3.0, vprasanje: 3.0, shrani: 2.8, konec: 2.8 };
+function sceneShorta(o) {
+  const sc = o.strani.map((s) => ({ ...s, trajanje: s.trajanje ?? TRAJANJE[s.tip] ?? 2.8 }));
+  if (!["konec", "shrani"].includes(sc.at(-1).tip))
+    sc.push({ tip: "shrani", naslov: "Shrani si, da ne iščeš znova", besedilo: "Več na portalu.", cta: o.aplikacija === "optisejv" ? "portal.optisejv.si" : APP[o.aplikacija].url, trajanje: 2.6 });
+  return sc;
+}
+
 const brskalnik = await chromium.launch();
 const page = await brskalnik.newPage();
 for (const o of podatki.objave) {
@@ -390,45 +443,7 @@ for (const o of podatki.objave) {
     fs.copyFileSync(path.join(vmapa, `${o.video}-9x16.mp4`), path.join(cilj, "reel.mp4"));
     fs.copyFileSync(path.join(vmapa, "naslovnica-9x16.jpg"), path.join(cilj, "naslovnica.jpg"));
   } else if (o.vrsta === "reel") {
-    const tmp = fs.mkdtempSync(path.join(cilj, ".prizori-"));
-    const prizori = [];
-    for (const [i, s] of o.prizori.entries()) {
-      const ime = path.join(tmp, String(i + 1).padStart(2, "0"));
-      const p = { slika: ime + ".png", trajanje: s.trajanje };
-      if (o.kratek) p.zoom = s.tip === "hook" ? 0.07 : 0.035;
-      const imaFoto = Boolean(s.foto) && !vir(s.foto)?.brez;
-      if (imaFoto) {
-        p.ozadje = ime + "-ozadje.png";
-        await izrisi(page, ozadjeHtml(s.foto, s.aplikacija ?? o.aplikacija), OZ_W, OZ_H, p.ozadje);
-      }
-      const html = stran(s, o.aplikacija, { w: 1080, h: 1920, prekrivni: imaFoto });
-      await izrisi(page, html, 1080, 1920, p.slika, imaFoto);
-      prizori.push(p);
-    }
-    await izrisi(
-      page,
-      stran(o.prizori[0], o.aplikacija, { w: 1080, h: 1920 }),
-      1080,
-      1920,
-      path.join(cilj, "naslovnica.jpg"),
-    );
-    // Govor: vsak prizor dobi glas; prizor traja vsaj toliko, kot glas govori (+ kratek premor).
-    const segmenti = [];
-    if (o.govor) {
-      let zacetek = 0;
-      for (const [i, s] of o.prizori.entries()) {
-        const wav = path.join(tmp, `govor-${i}.wav`);
-        const d = sintetiziraj(besediloGovora(s), wav);
-        prizori[i].trajanje = Math.max(s.trajanje ?? 2, d + 0.55);
-        segmenti.push({ wav, zacetek: zacetek + 0.2 });
-        zacetek += prizori[i].trajanje;
-      }
-    }
-    reel(prizori, path.join(cilj, "reel.mp4"), o.kratek);
-    // Uvoz prek Metricoola ne doda zvoka iz knjižnice omrežja, zato ima reel našo glasbo v ozadju (in govor, če ga ima).
-    if (o.govor) dodajGovorInGlasbo(path.join(cilj, "reel.mp4"), o, segmenti);
-    else dodajGlasbo(path.join(cilj, "reel.mp4"), o);
-    fs.rmSync(tmp, { recursive: true, force: true });
+    await izdelajVideo(o, o.prizori, cilj, "reel.mp4");
   } else {
     for (const [i, s] of o.strani.entries()) {
       const stevec = o.strani.length > 1 ? `${i + 1}/${o.strani.length}` : "";
@@ -440,6 +455,8 @@ for (const o of podatki.objave) {
         path.join(cilj, `${String(i + 1).padStart(2, "0")}.jpg`),
       );
     }
+    // YouTube Shorts: iste strani kot kratek video z glasbo (short.mp4), da ima YouTube video vsak dan objave.
+    if (TIKTOK) await izdelajVideo(o, sceneShorta(o), cilj, "short.mp4", false);
   }
   fs.writeFileSync(
     path.join(cilj, "opis.txt"),

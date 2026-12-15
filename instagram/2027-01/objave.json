@@ -3,6 +3,72 @@
   "profil": "@optisejv",
   "objave": [
     {
+      "id": "v01-proracun-para",
+      "datum": "2027-01-02",
+      "ura": "11:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "aplikacija": "ritem",
+      "steber": "Kratki video",
+      "serija": "Vprašanje",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Novo leto, nov dogovor",
+          "naslov": "Imata *skupen* proračun za 2027?",
+          "podnaslov": "Štirje deli, deset minut na mesec",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Skupni dohodek",
+          "besedilo": "Kar pride na oba računa.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Skupni stroški",
+          "besedilo": "Po kategorijah, iz zadnjih dveh mesecev.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Varčevanje",
+          "besedilo": "Znesek, ki gre na stran najprej.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "4",
+          "naslov": "Osebni denar",
+          "besedilo": "O njem vsak odloča sam. To zmanjša največ prepirov.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Enkrat na mesec, *deset minut*",
+          "besedilo": "Sledi za nov nasvet vsak ponedeljek.",
+          "cta": "ritem.optisejv.si",
+          "trajanje": 2.6,
+          "govor": "Shrani si to in sledi za nov nasvet vsak ponedeljek."
+        }
+      ],
+      "zvok": "Mirna, optimistična instrumentalna glasba.",
+      "opis": "Imata skupen proračun za 2027? 💶\n\nMesečni proračun para ima štiri dele:\n1. skupni dohodek\n2. skupne stroške po kategorijah\n3. znesek za varčevanje\n4. osebni denar za vsakega\n\nSestavita ga iz zadnjih dveh mesecev porabe in ga enkrat na mesec v desetih minutah pregledata. Osebni denar, o katerem vsak odloča sam, zmanjša največ prepirov.\n\n🔖 Shrani in sledi za nov nasvet vsak ponedeljek.",
+      "kljucniki": [
+        "#optisejv",
+        "#proračun",
+        "#par",
+        "#novoleto",
+        "#finance"
+      ],
+      "alt": "Kratek video z govorom o štirih delih mesečnega proračuna para."
+    },
+    {
       "id": "01-januarski-seznam",
       "datum": "2027-01-04",
       "ura": "07:30",
@@ -229,6 +295,73 @@
       ],
       "alt": "Zimski gozd na Pohorju in besedilo o tem, zakaj vsako orodje OptiSejv nastane za en poklic.",
       "serija": "Iz Slovenije"
+    },
+    {
+      "id": "v02-zvisati-ceno",
+      "datum": "2027-01-10",
+      "ura": "18:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "aplikacija": "freelancer",
+      "steber": "Kratki video",
+      "serija": "Vprašanje",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Za freelancerje",
+          "naslov": "Je januar čas za *višjo* ceno?",
+          "podnaslov": "Da. Tako jo zvišaš brez izgube strank",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Enkrat na leto",
+          "besedilo": "Januar je naraven trenutek.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Mesec dni vnaprej",
+          "besedilo": "Stranke imajo čas za načrt.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Utemelji z vrednostjo",
+          "besedilo": "Ne z opravičilom.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "10 %",
+          "naslov": "Večina sprejme",
+          "besedilo": "Zvišanje do približno deset odstotkov.",
+          "trajanje": 2.4,
+          "govor": "Zvišanje do približno deset odstotkov večina strank sprejme brez težav."
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Napiši obvestilo *ta teden*",
+          "besedilo": "Sledi za nov nasvet vsak ponedeljek.",
+          "cta": "freelancer.optisejv.si",
+          "trajanje": 2.6,
+          "govor": "Shrani si to in sledi za nov nasvet vsak ponedeljek."
+        }
+      ],
+      "zvok": "Mirna, optimistična instrumentalna glasba.",
+      "opis": "Je januar čas za višjo ceno? 📈\n\nDa. Ceno zvišaj enkrat na leto, napovej jo vsaj mesec dni prej in jo utemelji z vrednostjo, ne z opravičilom.\n\nZvišanje do približno 10 % večina strank sprejme brez težav. Stranke, ki ne sprejmejo nobenega zvišanja, so pogosto tiste, ki se ne splačajo.\n\n🔖 Shrani in sledi za nov nasvet vsak ponedeljek.",
+      "kljucniki": [
+        "#optisejv",
+        "#freelancer",
+        "#sp",
+        "#cena",
+        "#urnapostavka"
+      ],
+      "alt": "Kratek video z govorom o tem, kako zvišati ceno storitev."
     },
     {
       "id": "04-freelancer-zvisaj-ceno",
@@ -485,6 +618,66 @@
       "serija": "Nasvet"
     },
     {
+      "id": "v03-kritika-prosnja",
+      "datum": "2027-01-17",
+      "ura": "18:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "aplikacija": "midva",
+      "steber": "Kratki video",
+      "serija": "Vprašanje",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Za pare",
+          "naslov": "Zakaj partner *ne* sliši tvoje prošnje?",
+          "podnaslov": "Ker zveni kot kritika",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "»Vedno si tako nemaren.«",
+          "odgovor": "Kritika napade osebo. Odgovor: obramba.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "»Prosim, pospravi posodo pred spanjem.«",
+          "odgovor": "Prošnja opiše dejanje. Odgovor: dejanje.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Prošnja ima tri dele",
+          "tocke": [
+            "kaj",
+            "zakaj",
+            "kdaj"
+          ],
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Ena prošnja *ta teden*",
+          "besedilo": "Sledi za nov nasvet vsak ponedeljek.",
+          "cta": "midva.optisejv.si",
+          "trajanje": 2.6,
+          "govor": "Shrani si to in sledi za nov nasvet vsak ponedeljek."
+        }
+      ],
+      "zvok": "Mehka, topla glasba.",
+      "opis": "Zakaj partner ne sliši tvoje prošnje? 💬\n\nKer pogosto zveni kot kritika.\n\n❌ »Vedno si tako nemaren.« (napade osebo, odgovor je obramba)\n✅ »Prosim, pospravi posodo pred spanjem, ker zjutraj rada začnem v čisti kuhinji.« (opiše dejanje, odgovor je dejanje)\n\nProšnja ima tri dele: kaj, zakaj in kdaj.\n\n🔖 Shrani in sledi za nov nasvet vsak ponedeljek.",
+      "kljucniki": [
+        "#optisejv",
+        "#odnosi",
+        "#par",
+        "#komunikacija",
+        "#prošnja"
+      ],
+      "alt": "Kratek video z govorom o razliki med kritiko in prošnjo."
+    },
+    {
       "id": "07-zidar-fotografija",
       "datum": "2027-01-18",
       "ura": "07:30",
@@ -687,6 +880,72 @@
       ],
       "alt": "Par se pogovarja v kuhinji; razlika med kritiko in prošnjo.",
       "serija": "Nasvet"
+    },
+    {
+      "id": "v04-prva-vadba",
+      "datum": "2027-01-24",
+      "ura": "18:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "aplikacija": "studio",
+      "steber": "Kratki video",
+      "serija": "Vprašanje",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Januarske novinke",
+          "naslov": "Zakaj nova stranka *ne* pride drugič?",
+          "podnaslov": "Prva vadba odloči",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Navodila pred obiskom",
+          "besedilo": "Kje, kaj prinese, kdaj naj pride.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Osebni sprejem",
+          "besedilo": "Ime, pozdrav, kratek ogled.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Prilagoditev med vadbo",
+          "besedilo": "Lažja različica vaj.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "4",
+          "naslov": "Sporočilo naslednji dan",
+          "besedilo": "S ponudbo paketa.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Pokliči po *dveh tednih*",
+          "besedilo": "Sledi za nov nasvet vsak ponedeljek.",
+          "cta": "studio.optisejv.si",
+          "trajanje": 2.6,
+          "govor": "Shrani si to in sledi za nov nasvet vsak ponedeljek."
+        }
+      ],
+      "zvok": "Mirna, optimistična instrumentalna glasba.",
+      "opis": "Zakaj nova stranka ne pride drugič? 🧘\n\nPrva vadba odloči, ali bo kupila paket. Pomagajo:\n1. jasna navodila pred obiskom\n2. osebni sprejem\n3. prilagoditev med vadbo\n4. sporočilo naslednji dan s ponudbo paketa\n\nČe se v dveh tednih ne vrne, jo pokliči ali ji piši.\n\n🔖 Shrani in sledi za nov nasvet vsak ponedeljek.",
+      "kljucniki": [
+        "#optisejv",
+        "#pilatesslovenija",
+        "#jogaslovenija",
+        "#vodenjestudia",
+        "#novestranke"
+      ],
+      "alt": "Kratek video z govorom o tem, kako prva vadba nove stranke vpliva na nakup paketa."
     },
     {
       "id": "10-freelancer-e-racuni",
@@ -915,6 +1174,70 @@
       ],
       "alt": "Bohinjsko jezero pozimi in besedilo: Manj administracije. Več časa za Bohinj ob nedeljah.",
       "serija": "Iz Slovenije"
+    },
+    {
+      "id": "v05-nalepka-medu",
+      "datum": "2027-01-31",
+      "ura": "18:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "aplikacija": "satje",
+      "steber": "Kratki video",
+      "serija": "Vprašanje",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Za čebelarje",
+          "naslov": "Kaj *mora* pisati na nalepki medu?",
+          "podnaslov": "Sedem podatkov",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Na nalepki",
+          "tocke": [
+            "ime živila (med ali vrsta)",
+            "neto količina",
+            "datum najboljše uporabe",
+            "oznaka serije"
+          ],
+          "trajanje": 3.4
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "In še",
+          "tocke": [
+            "ime in naslov čebelarja",
+            "država porekla"
+          ],
+          "trajanje": 2.8
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Vrsta medu?",
+          "odgovor": "Le, če med pretežno izvira iz te paše.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Preveri nalepke *pred* sezono",
+          "besedilo": "Sledi za nov nasvet vsak ponedeljek.",
+          "cta": "satje.optisejv.si",
+          "trajanje": 2.6,
+          "govor": "Shrani si to in sledi za nov nasvet vsak ponedeljek."
+        }
+      ],
+      "zvok": "Mirna, optimistična instrumentalna glasba.",
+      "opis": "Kaj mora pisati na nalepki medu? 🍯\n\n→ ime živila (»med« ali vrsta medu)\n→ neto količina\n→ datum najboljše uporabe\n→ oznaka serije\n→ ime in naslov nosilca dejavnosti\n→ država porekla\n\nVrsto medu navedeš le, če med pretežno izvira iz te paše. Zima je pravi čas, da nalepke pregledaš pred sezono.\n\n🔖 Shrani in sledi za nov nasvet vsak ponedeljek.",
+      "kljucniki": [
+        "#optisejv",
+        "#čebelarstvo",
+        "#med",
+        "#čebelar",
+        "#nalepka"
+      ],
+      "alt": "Kratek video z govorom o obveznih podatkih na nalepki medu."
     }
   ],
   "zgodbe": [

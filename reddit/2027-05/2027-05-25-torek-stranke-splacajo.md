@@ -11,7 +11,7 @@ Freelancerji: ste kdaj izračunali, koliko na uro vam dejansko prinese posamezna
 
 ## Besedilo
 
-Pred kratkim sem za zadnjih šest mesecev izračunal efektivno urno postavko po strankah in me je presenetilo.
+Izračun efektivne urne postavke po strankah za zadnjih šest mesecev pogosto preseneti.
 
 Postopek je preprost:
 
@@ -20,7 +20,7 @@ Postopek je preprost:
 3. prihodek ÷ ure = efektivna postavka
 4. povprečna zamuda pri plačilu
 
-Največja stranka po prometu se je izkazala za najslabšo po efektivni postavki, ker ima neskončno krogov popravkov in plačuje 30 dni po roku.
+Pogosto se izkaže, da je največja stranka po prometu najslabša po efektivni postavki, ker ima veliko krogov popravkov in plačuje po roku.
 
 Možnosti so potem višja cena, drugačni pogoji (predujem, omejeno število popravkov) ali slovo.
 

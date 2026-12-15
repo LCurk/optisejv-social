@@ -1,0 +1,1008 @@
+{
+  "mesec": "2027-07",
+  "profil": "@optisejv",
+  "objave": [
+    {
+      "id": "01-cena-projekta",
+      "datum": "2027-07-01",
+      "ura": "12:00",
+      "vrsta": "reel",
+      "aplikacija": "freelancer",
+      "steber": "Orodje",
+      "serija": "Orodje tedna",
+      "prizori": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Pred poletnimi ponudbami",
+          "naslov": "Popust, ki te *stane*",
+          "podnaslov": "Izračun s primerom",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "2.160 €",
+          "naslov": "Cena projekta",
+          "besedilo": "40 ur po 45 €, z 20 % rezerve: 48 ur.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "1.944 €",
+          "naslov": "Z 10 % popusta",
+          "besedilo": "Stranka je vesela.",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "40,50 €",
+          "naslov": "Tvoja dejanska postavka",
+          "besedilo": "Namesto 45 € na uro.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "orodje",
+          "nadnaslov": "Brezplačno",
+          "aplikacija": "freelancer",
+          "naslov": "Kalkulator cene projekta",
+          "besedilo": "Ure, rezerva, popust in DDV.",
+          "pot": "freelancer/orodja/kalkulator-cene-projekta",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "konec",
+          "naslov": "Freelancer: ponudbe, ure in računi",
+          "cta": "freelancer.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "zvok": "Lahkotna glasba z utripom.",
+      "opis": "Popust, ki te stane 💸\n\nProjekt oceniš na 40 ur po 45 €. Z 20 % rezerve je to 48 ur in 2.160 €.\nČe ponudiš 10 % popusta, je cena 1.944 €, tvoja dejanska postavka pa pade na 40,50 € na uro.\n\nPreden ponudiš popust, preveri, koliko te stane.\n\nBrezplačno orodje: portal.optisejv.si/freelancer/orodja/kalkulator-cene-projekta",
+      "kljucniki": [
+        "#optisejv",
+        "#freelancer",
+        "#sp",
+        "#ponudba",
+        "#cena"
+      ],
+      "alt": "Reel z izračunom cene projekta in vpliva popusta na urno postavko."
+    },
+    {
+      "id": "02-soca-julij",
+      "datum": "2027-07-03",
+      "ura": "18:00",
+      "vrsta": "slika",
+      "aplikacija": "optisejv",
+      "steber": "Znamka",
+      "serija": "Iz Slovenije",
+      "strani": [
+        {
+          "tip": "foto",
+          "foto": "soca",
+          "nadnaslov": "Iz Slovenije",
+          "naslov": "Poletje ob Soči",
+          "besedilo": "Delo počaka do ponedeljka.",
+          "velik": true
+        }
+      ],
+      "opis": "Julij ob Soči 💚\n\nTa teden smo govorili o ponudbah in popustih. V ponedeljek začnemo teden za studie: poletni urnik.\n\nLep vikend!",
+      "kljucniki": [
+        "#optisejv",
+        "#soča",
+        "#slovenija",
+        "#poletje",
+        "#vikend"
+      ],
+      "alt": "Reka Soča poleti."
+    },
+    {
+      "id": "03-poletni-urnik",
+      "datum": "2027-07-05",
+      "ura": "07:30",
+      "vrsta": "carousel",
+      "aplikacija": "studio",
+      "steber": "Nasvet",
+      "serija": "Nasvet",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Teden za studie",
+          "naslov": "Poletni urnik *brez* prekrivanj",
+          "podnaslov": "Trije viri sporov"
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Najprej najbolj zasedeni termini",
+          "besedilo": "Zgodnje jutro in večer.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Preveri inštruktorja",
+          "besedilo": "Nihče ne more biti na dveh vadbah.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Preveri prostor in naprave",
+          "besedilo": "Reformer je vedno v isti dvorani.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Poletje",
+          "tocke": [
+            "sezonski urnik vnesi kot ločeno obdobje",
+            "september se vrne sam"
+          ],
+          "trajanje": 3.0
+        },
+        {
+          "tip": "konec",
+          "naslov": "Studio: urnik, rezervacije in paketi",
+          "cta": "studio.optisejv.si"
+        }
+      ],
+      "opis": "Poletni urnik brez prekrivanj ☀️\n\nUrnik sestaviš iz ponavljajočih se terminov, vsak ima vrsto vadbe, inštruktorja, prostor in kapaciteto.\n\n1. najprej postavi najbolj zasedene termine (zgodnje jutro, večer)\n2. preveri tri vire prekrivanj: inštruktorja, prostor in naprave\n3. poletni urnik vnesi kot ločeno obdobje, da se septembra vrne prejšnji\n\nTa teden je teden za studie: v torek o paketih čez poletje.\n\n🔖 Shrani za pozneje.",
+      "kljucniki": [
+        "#optisejv",
+        "#pilatesslovenija",
+        "#jogaslovenija",
+        "#vodenjestudia",
+        "#urnik"
+      ],
+      "alt": "Trije koraki za poletni urnik studia brez prekrivanj."
+    },
+    {
+      "id": "04-paket-poletje",
+      "datum": "2027-07-06",
+      "ura": "19:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "aplikacija": "studio",
+      "steber": "Kratki video",
+      "serija": "60 sekund",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Paket čez poletje",
+          "naslov": "Bo karta *propadla* na dopustu?",
+          "podnaslov": "Izračunaj, preden se zgodi",
+          "trajanje": 2.0,
+          "govor": "Bo stranki karta propadla med dopustom? Izračunaj, preden se zgodi."
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "8 tednov",
+          "naslov": "Veljavnost karte",
+          "besedilo": "10 obiskov, začeta 1. novembra.",
+          "trajanje": 2.4,
+          "govor": "Karta za deset obiskov velja osem tednov."
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "26. 12.",
+          "naslov": "Zadnji dan",
+          "besedilo": "Če začne 1. novembra.",
+          "trajanje": 2.2,
+          "govor": "Če jo stranka začne prvega novembra, velja do šestindvajsetega decembra."
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Pravilo",
+          "tocke": [
+            "na začetku zadoščata dva obiska na teden",
+            "pri več kot treh na teden predlagaj podaljšanje"
+          ],
+          "trajanje": 3.0,
+          "govor": "Na začetku zadoščata dva obiska na teden. Če bi moral priti več kot trikrat na teden, predlagaj podaljšanje."
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Povej stranki *pravočasno*",
+          "besedilo": "V četrtek: brezplačno orodje za to.",
+          "cta": "studio.optisejv.si",
+          "trajanje": 2.6,
+          "govor": "Povej stranki pravočasno. V četrtek pokažemo orodje za to."
+        }
+      ],
+      "zvok": "Hiter, ritmičen zvok.",
+      "opis": "Bo stranki karta propadla med dopustom? 🏖️\n\nPrimer: karta za 10 obiskov z veljavnostjo 8 tednov, začeta 1. novembra, velja do vključno 26. decembra. Na začetku zadoščata dva obiska na teden.\n\nKo bi stranka morala priti več kot trikrat na teden, ji predlagaj podaljšanje. Poleti se to zgodi hitro.\n\n🔖 Shrani. V četrtek pokažemo brezplačno orodje za to.",
+      "kljucniki": [
+        "#optisejv",
+        "#pilatesslovenija",
+        "#vodenjestudia",
+        "#paketi",
+        "#jogaslovenija"
+      ],
+      "alt": "Kratek video z govorom o veljavnosti karte za vadbe čez poletje."
+    },
+    {
+      "id": "05-veljavnost-paketa",
+      "datum": "2027-07-08",
+      "ura": "12:00",
+      "vrsta": "reel",
+      "aplikacija": "studio",
+      "steber": "Orodje",
+      "serija": "Orodje tedna",
+      "prizori": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Orodje tedna",
+          "naslov": "Do kdaj velja *ta* karta?",
+          "podnaslov": "Odgovor v 5 sekundah",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Vpišeš",
+          "tocke": [
+            "prvi dan paketa",
+            "veljavnost v tednih",
+            "število obiskov in porabljene"
+          ],
+          "trajanje": 3.0
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Dobiš",
+          "tocke": [
+            "zadnji dan veljavnosti",
+            "koliko obiskov in dni ostane",
+            "kolikokrat na teden mora priti"
+          ],
+          "trajanje": 3.2
+        },
+        {
+          "tip": "orodje",
+          "nadnaslov": "Brezplačno",
+          "aplikacija": "studio",
+          "naslov": "Kalkulator veljavnosti paketa",
+          "besedilo": "Predlaga podaljšanje, ko je treba.",
+          "pot": "studio/orodja/kalkulator-veljavnosti-paketa",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "konec",
+          "naslov": "Studio: paketi z jasno veljavnostjo",
+          "cta": "studio.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "zvok": "Lahkotna glasba z utripom.",
+      "opis": "Do kdaj velja ta karta? 🎟️\n\nVpišeš prvi dan paketa, veljavnost v tednih, število obiskov in porabljene obiske. Kalkulator pove zadnji dan veljavnosti, koliko obiskov in dni ostane ter kolikokrat na teden mora stranka priti. Pri več kot treh obiskih na teden predlaga podaljšanje.\n\nBrezplačno orodje: portal.optisejv.si/studio/orodja/kalkulator-veljavnosti-paketa",
+      "kljucniki": [
+        "#optisejv",
+        "#pilatesslovenija",
+        "#vodenjestudia",
+        "#paketi",
+        "#jogaslovenija"
+      ],
+      "alt": "Reel s predstavitvijo kalkulatorja veljavnosti paketa za studie."
+    },
+    {
+      "id": "06-velika-planina-julij",
+      "datum": "2027-07-10",
+      "ura": "18:00",
+      "vrsta": "slika",
+      "aplikacija": "optisejv",
+      "steber": "Znamka",
+      "serija": "Iz Slovenije",
+      "strani": [
+        {
+          "tip": "foto",
+          "foto": "velika-planina",
+          "nadnaslov": "Iz Slovenije",
+          "naslov": "Planina v juliju",
+          "besedilo": "Teden za studie je za nami.",
+          "velik": true
+        }
+      ],
+      "opis": "Velika planina v juliju 🐄\n\nNaslednji teden je teden za gradbince: v ponedeljek, zakaj je pribitek 25 % premalo.\n\nLep vikend!",
+      "kljucniki": [
+        "#optisejv",
+        "#velikaplanina",
+        "#slovenija",
+        "#poletje",
+        "#planine"
+      ],
+      "alt": "Pastirske koče na Veliki planini poleti."
+    },
+    {
+      "id": "07-marza-pribitek",
+      "datum": "2027-07-12",
+      "ura": "07:30",
+      "vrsta": "carousel",
+      "aplikacija": "zidar",
+      "steber": "Nasvet",
+      "serija": "Nasvet",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Teden za gradbince",
+          "naslov": "Marža ali pribitek: *25 %* ni 25 %",
+          "podnaslov": "Najdražja zmeda v ponudbah"
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "8.000 €",
+          "naslov": "Stroški",
+          "besedilo": "Delo, material, podizvajalci.",
+          "trajanje": 2.4,
+          "korak": "Primer"
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "10.000 €",
+          "naslov": "Cena s 25 % pribitka",
+          "besedilo": "Marža je samo 20 %.",
+          "trajanje": 2.4,
+          "korak": "Pribitek"
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "10.667 €",
+          "naslov": "Cena za 25 % marže",
+          "besedilo": "Razlika: 667 € na projekt.",
+          "trajanje": 2.4,
+          "korak": "Marža"
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Zakaj je pomembno",
+          "tocke": [
+            "pribitek računaš od stroškov",
+            "maržo od cene",
+            "zamenjava pomeni prenizko ponudbo"
+          ],
+          "trajanje": 3.0
+        },
+        {
+          "tip": "konec",
+          "naslov": "Zidar: ponudbe, dnevnik in situacije",
+          "cta": "zidar.optisejv.si"
+        }
+      ],
+      "opis": "Marža ali pribitek: 25 % ni 25 % 🧮\n\nPrimer: stroški 8.000 €.\n→ 25 % pribitka: cena 10.000 €, marža pa samo 20 %\n→ za 25 % marže mora biti cena 10.667 €\n\nPribitek računaš od stroškov, maržo od cene. Zamenjava pomeni prenizko ponudbo.\n\nTa teden je teden za gradbince: v torek, koliko vreč ometa naročiti.\n\n🔖 Shrani za pozneje.",
+      "kljucniki": [
+        "#optisejv",
+        "#gradbeništvo",
+        "#marža",
+        "#ponudba",
+        "#izvajalec"
+      ],
+      "alt": "Razlika med maržo in pribitkom na primeru 8.000 € stroškov."
+    },
+    {
+      "id": "08-vrece-ometa",
+      "datum": "2027-07-13",
+      "ura": "19:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "aplikacija": "zidar",
+      "steber": "Kratki video",
+      "serija": "60 sekund",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "80 m² ometa",
+          "naslov": "Koliko *vreč* naročiti?",
+          "podnaslov": "Ne na oko",
+          "trajanje": 2.0,
+          "govor": "Koliko vreč ometa naročiti za osemdeset kvadratnih metrov? Ne na oko."
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "15 mm",
+          "naslov": "Debelina ometa",
+          "besedilo": "Po tehničnem listu: 1,4 kg na m² in mm.",
+          "trajanje": 2.6,
+          "govor": "Omet je debel petnajst milimetrov, poraba je ena cela štiri kilograma na kvadratni meter in milimeter."
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "1.680 kg",
+          "naslov": "Suhe mešanice",
+          "besedilo": "80 m² × 15 mm × 1,4 kg.",
+          "trajanje": 2.4,
+          "govor": "To je tisoč šeststo osemdeset kilogramov suhe mešanice."
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "56 vreč",
+          "naslov": "Po 30 kg",
+          "besedilo": "Brez druge vožnje.",
+          "trajanje": 2.2,
+          "govor": "Ali šestinpetdeset vreč po trideset kilogramov."
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Porabo vzemi iz *tehničnega lista*",
+          "besedilo": "V četrtek: brezplačno orodje za to.",
+          "cta": "zidar.optisejv.si",
+          "trajanje": 2.6,
+          "govor": "Porabo vedno vzemi iz tehničnega lista. V četrtek pokažemo orodje."
+        }
+      ],
+      "zvok": "Hitra elektronska glasba.",
+      "opis": "Koliko vreč ometa naročiti? 🧱\n\nPrimer: 80 m² ometa debeline 15 mm pri porabi 1,4 kg na m² in mm\n→ 1.680 kg suhe mešanice\n→ 56 vreč po 30 kg\n\nPorabo vzemi iz tehničnega lista izdelka.\n\n🔖 Shrani. V četrtek pokažemo brezplačno orodje za to.",
+      "kljucniki": [
+        "#optisejv",
+        "#gradbeništvo",
+        "#omet",
+        "#gradbišče",
+        "#obnova"
+      ],
+      "alt": "Kratek video z govorom o izračunu vreč ometa."
+    },
+    {
+      "id": "09-naklon",
+      "datum": "2027-07-15",
+      "ura": "12:00",
+      "vrsta": "reel",
+      "aplikacija": "zidar",
+      "steber": "Orodje",
+      "serija": "Orodje tedna",
+      "prizori": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Orodje tedna",
+          "naslov": "Odstotki ali *stopinje*?",
+          "podnaslov": "Kalkulator naklona",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "24 cm",
+          "naslov": "Padec kanalizacije",
+          "besedilo": "2 % na 12 m = 1,15 stopinje.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "57,7 %",
+          "naslov": "Streha s 30°",
+          "besedilo": "Isti naklon, drug zapis.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Uporabno za",
+          "tocke": [
+            "kanalizacijo in odtoke",
+            "balkone in terase",
+            "klančine in strehe"
+          ],
+          "trajanje": 2.8
+        },
+        {
+          "tip": "orodje",
+          "nadnaslov": "Brezplačno",
+          "aplikacija": "zidar",
+          "naslov": "Kalkulator naklona",
+          "besedilo": "Odstotki, stopinje in padec v cm.",
+          "pot": "zidar/orodja/kalkulator-naklona",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "konec",
+          "naslov": "Zidar: orodja za gradbišče",
+          "cta": "zidar.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "zvok": "Hitra elektronska glasba.",
+      "opis": "Odstotki ali stopinje? 📐\n\n→ kanalizacija z 2 % naklona na 12 m ima 24 cm padca, kar je 1,15 stopinje\n→ streha s 30 stopinjami ima 57,7 % naklona\n\nUporabno za kanalizacijo, odtoke, balkone, terase, klančine in strehe.\n\nBrezplačno orodje: portal.optisejv.si/zidar/orodja/kalkulator-naklona",
+      "kljucniki": [
+        "#optisejv",
+        "#gradbeništvo",
+        "#naklon",
+        "#streha",
+        "#kanalizacija"
+      ],
+      "alt": "Reel s predstavitvijo kalkulatorja naklona."
+    },
+    {
+      "id": "10-triglav-julij",
+      "datum": "2027-07-17",
+      "ura": "18:00",
+      "vrsta": "slika",
+      "aplikacija": "optisejv",
+      "steber": "Znamka",
+      "serija": "Iz Slovenije",
+      "strani": [
+        {
+          "tip": "foto",
+          "foto": "triglav-jutro",
+          "nadnaslov": "Iz Slovenije",
+          "naslov": "Jutro pod Triglavom",
+          "besedilo": "Kdo gre letos gor?",
+          "velik": true
+        }
+      ],
+      "opis": "Jutro pod Triglavom 🏔️\n\nNaslednji teden: dopust v dvoje. V ponedeljek, kako sestaviti proračun para, ki ne sproža prepirov.\n\nLep vikend!",
+      "kljucniki": [
+        "#optisejv",
+        "#triglav",
+        "#slovenija",
+        "#planine",
+        "#poletje"
+      ],
+      "alt": "Triglav v jutranji svetlobi."
+    },
+    {
+      "id": "11-proracun-para",
+      "datum": "2027-07-19",
+      "ura": "07:30",
+      "vrsta": "carousel",
+      "aplikacija": "ritem",
+      "steber": "Nasvet",
+      "serija": "Nasvet",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Teden za pare",
+          "naslov": "Koliko ostane *vsakemu*?",
+          "podnaslov": "Proračun para s primerom"
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "2.900 €",
+          "naslov": "Skupni dohodek",
+          "besedilo": "Ana 1.600 €, Luka 1.300 €.",
+          "trajanje": 2.4,
+          "korak": "Primer"
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "61 %",
+          "naslov": "Skupni stroški",
+          "besedilo": "1.780 € za stanovanje, hrano, prevoz, naročnine.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "290 €",
+          "naslov": "Varčevanje",
+          "besedilo": "10 % skupnega dohodka.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "415 €",
+          "naslov": "Vsakemu zase",
+          "besedilo": "O tem denarju vsak odloča sam.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "konec",
+          "naslov": "Ritem: opravila, dogovori in stroški za dva",
+          "cta": "ritem.optisejv.si"
+        }
+      ],
+      "opis": "Koliko ostane vsakemu? 💶\n\nPrimer: Ana zasluži 1.600 €, Luka 1.300 €.\n→ skupni stroški 1.780 €, kar je 61 % dohodka\n→ varčujeta 10 %, torej 290 €\n→ vsakemu za osebno porabo ostane 415 €\n\nOsebni denar, o katerem vsak odloča sam, zmanjša največ prepirov.\n\nTa teden je teden za pare: v torek, kdo komu dolguje po dopustu.\n\n🔖 Shrani za pozneje.",
+      "kljucniki": [
+        "#optisejv",
+        "#par",
+        "#proračun",
+        "#finance",
+        "#dopust"
+      ],
+      "alt": "Primer mesečnega proračuna para z osebnim denarjem za vsakega."
+    },
+    {
+      "id": "12-kdo-dolguje",
+      "datum": "2027-07-20",
+      "ura": "19:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "aplikacija": "ritem",
+      "steber": "Kratki video",
+      "serija": "60 sekund",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Po dopustu",
+          "naslov": "Kdo komu *dolguje*?",
+          "podnaslov": "Brez Excela in prepira",
+          "trajanje": 2.0,
+          "govor": "Po dopustu. Kdo komu dolguje? Brez Excela in brez prepira."
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "148,30 €",
+          "naslov": "Skupni računi",
+          "besedilo": "Ana 64,30 € in 12 €, Luka 23,10 € in 48,90 €.",
+          "trajanje": 2.8,
+          "govor": "Skupni računi so znašali sto oseminštirideset evrov in trideset centov."
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "2,15 €",
+          "naslov": "Luka nakaže Ani",
+          "besedilo": "Pri enaki delitvi.",
+          "trajanje": 2.4,
+          "govor": "Pri enaki delitvi Luka nakaže Ani dva evra in petnajst centov."
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Različna dohodka?",
+          "odgovor": "Deluje tudi sorazmerna delitev.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Poravnajta *isti dan*",
+          "besedilo": "V četrtek: brezplačno orodje za to.",
+          "cta": "ritem.optisejv.si",
+          "trajanje": 2.6,
+          "govor": "Poravnajta isti dan. V četrtek pokažemo orodje za dolgo vožnjo."
+        }
+      ],
+      "zvok": "Hiter, ritmičen zvok.",
+      "opis": "Po dopustu: kdo komu dolguje? 🧾\n\nPrimer: Ana je plačala 64,30 € in 12 €, Luka 23,10 € in 48,90 €. Skupaj 148,30 €.\nPri enaki delitvi Luka nakaže Ani 2,15 €.\n\nKalkulator »Kdo komu dolguje« na portalu deluje za enako ali sorazmerno delitev.\n\n🔖 Shrani. V četrtek pokažemo brezplačno orodje za to.",
+      "kljucniki": [
+        "#optisejv",
+        "#par",
+        "#dopust",
+        "#finance",
+        "#skupnistroški"
+      ],
+      "alt": "Kratek video z govorom o poravnavi skupnih stroškov po dopustu."
+    },
+    {
+      "id": "13-vprasanja-voznja",
+      "datum": "2027-07-22",
+      "ura": "12:00",
+      "vrsta": "reel",
+      "aplikacija": "midva",
+      "steber": "Orodje",
+      "serija": "Orodje tedna",
+      "prizori": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Za dolgo vožnjo",
+          "naslov": "Tri vprašanja *namesto* radia",
+          "podnaslov": "Vprašanja za pogovor",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Izberita temo",
+          "tocke": [
+            "bolje se spoznati",
+            "midva",
+            "prihodnost",
+            "težji pogovori"
+          ],
+          "trajanje": 3.2
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Pravila",
+          "tocke": [
+            "eden vpraša, drugi odgovori",
+            "nato zamenjata",
+            "ko zmanjka, nova vprašanja"
+          ],
+          "trajanje": 3.0
+        },
+        {
+          "tip": "orodje",
+          "nadnaslov": "Brezplačno",
+          "aplikacija": "midva",
+          "naslov": "Vprašanja za pogovor",
+          "besedilo": "Primerno za vožnjo, večer brez telefonov ali tedenski pogovor.",
+          "pot": "midva/orodja/vprasanja-za-pogovor",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "konec",
+          "naslov": "Midva: za pare, ki se želijo slišati",
+          "cta": "midva.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "zvok": "Mehka, topla glasba.",
+      "opis": "Tri vprašanja namesto radia 🚗\n\nNa dolgi vožnji na dopust izberita temo (bolje se spoznati, midva, prihodnost ali težji pogovori) in orodje predlaga tri vprašanja. Eden vpraša, drugi odgovori, nato zamenjata.\n\nBrezplačno orodje: portal.optisejv.si/midva/orodja/vprasanja-za-pogovor",
+      "kljucniki": [
+        "#optisejv",
+        "#par",
+        "#dopust",
+        "#odnosi",
+        "#pogovor"
+      ],
+      "alt": "Reel s predstavitvijo orodja vprašanja za pogovor za pare."
+    },
+    {
+      "id": "14-pohorje-julij",
+      "datum": "2027-07-24",
+      "ura": "18:00",
+      "vrsta": "slika",
+      "aplikacija": "optisejv",
+      "steber": "Znamka",
+      "serija": "Iz Slovenije",
+      "strani": [
+        {
+          "tip": "foto",
+          "foto": "pohorje-gozd",
+          "nadnaslov": "Iz Slovenije",
+          "naslov": "Senca na Pohorju",
+          "besedilo": "Ko je zunaj 30 stopinj.",
+          "velik": true
+        }
+      ],
+      "opis": "Senca na Pohorju 🌲\n\nNaslednji teden je teden za freelancerje: v ponedeljek, zakaj beležiti tudi ure, ki jih ne zaračunaš.\n\nLep vikend!",
+      "kljucniki": [
+        "#optisejv",
+        "#pohorje",
+        "#slovenija",
+        "#poletje",
+        "#gozd"
+      ],
+      "alt": "Gozd na Pohorju."
+    },
+    {
+      "id": "15-belezenje-ur",
+      "datum": "2027-07-26",
+      "ura": "07:30",
+      "vrsta": "carousel",
+      "aplikacija": "freelancer",
+      "steber": "Nasvet",
+      "serija": "Nasvet",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Teden za freelancerje",
+          "naslov": "Beleži *tudi* ure, ki jih ne zaračunaš",
+          "podnaslov": "Zakaj in kako"
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Vse ure",
+          "besedilo": "Tudi pri pavšalnih projektih.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Vezane na projekt in nalogo",
+          "besedilo": "Ne »delo za stranko«.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Sproti",
+          "besedilo": "S časovnikom ali takoj po delu.",
+          "trajanje": 2.4
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "Iz zapisov izveš",
+          "tocke": [
+            "efektivno postavko po strankah",
+            "delež nezaračunljivega časa",
+            "kako dobro ocenjuješ obseg"
+          ],
+          "trajanje": 3.0
+        },
+        {
+          "tip": "konec",
+          "naslov": "Freelancer: ure, projekti in računi",
+          "cta": "freelancer.optisejv.si"
+        }
+      ],
+      "opis": "Beleži tudi ure, ki jih ne zaračunaš ⏱️\n\n1. vse ure, tudi pri pavšalnih projektih\n2. vezane na projekt in nalogo\n3. sproti s časovnikom ali takoj po delu\n\nIz zapisov izveš efektivno urno postavko po projektih in strankah, delež nezaračunljivega časa in kako dobro ocenjuješ obseg dela.\n\nTa teden je teden za freelancerje: v torek primer projekta, ki je vzel 60 ur namesto 40.\n\n🔖 Shrani za pozneje.",
+      "kljucniki": [
+        "#optisejv",
+        "#freelancer",
+        "#sp",
+        "#produktivnost",
+        "#ure"
+      ],
+      "alt": "Trije koraki za beleženje ur pri freelancerju."
+    },
+    {
+      "id": "16-efektivna",
+      "datum": "2027-07-27",
+      "ura": "19:00",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "aplikacija": "freelancer",
+      "steber": "Kratki video",
+      "serija": "60 sekund",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Projekt za 2.400 €",
+          "naslov": "Načrt 40 ur. *Porabil* 60.",
+          "podnaslov": "Koliko si zaslužil?",
+          "trajanje": 2.0,
+          "govor": "Projekt za dva tisoč štiristo evrov. Načrtoval si štirideset ur, porabil šestdeset. Koliko si zaslužil?"
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "60 €",
+          "naslov": "Načrtovana postavka",
+          "besedilo": "2.400 € za 40 ur.",
+          "trajanje": 2.2,
+          "govor": "Načrtoval si šestdeset evrov na uro."
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "40 €",
+          "naslov": "Dejanska postavka",
+          "besedilo": "Za 60 ur. Tretjino manj.",
+          "trajanje": 2.4,
+          "govor": "Dejansko je to štirideset evrov na uro. Tretjino manj."
+        },
+        {
+          "tip": "stevilka",
+          "stevilka": "2.700 €",
+          "naslov": "Pri 45 € na uro",
+          "besedilo": "Toliko bi zaračunal za 60 ur.",
+          "trajanje": 2.4,
+          "govor": "Pri ciljni postavki petinštirideset evrov bi za šestdeset ur zaračunal dva tisoč sedemsto evrov."
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Primerjaj *načrt in dejanske* ure",
+          "besedilo": "V četrtek: brezplačno orodje za to.",
+          "cta": "freelancer.optisejv.si",
+          "trajanje": 2.6,
+          "govor": "Po vsakem projektu primerjaj načrt in dejanske ure. V četrtek pokažemo, kako napisati ponudbo, da se to ne ponovi."
+        }
+      ],
+      "zvok": "Hiter, ritmičen zvok.",
+      "opis": "Projekt za 2.400 €. Načrt 40 ur. Porabil si 60. 😬\n\n→ načrtovana postavka: 60 € na uro\n→ dejanska: 40 € na uro, tretjino manj\n→ pri ciljni postavki 45 € bi za 60 ur zaračunal 2.700 €\n\nPo vsakem projektu primerjaj načrtovane in dejanske ure.\n\n🔖 Shrani. V četrtek pokažemo brezplačno orodje za to.",
+      "kljucniki": [
+        "#optisejv",
+        "#freelancer",
+        "#sp",
+        "#urnapostavka",
+        "#projekti"
+      ],
+      "alt": "Kratek video z govorom o efektivni urni postavki projekta."
+    },
+    {
+      "id": "17-ponudba-7-delov",
+      "datum": "2027-07-29",
+      "ura": "12:00",
+      "vrsta": "reel",
+      "aplikacija": "freelancer",
+      "steber": "Orodje",
+      "serija": "Orodje tedna",
+      "prizori": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Orodje tedna",
+          "naslov": "Ponudba, ki jo stranka razume *v minuti*",
+          "podnaslov": "Sedem delov",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "V ponudbi",
+          "tocke": [
+            "povzetek v dveh stavkih",
+            "obseg dela",
+            "postavke s cenami iz cenika",
+            "roki"
+          ],
+          "trajanje": 3.2
+        },
+        {
+          "tip": "besedilo",
+          "naslov": "In še",
+          "tocke": [
+            "kaj ni vključeno",
+            "plačilni pogoji",
+            "veljavnost"
+          ],
+          "trajanje": 2.8
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Ko jo sprejme?",
+          "odgovor": "Postane projekt z istimi postavkami.",
+          "trajanje": 2.6
+        },
+        {
+          "tip": "orodje",
+          "nadnaslov": "Brezplačno",
+          "aplikacija": "freelancer",
+          "naslov": "Generator ponudbe",
+          "besedilo": "Jasen obseg, popravki in pogoji plačila.",
+          "pot": "freelancer/orodja/generator-ponudbe",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "konec",
+          "naslov": "Freelancer: od ponudbe do računa",
+          "cta": "freelancer.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "zvok": "Lahkotna glasba z utripom.",
+      "opis": "Ponudba, ki jo stranka razume v minuti 📄\n\nSedem delov: povzetek v dveh stavkih, obseg dela, postavke s cenami iz cenika, roki, kaj ni vključeno, plačilni pogoji in veljavnost.\n\nKo jo stranka sprejme, naj postane projekt z istimi postavkami.\n\nBrezplačno orodje: portal.optisejv.si/freelancer/orodja/generator-ponudbe",
+      "kljucniki": [
+        "#optisejv",
+        "#freelancer",
+        "#sp",
+        "#ponudba",
+        "#stranke"
+      ],
+      "alt": "Reel o sedmih delih dobre ponudbe in generatorju ponudbe."
+    },
+    {
+      "id": "18-ljubljana-julij",
+      "datum": "2027-07-31",
+      "ura": "18:00",
+      "vrsta": "slika",
+      "aplikacija": "optisejv",
+      "steber": "Znamka",
+      "serija": "Iz Slovenije",
+      "strani": [
+        {
+          "tip": "foto",
+          "foto": "ljubljana-grad",
+          "nadnaslov": "Iz Slovenije",
+          "naslov": "Poletni večer v Ljubljani",
+          "besedilo": "Julij je za nami.",
+          "velik": true
+        }
+      ],
+      "opis": "Poletni večer v Ljubljani 🏰\n\nAvgust začnemo s tednom za čebelarje: v ponedeljek, zazimitev v petih korakih.\n\nLep vikend!",
+      "kljucniki": [
+        "#optisejv",
+        "#ljubljana",
+        "#slovenija",
+        "#poletje",
+        "#vikend"
+      ],
+      "alt": "Ljubljanski grad poleti zvečer."
+    }
+  ],
+  "zgodbe": [
+    {
+      "id": "z01-dopust",
+      "datum": "2027-07-05",
+      "naslov": "Poletje",
+      "besedilo": "Boš letos res izklopil telefon na dopustu?",
+      "nalepka": "Anketa: Ja · Ne · Poskusil bom",
+      "aplikacija": "optisejv"
+    },
+    {
+      "id": "z02-marza",
+      "datum": "2027-07-12",
+      "naslov": "Kviz za gradbince",
+      "besedilo": "Stroški 8.000 €, pribitek 25 %. Kolikšna je marža?",
+      "nalepka": "Kviz: 25 % · 20 % ✓ · 30 %",
+      "aplikacija": "zidar"
+    },
+    {
+      "id": "z03-voznja",
+      "datum": "2027-07-22",
+      "naslov": "Na poti na dopust",
+      "besedilo": "Kaj počneta na dolgi vožnji?",
+      "nalepka": "Anketa: Glasba · Pogovor · Podcast",
+      "aplikacija": "midva"
+    },
+    {
+      "id": "z04-ure",
+      "datum": "2027-07-26",
+      "naslov": "Za freelancerje",
+      "besedilo": "Beležiš ure sproti?",
+      "nalepka": "Anketa: Vedno · Včasih · Nikoli",
+      "aplikacija": "freelancer"
+    }
+  ]
+}

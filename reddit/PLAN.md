@@ -17,3 +17,7 @@ Objavljaš ročno (Reddit nima uvoza v Metricool ali Buffer). Pred prvo objavo v
 | 2027-05-25 (torek) | 20:00 | r/Slovenia | Freelancerji: ste kdaj izračunali, koliko na uro vam dejansko prinese posamezna stranka? | [odpri](2027-05/2027-05-25-torek-stranke-splacajo.md) |
 | 2027-06-08 (torek) | 20:00 | r/ljubljana | Selite se jeseni v skupno stanovanje? Kaj bi dogovorili s cimri prvi dan (iz lastnih napak) | [odpri](2027-06/2027-06-08-torek-novi-cimer.md) |
 | 2027-06-22 (torek) | 20:00 | r/Slovenia | Lastniki manjših studiev (joga, pilates, vadbe): kako pri vas izgleda poletje? | [odpri](2027-06/2027-06-22-torek-vlaga-zasedenost-studio.md) |
+| 2027-07-13 (torek) | 20:00 | r/Slovenia | Obrtniki in gradbinci: ali v ponudbah računate maržo ali pribitek? Razlika je večja, kot zgleda | [odpri](2027-07/2027-07-13-torek-marza-pribitek.md) |
+| 2027-07-27 (torek) | 20:00 | r/Slovenia | Pari: kako delite stroške dopusta, ko imata različni plači? | [odpri](2027-07/2027-07-27-torek-dopust-stroski-par.md) |
+| 2027-08-10 (torek) | 20:00 | r/Slovenia | Čebelarji: koliko sladkorja letos kupujete za zimsko krmljenje? | [odpri](2027-08/2027-08-10-torek-zimsko-krmljenje.md) |
+| 2027-08-24 (torek) | 20:00 | r/Slovenia | Razmišljate o odprtju manjšega studia (joga, pilates)? En izračun, ki bi ga naredil pred podpisom najemne pogodbe | [odpri](2027-08/2027-08-24-torek-tocka-preloma-studio.md) |
