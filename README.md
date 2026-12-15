@@ -21,7 +21,7 @@ Vsebina je samo marketinško gradivo: nič zasebnega, nobenih podatkov strank.
 | `reddit/` | objave za Reddit: vse v eni datoteki (`vse-objave.md` za kopiranje, `vse-objave.csv` za preglednico), `PLAN.md`, ena datoteka na objavo z naslovom, besedilom, prvim komentarjem in odgovori (vir `reddit/objave.json`) |
 | `razpored/metricool/mesecno/` | uvoz v Metricool po mesecih: `<mesec>-instagram-facebook-tiktok.csv`, `<mesec>-linkedin.csv`, `<mesec>-youtube.csv` |
 | `razpored/metricool/vse/` | isto za vse mesece naenkrat: `instagram-facebook-tiktok.csv`, `linkedin.csv`, `youtube.csv` |
-| `razpored/buffer/` | datoteke za uvoz v Buffer |
+| `razpored/buffer/mesecno/`, `razpored/buffer/vse/` | uvoz v Buffer za X, Threads, Bluesky in LinkedIn, po mesecih ali vse naenkrat |
 | `scripts/` | skripte, ki vse to izrišejo |
 
 ## Uvoz v Metricool
@@ -41,7 +41,14 @@ Glava in zapis vrednosti (`true`/`false` brez narekovajev) sta enaka Metricoolov
 
 ## Uvoz v Buffer
 
-Buffer pri množičnem uvozu sprejme samo besedilo in eno sliko (brez videov in carouselov). V `razpored/buffer/` so zato samo objave z eno sliko, po kanalu in mesecu (`instagram-2027-01.csv`, `linkedin-…`). V Bufferju: **Publish** → kanal → **Bulk upload** → naloži datoteko. Čas je v obliki `YYYY-MM-DD HH:mm`.
+Buffer pri množičnem uvozu sprejme samo besedilo in eno sliko (brez videov in carouselov), stolpci `Text`, `Image URL`, `Tags`, `Posting Time` (`YYYY-MM-DD HH:mm`). Datoteke so po kanalih:
+
+- `x`, `threads`, `bluesky`: vsaka objava z Instagrama v kratki obliki (začetek opisa do ~260 znakov in povezava), s prvo sliko ali naslovnico reela.
+- `linkedin`: besedilo LinkedIn objave s povezavo v besedilu (Buffer ne zna prvega komentarja), namesto dokumenta ali videa prva slika oziroma naslovnica.
+
+`razpored/buffer/mesecno/<mesec>-<kanal>.csv` za uvoz po mesecih, `razpored/buffer/vse/<kanal>.csv` za vse naenkrat. Objave, katerih čas je ob izrisu že minil, so izpuščene. V Bufferju: kanal → **Bulk upload** (ali Publish → … → Bulk upload) → naloži datoteko za ta kanal. Brezplačni paket sprejme do 10 objav na kanal naenkrat (in toliko, kolikor je prostih mest v vrsti), plačljivi do 100.
+
+LinkedIn uvozi samo v eno orodje (Metricool ali Buffer), sicer se objave podvojijo.
 
 Za vse ostalo (reeli, carouseli, TikTok, Shorts) je Metricool boljša izbira.
 

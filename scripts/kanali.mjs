@@ -104,10 +104,9 @@ function metricool(mesec, r) {
   Object.assign(v, r.dodatno ?? {});
   (mc[`${r.skupina}/${mesec}`] ??= []).push({ k: r.datum + r.ura, vrstica: MC_STOLPCI.map((k) => mcCelica(v[k])).join(",") });
 }
-function buffer(mesec, kanal, besedilo, slika, datum, ura) {
-  (bf[`${kanal}-${mesec}`] ??= []).push(
-    [besedilo, javno(slika), "", `${datum} ${ura}`].map(celica).join(","),
-  );
+// Buffer: samo besedilo in ena slika (brez videov in carouselov). Ena vrstica na objavo in kanal.
+function buffer(kanal, besedilo, slika, datum, ura) {
+  (bf[kanal] ??= []).push([besedilo, slika ? javno(slika) : "", "", `${datum} ${ura}`]);
 }
 const csv = [];
 const celica = (v) => `"${String(v ?? "").replace(/"/g, '""')}"`;
@@ -172,7 +171,23 @@ for (const mesec of meseci) {
             }
           : { "Instagram Post Type": "POST", "Facebook Post Type": "POST" },
     });
-    if (o.vrsta === "slika") buffer(mesec, "instagram", opisIz(igMapa(o)), igMediji[0], o.datum, igUra(o));
+    // Kratka različica za X, Threads in Bluesky: začetek opisa, kolikor ga gre v ~260 znakov (brez ključnikov), in povezava.
+    {
+      const url = povezava(o);
+      const vrstice = prevediOpis(opisIz(igMapa(o)), "")
+        .split("\n")
+        .map((v) => v.trim())
+        .filter((v) => v && !v.startsWith("#") && !/povezav|📷/i.test(v));
+      let kratko = vrstice[0];
+      for (const [i, v] of vrstice.slice(1).entries()) {
+        const nov = kratko + (i === 0 ? "\n\n" : "\n") + v;
+        if (nov.length + url.length + 2 > 260) break;
+        kratko = nov;
+      }
+      if (kratko.length + url.length + 2 > 260) kratko = kratko.slice(0, 255 - url.length).replace(/\s+\S*$/, "") + " …";
+      const slika = path.join(igMapa(o), o.vrsta === "reel" ? "naslovnica.jpg" : "01.jpg");
+      for (const k of ["x", "threads", "bluesky"]) buffer(k, `${kratko}\n\n${url}`, slika, o.datum, igUra(o));
+    }
     vrstica({
       ...osnova,
       ura: igUra(o),
@@ -314,7 +329,18 @@ for (const mesec of meseci) {
         ...(o.vrsta === "carousel" ? { "Document title": bezNaslov(o.strani[0].naslov).slice(0, 58) } : {}),
       },
     });
-    if (o.vrsta === "slika") buffer(mesec, "linkedin", `${opis}\n\n${url}`, relDat, o.datum, liUra(o));
+    // Buffer nima prvega komentarja, zato gre povezava v besedilo; namesto dokumenta ali videa prva slika oz. naslovnica.
+    buffer(
+      "linkedin",
+      `${prevediOpis(o.opis, "Povezava spodaj 👇")}\n\n${url}\n\n${kljucniki}`,
+      o.vrsta === "slika" || o.vrsta === "carousel"
+        ? path.join(igMapa(o), "01.jpg")
+        : o.video
+          ? path.join("videi", o.video, "naslovnica-4x5.jpg")
+          : path.join(igMapa(o), "naslovnica.jpg"),
+      o.datum,
+      liUra(o),
+    );
     vrstica({
       datum: o.datum,
       ura: liUra(o),
@@ -470,8 +496,6 @@ const bfMapa = path.join(MAR, "razpored/buffer");
 // Skupine: instagram-facebook-tiktok (ena objava gre na Instagram in Facebook), linkedin, youtube.
 // Objave, katerih čas je ob izrisu že minil, so izpuščene. Meseci, ki jih ta zagon ne izriše,
 // se preberejo iz obstoječih mesečnih datotek.
-fs.mkdirSync(bfMapa, { recursive: true });
-for (const f of fs.readdirSync(bfMapa)) if (meseci.some((m) => f.includes(m))) fs.rmSync(path.join(bfMapa, f));
 {
   const SKUPINE = ["instagram-facebook-tiktok", "linkedin", "youtube"];
   const skupina = (g) => (g === "linkedin" || g === "youtube" ? g : "instagram-facebook-tiktok");
@@ -509,9 +533,29 @@ for (const f of fs.readdirSync(bfMapa)) if (meseci.some((m) => f.includes(m))) f
   }
   console.log(`✓ razpored/metricool od ${zdaj}: ${SKUPINE.map((g) => `${g} ${po[g].length}`).join(", ")}`);
 }
-for (const [kljuc, vrstice] of Object.entries(bf))
-  fs.writeFileSync(
-    path.join(bfMapa, `${kljuc}.csv`),
-    "\uFEFF" + ["Text", "Image URL", "Tags", "Posting Time"].join(",") + "\n" + vrstice.sort().join("\n") + "\n",
-  );
-console.log(`✓ razpored/buffer (${Object.values(bf).flat().length})`);
+// Buffer: mesecno/<mesec>-<kanal>.csv in vse/<kanal>.csv; objave s pretečenim časom so izpuščene.
+{
+  const KANALI = ["x", "threads", "bluesky", "linkedin"];
+  const zdaj = new Date().toLocaleString("sv-SE", { timeZone: "Europe/Ljubljana" }).slice(0, 16);
+  const glava = ["Text", "Image URL", "Tags", "Posting Time"];
+  const mesMapa = path.join(bfMapa, "mesecno");
+  const vseMapa = path.join(bfMapa, "vse");
+  fs.mkdirSync(mesMapa, { recursive: true });
+  const po = Object.fromEntries(KANALI.map((k) => [k, [...(bf[k] ?? [])]]));
+  for (const f of fs.readdirSync(mesMapa)) {
+    const k = KANALI.find((x) => f === `${f.slice(0, 7)}-${x}.csv`);
+    if (!k || meseci.includes(f.slice(0, 7))) continue;
+    po[k].push(...beriCsv(fs.readFileSync(path.join(mesMapa, f), "utf8").replace(/^\uFEFF/, "")).slice(1));
+  }
+  for (const f of fs.readdirSync(bfMapa)) if (f.endsWith(".csv")) fs.rmSync(path.join(bfMapa, f)); // stara oblika
+  for (const d of [mesMapa, vseMapa]) fs.rmSync(d, { recursive: true, force: true }), fs.mkdirSync(d, { recursive: true });
+  const pisi = (dat, vr) => fs.writeFileSync(dat, "\uFEFF" + [glava, ...vr].map((x) => x.map(celica).join(",")).join("\n") + "\n");
+  for (const k of KANALI) {
+    po[k] = po[k].filter((x) => x.length === 4 && x[3] > zdaj).sort((x, y) => x[3].localeCompare(y[3]));
+    pisi(path.join(vseMapa, `${k}.csv`), po[k]);
+    const poMesecih = {};
+    for (const x of po[k]) (poMesecih[x[3].slice(0, 7)] ??= []).push(x);
+    for (const [m, vr] of Object.entries(poMesecih)) pisi(path.join(mesMapa, `${m}-${k}.csv`), vr);
+  }
+  console.log(`✓ razpored/buffer od ${zdaj}: ${KANALI.map((k) => `${k} ${po[k].length}`).join(", ")}`);
+}
