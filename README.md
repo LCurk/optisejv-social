@@ -19,18 +19,18 @@ Vsebina je samo marketinško gradivo: nič zasebnega, nobenih podatkov strank.
 | `razpored.csv` | vse objave vseh kanalov v eni tabeli (pregled) |
 | `razpored/vse-objave.csv` | vse objave vseh kanalov s povezavami: mapa objave na GitHubu in neposredna povezava do vsake slike, videa ali PDF-ja (pregled, Google Sheets) |
 | `reddit/` | objave za Reddit: `PLAN.md`, ena datoteka na objavo z naslovom, besedilom, prvim komentarjem in odgovori (vir `reddit/objave.json`) |
-| `razpored/metricool/` | datoteke za uvoz v Metricool |
+| `razpored/metricool/<omrežje>/` | datoteke za uvoz v Metricool, ena mapa na omrežje: `instagram-facebook`, `tiktok`, `linkedin`, `youtube` |
 | `razpored/buffer/` | datoteke za uvoz v Buffer |
 | `scripts/` | skripte, ki vse to izrišejo |
 
 ## Uvoz v Metricool
 
 1. Metricool → **Planner** → meni s tremi pikami nad koledarjem → **Import CSV**.
-2. Naloži `razpored/metricool/<mesec>-1.csv`, nato `-2.csv` (največ 50 objav na datoteko, kot priporoča Metricool).
+2. Naloži datoteke samo za omrežja, ki jih imaš v Metricoolu povezana: `razpored/metricool/instagram-facebook/<mesec>-1.csv`, `razpored/metricool/tiktok/<mesec>-1.csv`, po povezavi še `linkedin/` in `youtube/`. Datoteka za omrežje, ki ni povezano, javi napako. Če ima mesec več kot 50 objav, je še `-2.csv`.
 3. V predogledu izberi obliko datuma **YYYY-MM-DD** in časa **HH:mm:ss**.
 4. Preglej opozorila in uvozi.
 
-Vsaka vrstica je ena objava na enem omrežju (Instagram, TikTok, LinkedIn ali YouTube), ker se opis, ura in format med omrežji razlikujejo. Slike, videi in PDF imajo javne povezave na `cdn.jsdelivr.net/gh/LCurk/optisejv-social@main/…` (jsDelivr, CDN za javne repozitorije na GitHubu, ki vrne pravilno vrsto datoteke; nove datoteke so tam vidne v nekaj minutah do 12 urah). Datoteke morajo biti na veji `main`.
+V mapi `instagram-facebook` gre ista objava hkrati na Instagram in Facebook stran (reel kot reel, carousel kot objava z več slikami). Ostala omrežja imajo svoje vrstice, ker se opis, ura in format razlikujejo. Slike, videi in PDF imajo javne povezave na `cdn.jsdelivr.net/gh/LCurk/optisejv-social@main/…` (jsDelivr, CDN za javne repozitorije na GitHubu, ki vrne pravilno vrsto datoteke; nove datoteke so tam vidne v nekaj minutah do 12 urah). Datoteke morajo biti na veji `main`.
 
 Za vsak primer prenesi Metricoolovo predlogo (**Import CSV** → **Download template**) in primerjaj prvo vrstico z našo. Imena stolpcev so iz Metricoolove pomoči. Če se razlikujejo, popravi seznam `MC_STOLPCI` v `scripts/kanali.mjs` ali povej Claudu.
 

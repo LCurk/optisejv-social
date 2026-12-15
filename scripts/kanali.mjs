@@ -110,13 +110,14 @@ function metricool(mesec, r) {
   v.Date = r.datum;
   v.Time = r.ura + ":00";
   v.Draft = "FALSE";
-  for (const o of MC_OMREZJA) v[o] = o === r.omrezje ? "TRUE" : "FALSE";
+  const omrezja = [r.omrezje].flat();
+  for (const o of MC_OMREZJA) v[o] = omrezja.includes(o) ? "TRUE" : "FALSE";
   r.mediji.slice(0, 10).forEach((m, i) => {
     v[`Picture Url ${i + 1}`] = javno(m);
     if (r.alt && !m.endsWith(".mp4") && !m.endsWith(".pdf")) v[`Alt text picture ${i + 1}`] = r.alt;
   });
   Object.assign(v, r.dodatno ?? {});
-  (mc[mesec] ??= []).push({ k: r.datum + r.ura, vrstica: MC_STOLPCI.map((k) => celica(v[k])).join(",") });
+  (mc[`${r.skupina}/${mesec}`] ??= []).push({ k: r.datum + r.ura, vrstica: MC_STOLPCI.map((k) => celica(v[k])).join(",") });
 }
 function buffer(mesec, kanal, besedilo, slika, datum, ura) {
   (bf[`${kanal}-${mesec}`] ??= []).push(
@@ -166,7 +167,9 @@ for (const mesec of meseci) {
     const igDat = datotekeIz(igMapa(o)).split(" ").filter(Boolean);
     const igMediji = o.vrsta === "reel" ? igDat.filter((f) => f.endsWith(".mp4")) : igDat.filter((f) => f.endsWith(".jpg")).sort();
     metricool(mesec, {
-      omrezje: "Instagram",
+      // Ista objava gre na Instagram in na Facebook stran (Meta).
+      omrezje: ["Instagram", "Facebook"],
+      skupina: "instagram-facebook",
       besedilo: opisIz(igMapa(o)),
       datum: o.datum,
       ura: igUra(o),
@@ -174,8 +177,13 @@ for (const mesec of meseci) {
       alt: o.alt,
       dodatno:
         o.vrsta === "reel"
-          ? { "Instagram Post Type": "REEL", "Instagram Show Reel On Feed": "TRUE", "Video Thumbnail Url": javno(path.join(igMapa(o), "naslovnica.jpg")) }
-          : { "Instagram Post Type": "POST" },
+          ? {
+              "Instagram Post Type": "REEL",
+              "Instagram Show Reel On Feed": "TRUE",
+              "Facebook Post Type": "REEL",
+              "Video Thumbnail Url": javno(path.join(igMapa(o), "naslovnica.jpg")),
+            }
+          : { "Instagram Post Type": "POST", "Facebook Post Type": "POST" },
     });
     if (o.vrsta === "slika") buffer(mesec, "instagram", opisIz(igMapa(o)), igMediji[0], o.datum, igUra(o));
     vrstica({
@@ -190,6 +198,7 @@ for (const mesec of meseci) {
       const ttDat = datotekeIz(ttMapa(o)).split(" ").filter(Boolean);
       metricool(mesec, {
         omrezje: "TikTok",
+        skupina: "tiktok",
         besedilo: opisIz(ttMapa(o)),
         datum: o.datum,
         ura: ttUra(o),
@@ -302,6 +311,7 @@ for (const mesec of meseci) {
     const relDat = path.relative(koren, datoteka);
     metricool(mesec, {
       omrezje: "LinkedIn",
+      skupina: "linkedin",
       besedilo: opis,
       datum: o.datum,
       ura: liUra(o),
@@ -347,6 +357,7 @@ for (const mesec of meseci) {
     ytPlan += `| ${dan(o.datum)} | ${naslov} | \`${video}\` |\n`;
     metricool(mesec, {
       omrezje: "YouTube",
+      skupina: "youtube",
       besedilo: opis,
       datum: o.datum,
       ura: "17:00",
@@ -462,15 +473,18 @@ console.log(`✓ razpored/vse-objave.csv (${povVrstice.length} objav s povezavam
 // Uvoz v Metricool (največ 50 objav na datoteko, kot priporoča Metricool) in v Buffer.
 const mcMapa = path.join(MAR, "razpored/metricool");
 const bfMapa = path.join(MAR, "razpored/buffer");
-for (const [mapa, kljuci] of [[mcMapa, meseci], [bfMapa, meseci]]) {
+// Metricool: ena mapa na povezano omrežje, da uvoziš samo omrežja, ki jih imaš povezana.
+const MC_SKUPINE = ["instagram-facebook", "tiktok", "linkedin", "youtube"];
+for (const mapa of [mcMapa, bfMapa, ...MC_SKUPINE.map((g) => path.join(mcMapa, g))]) {
   fs.mkdirSync(mapa, { recursive: true });
-  for (const f of fs.readdirSync(mapa)) if (kljuci.some((m) => f.includes(m))) fs.rmSync(path.join(mapa, f));
+  for (const f of fs.readdirSync(mapa))
+    if (f.endsWith(".csv") && meseci.some((m) => f.includes(m))) fs.rmSync(path.join(mapa, f));
 }
 for (const [mesec, vrstice] of Object.entries(mc)) {
   vrstice.sort((a, b) => a.k.localeCompare(b.k));
   for (let i = 0; i < vrstice.length; i += 50)
     fs.writeFileSync(
-      path.join(mcMapa, `${mesec}-${i / 50 + 1}.csv`),
+      path.join(mcMapa, `${mesec}-${i / 50 + 1}.csv`), // mesec = "<skupina>/<YYYY-MM>"
       "\uFEFF" + MC_STOLPCI.map(celica).join(",") + "\n" + vrstice.slice(i, i + 50).map((v) => v.vrstica).join("\n") + "\n",
     );
 }
