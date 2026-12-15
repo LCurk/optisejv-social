@@ -637,6 +637,21 @@ Freelancer združi stranke, projekte, ure in prihodke. Na pregledu vidiš današ
 Za samostojne podjetnike in freelancerje, ki delajo po urah ali projektih. Demo je v profilu.
 
 #optisejv #freelancer #samostojnipodjetnik #beleženjeur #sp"
+"2026-12-29","torek","20:00","Reddit r/Slovenia","besedilo","FREELANCER","","S.p.-ji in normiranci: od 2028 samo še e-računi med podjetji. Kratek povzetek, kaj to pomeni","https://github.com/LCurk/optisejv-social/blob/main/reddit/2026-12/2026-12-29-torek-e-racuni-2028.md","","Ker se bliža konec leta in vsi urejamo papirje, en povzetek, ki bo prišel prav naslednje leto.
+
+Novembra 2025 je začel veljati zakon o izmenjavi e-računov (ZIERDED), uporabljati se začne **1. 1. 2028**:
+
+- Med podjetji (tudi s.p. in normiranci, ne glede na promet) bodo dovoljeni samo e-računi.
+- **PDF ni e-račun.** E-račun je strukturiran XML (v Sloveniji e-SLOG 2.0), ki ga program prejemnika prebere sam.
+- Pošiljanje po e-pošti med podjetji ne bo dovoljeno. Poti so ponudnik e-poti, omrežje PEPPOL ali neposredna izmenjava.
+- Računi potrošnikom (fizičnim osebam) ostanejo, kot so.
+- E-račune bo treba tudi **prejemati**, ne samo pošiljati.
+
+Kaj se splača urediti že zdaj: vprašati ponudnika programa za račune, ali zna e-SLOG 2.0 in pošiljanje prek e-poti, urediti podatke strank (točen naziv, naslov, davčna) in se dogovoriti z računovodjo, kam bodo prihajali prejeti e-računi.
+
+Vlada je napovedala, da bodo manjši zavezanci lahko uporabljali tudi brezplačno FURS miniBlagajno, a podrobnosti še niso znane.
+
+Kako ste se lotili vi? Ima kdo že izkušnje z e-računi do javnega sektorja (tam so obvezni že zdaj)?"
 "2026-12-30","sreda","19:00","Instagram","carousel","RITEM","Orodje tedna","Dopust 2027 brez dolga","https://github.com/LCurk/optisejv-social/tree/main/instagram/2026-12/po-dnevih/2026-12-30-sreda/objava","https://cdn.jsdelivr.net/gh/LCurk/optisejv-social@main/instagram/2026-12/po-dnevih/2026-12-30-sreda/objava/01.jpg
 https://cdn.jsdelivr.net/gh/LCurk/optisejv-social@main/instagram/2026-12/po-dnevih/2026-12-30-sreda/objava/02.jpg
 https://cdn.jsdelivr.net/gh/LCurk/optisejv-social@main/instagram/2026-12/po-dnevih/2026-12-30-sreda/objava/03.jpg
@@ -978,6 +993,21 @@ Leto je šele začelo teči. 🔖 Shrani si in preveri promet vsak mesec.
 Podrobnosti preveri z računovodjo. Kalkulator praga za DDV: portal.optisejv.si/freelancer/orodja/kalkulator-praga-ddv
 
 #optisejv #sp #ddv #samostojnipodjetnik #računovodstvo"
+"2027-01-12","torek","20:00","Reddit r/Slovenia","besedilo","FREELANCER","","Prag za DDV za s.p.: 60.000 € ali 66.000 €? Razlika, ki jo veliko ljudi zamenja","https://github.com/LCurk/optisejv-social/blob/main/reddit/2027-01/2027-01-12-torek-prag-ddv.md","","Novo leto, nov promet, zato kratka razlaga, ker vidim, da se ta dva zneska pogosto mešata.
+
+Prag se šteje po **koledarskem letu**, ne po zadnjih 12 mesecih:
+
+| Promet v tekočem letu | Kaj velja |
+|---|---|
+| do 60.000 € | ostaneš v posebni ureditvi za mala podjetja, brez DDV |
+| nad 60.000 € do 66.000 € | zavezanec postaneš **s 1. januarjem naslednjega leta** (obrazec DDV-P2 oddaš pravočasno) |
+| nad 66.000 € | DDV obračunaš **takoj**, od transakcije, s katero presežeš 66.000 € |
+
+Primer: do konca avgusta 50.000 € in še 4 meseci po 3.000 € da napoved 62.000 €, torej identifikacija s 1. januarjem. Zavezanec potem ostaneš vsaj eno koledarsko leto. Promet se šteje brez DDV.
+
+Vir je pojasnilo FURS o identifikaciji za DDV, a pravila se spreminjajo, zato pred odločitvijo vseeno preverite pri računovodji.
+
+Kdo je že šel čez prehod v DDV? Kaj vas je najbolj presenetilo, cene do strank ali administracija?"
 "2027-01-13","sreda","07:30","Instagram","carousel","FREELANCER","Nasvet","Ponudba, ki jo stranka razume v eni minuti","https://github.com/LCurk/optisejv-social/tree/main/instagram/2027-01/po-dnevih/2027-01-13-sreda/objava","https://cdn.jsdelivr.net/gh/LCurk/optisejv-social@main/instagram/2027-01/po-dnevih/2027-01-13-sreda/objava/01.jpg
 https://cdn.jsdelivr.net/gh/LCurk/optisejv-social@main/instagram/2027-01/po-dnevih/2027-01-13-sreda/objava/02.jpg
 https://cdn.jsdelivr.net/gh/LCurk/optisejv-social@main/instagram/2027-01/po-dnevih/2027-01-13-sreda/objava/03.jpg
@@ -1293,6 +1323,17 @@ Ko stranka zamuja: prijazen opomnik dan po roku, opomin z novim rokom teden po r
 🔖 Shrani si za naslednjo ponudbo. Kako za predujem izdaš račun, preveri z računovodjo.
 
 #optisejv #freelancer #sp #predujem #plačila"
+"2027-01-26","torek","20:00","Reddit r/ljubljana","besedilo","CIMER","","Cimri: kako si delite najemnino in stroške, po glavah ali po velikosti sob?","https://github.com/LCurk/optisejv-social/blob/main/reddit/2027-01/2027-01-26-torek-cimri-stroski.md","","V stanovanju, kjer je ena soba dvakrat večja od druge, deljenje na enake dele hitro postane tema za prepir.
+
+Način, ki se je izkazal za najbolj pravičnega:
+
+1. Del stroškov, ki ga vsi uporabljajo enako (kuhinja, kopalnica, hodnik, internet), se deli **po glavah**.
+2. Preostanek se deli **sorazmerno s površino sobe**.
+3. Na koncu preveriš, da je vsota enaka skupnim stroškom, da nihče ne plača centa preveč.
+
+Primer: 900 € skupaj, tretjina gre na skupne prostore po glavah, ostalih 600 € pa po kvadraturi sob. Kdor ima 20 m² sobo, plača opazno več kot tisti z 10 m², a ne dvakrat toliko.
+
+Kako to rešujete vi? Enako za vse, po kvadraturi, ali kaj tretjega (balkon, lastna kopalnica)?"
 "2027-01-27","sreda","08:00","LinkedIn","video","FREELANCER","Orodje tedna","Freelancer v 10 sekundah","https://github.com/LCurk/optisejv-social/tree/main/videi/freelancer","https://cdn.jsdelivr.net/gh/LCurk/optisejv-social@main/videi/freelancer/freelancer-4x5.mp4","Koliko ur si ta mesec delal in koliko od tega še ni zaračunano? 🤔
 
 Freelancer ti na enem zaslonu pokaže ure, nezaračunano delo in odprte račune, na seznamu za ukrepanje pa, kaj zaračunati in kdo zamuja s plačilom.
@@ -1605,6 +1646,18 @@ Pošlji osebi, s katero bi to rad preizkusil 👇
 To ni terapija. Če si v stiski, pokliči 116 123.
 
 #optisejv #par #odnosi #komunikacija #valentinovo"
+"2027-02-09","torek","20:00","Reddit r/Slovenia","besedilo","FREELANCER","","Freelancerji: stranka zamuja s plačilom. Kaj vam je v praksi res delovalo?","https://github.com/LCurk/optisejv-social/blob/main/reddit/2027-02/2027-02-09-torek-zamuda-placila.md","","Zanimajo me vaše izkušnje, ker je to verjetno najpogostejša tema med samostojnimi.
+
+Kar se zdi najbolj smiselno, po vrsti:
+
+1. **Pred delom:** pri novih strankah in večjih projektih predujem (pogosto 30 do 50 %), plačilni rok napisan v ponudbi in na računu.
+2. **Dan po roku:** prijazen opomnik, brez obtoževanja (»morda je ušlo med drugimi računi«).
+3. **Nato:** opomin z novim, konkretnim rokom.
+4. **Če še ni plačila:** zamudne obresti tečejo po zakonu od dneva zapadlosti.
+
+Za občutek, koliko obresti znesejo: račun za 1.200 €, 59 dni zamude, pri letni meri 10 % je to 19,40 €. Ni veliko, a omemba obresti v opominu pogosto pospeši plačilo. Zakonska mera je referenčna mera ECB + 8 odstotnih točk, objavi jo Ministrstvo za finance za vsako polletje.
+
+Ali zahtevate predujem tudi pri manjših projektih? In ali je kdo kdaj res šel do izvršbe?"
 "2027-02-10","sreda","07:30","Instagram","reel","MIDVA","Nasvet","Prepir uhaja iz rok?","https://github.com/LCurk/optisejv-social/tree/main/instagram/2027-02/po-dnevih/2027-02-10-sreda/objava","https://cdn.jsdelivr.net/gh/LCurk/optisejv-social@main/instagram/2027-02/po-dnevih/2027-02-10-sreda/objava/naslovnica.jpg
 https://cdn.jsdelivr.net/gh/LCurk/optisejv-social@main/instagram/2027-02/po-dnevih/2027-02-10-sreda/objava/reel.mp4","Premor v prepiru ni beg. Je dogovor ⏸️
 
@@ -1889,6 +1942,17 @@ Nastavita trajni nalog na dan plače in enkrat na mesec preverita, kje sta.
 Kalkulator varčevalnega cilja: portal.optisejv.si/ritem/orodja/kalkulator-varcevalnega-cilja
 
 #optisejv #par #varčevanje #dopust #financevparu"
+"2027-02-23","torek","20:00","Reddit r/Slovenia","besedilo","FREELANCER","","Kako izračunati urno postavko kot s.p., da ne delaš pod ceno (primer s številkami)","https://github.com/LCurk/optisejv-social/blob/main/reddit/2027-02/2027-02-23-torek-urna-postavka.md","","Veliko ljudi začne z urno postavko, ki jo »imajo drugi«, in šele po letu ugotovi, da zaslužijo manj kot zaposleni. Postopek, ki stvari hitro razjasni:
+
+1. **Koliko potrebuješ na mesec:** želeni neto prihodek + stroški poslovanja (prispevki, programi, oprema, računovodja).
+2. **Koliko ur lahko zaračunaš na leto:** ne 2.080. Odštej dopust, praznike, bolniško, prodajo, administracijo. Realno pride okoli 1.200 do 1.300 ur.
+3. **Deli in dodaj rezervo.**
+
+Primer: 2.500 € prihodka + 900 € stroškov na mesec = 40.800 € na leto. Pri 1.288 zaračunljivih urah je to 31,68 € na uro, s 15 % rezerve pa **37,27 € na uro**.
+
+Če zaračunavaš 25 €, s tem izračunom hitro vidiš, koliko ti manjka.
+
+Koliko ur na leto pa vi realno zaračunate? Mene zanima, ali je 1.288 preveč optimistično."
 "2027-02-24","sreda","08:00","LinkedIn","dokument","ARHITEKT TORTE","Orodje tedna","Koliko te res stane ena torta?","https://github.com/LCurk/optisejv-social/tree/main/linkedin/2027-02/po-dnevih/2027-02-24-sreda/objava","https://cdn.jsdelivr.net/gh/LCurk/optisejv-social@main/linkedin/2027-02/po-dnevih/2027-02-24-sreda/objava/dokument.pdf","Torta za 12 oseb v drugem pekaču. Koliko moke, koliko masla in koliko jo zaračunati? 🎂
 
 Arhitekt torte sestavi torto iz plasti in jo sam preračuna za izbrani pekač. Cena in food cost sta vidna, ko torto sestavljaš, surovine s cenami pa so na enem mestu, tudi uvožene iz Excela.
@@ -2160,6 +2224,18 @@ Vaditeljice, čebelarke, slaščičarke, inženirke, svobodne poklicke. Ženske,
 Označite podjetnico, ki vas navdihuje 👇
 
 #optisejv #danžena #podjetnice #ženskevposlu #slovenija"
+"2027-03-09","torek","20:00","Reddit r/Slovenia","besedilo","RITEM","","Pari, ki živite skupaj: kako ste si razdelili gospodinjska opravila, tudi tista »nevidna«?","https://github.com/LCurk/optisejv-social/blob/main/reddit/2027-03/2027-03-09-torek-nevidno-delo.md","","Ob dnevu žena je spet aktualna tema nevidnega dela, zato me zanima, kako ga rešujete v parih.
+
+Nevidno delo je vse, na kar mora nekdo misliti, preden se kaj naredi: opaziti, da zmanjkuje hrane, se spomniti na rojstni dan, naročiti pregled avta. Utruja, ker se nikoli ne konča in ga drugi ne vidi.
+
+Kar je delovalo:
+
+1. **Popis vseh opravil**, tudi nevidnih (načrtovanje obrokov, nakupi, roki, darila).
+2. Vsak pove, kaj dela rad in česa ne mara.
+3. **Področja se prevzamejo v celoti**, od opažanja do izvedbe. Ne »pomagam, če mi rečeš«, ampak »perilo je moje«.
+4. Dogovor zapišeta z merilom »deluje, ko …« in ga štiri tedne vsak teden na hitro preverita.
+
+Imate tabelo na hladilniku, aplikacijo, ali se samo dogovorite sproti?"
 "2027-03-10","sreda","07:30","Instagram","reel","FREELANCER","Nasvet","Koliko si res zaslužil na uro?","https://github.com/LCurk/optisejv-social/tree/main/instagram/2027-03/po-dnevih/2027-03-10-sreda/objava","https://cdn.jsdelivr.net/gh/LCurk/optisejv-social@main/instagram/2027-03/po-dnevih/2027-03-10-sreda/objava/naslovnica.jpg
 https://cdn.jsdelivr.net/gh/LCurk/optisejv-social@main/instagram/2027-03/po-dnevih/2027-03-10-sreda/objava/reel.mp4","Projekt za 3.000 €, načrtovanih 60 ur. Odlično, 50 € na uro 🎉
 
@@ -2491,6 +2567,19 @@ Ko stanovalec vidi status, okvare ne prijavlja znova.
 🔖 Pošlji svetu ali upravi svojega doma 👇
 
 #optisejv #študentskidom #študenti #samouprava #dom"
+"2027-03-23","torek","20:00","Reddit r/Slovenia","besedilo","SATJE","","Čebelarji in kupci medu: kako se pri nas oblikuje cena kozarca medu?","https://github.com/LCurk/optisejv-social/blob/main/reddit/2027-03/2027-03-23-torek-cena-medu.md","","Sezona se začenja, zato vprašanje za čebelarje (in tiste, ki med kupujejo pri sosedu).
+
+Pri ceni medu se splača gledati tri stvari:
+
+1. **Strošek na kilogram:** krmljenje, zdravila, kozarci in nalepke, prevozi.
+2. **Vrednost lastnega dela**, ki jo veliko ljubiteljskih čebelarjev pozabi.
+3. **Cene podobnega medu v okolici.**
+
+Manjši kozarci imajo višjo ceno na kilogram, posebne vrste (kostanjev, hojev) pa praviloma višjo kot cvetlični.
+
+Še ena novost za tiste, ki prodajajo: od 14. junija 2026 morajo mešanice medu iz več držav navesti vse države porekla z deleži. Kdor prodaja samo svoj slovenski med, ostane pri oznaki Slovenija, a naj preveri, ali ima na nalepki vse obvezne podatke.
+
+Koliko stane kilogram domačega medu pri vas? Zanimajo me razlike med regijami."
 "2027-03-24","sreda","","Instagram zgodba","zgodba","OPTISEJV","","100 dni @optisejv","https://github.com/LCurk/optisejv-social/tree/main/instagram/2027-03/po-dnevih/2027-03-24-sreda","https://cdn.jsdelivr.net/gh/LCurk/optisejv-social@main/instagram/2027-03/po-dnevih/2027-03-24-sreda/zgodba.jpg","Kaj naj pripravimo v naslednjih 100 dneh? · nalepka: Polje za vprašanje"
 "2027-03-24","sreda","08:00","LinkedIn","dokument","ARHITEKT TORTE","Praznik","Velikonočna naročila","https://github.com/LCurk/optisejv-social/tree/main/linkedin/2027-03/po-dnevih/2027-03-24-sreda/objava","https://cdn.jsdelivr.net/gh/LCurk/optisejv-social@main/linkedin/2027-03/po-dnevih/2027-03-24-sreda/objava/dokument.pdf","Velika noč je 28. marca. Pekači so že polni? 🥚
 
@@ -2810,6 +2899,18 @@ Nato: teden po roku opomin z novim rokom, po novem roku ustavitev dela.
 🔖 Shrani si vzorec in ga prilagodi.
 
 #optisejv #freelancer #sp #neplačaniračuni #plačila"
+"2027-04-06","torek","20:00","Reddit r/Slovenia","besedilo","STUDIO","","Inštruktorji in lastniki studiev: kako ste zmanjšali neprihode na vadbe?","https://github.com/LCurk/optisejv-social/blob/main/reddit/2027-04/2027-04-06-torek-neprihodi-vadbe.md","","Polna vadba, nato pa trije ne pridejo in jih ni nihče odjavil. Kdor vodi skupinske vadbe, ve, kako to boli.
+
+Kar najbolj zmanjša neprihode, po vrsti učinka:
+
+1. **Opomnik dan prej.**
+2. **Odpoved z enim klikom**, da se ljudem ne zdi nerodno odjaviti.
+3. **Čakalna lista**, ki sproščeno mesto zapolni sama.
+4. Šele nato **pravila s posledicami**: večina studiev dovoli brezplačno odpoved do 12 ali 24 ur prej, pozna odpoved ali neprihod pa porabi obisk s paketa.
+
+In še: spremljati, kdo ne prihaja, in se mu oglasiti, preden postane navada.
+
+Kakšna pravila imate vi? In kot vadeči: se vam zdi porabljen obisk pošten?"
 "2027-04-07","sreda","08:00","LinkedIn","video","ZIDAR","Orodje tedna","Koliko kubikov betona naročiti?","https://github.com/LCurk/optisejv-social/tree/main/instagram/2027-04/po-dnevih/2027-04-07-sreda/objava","https://cdn.jsdelivr.net/gh/LCurk/optisejv-social@main/instagram/2027-04/po-dnevih/2027-04-07-sreda/objava/reel.mp4","Sezona betoniranja se začenja 🏗️
 
 Premalo betona ustavi delo, preveč ga ostane v mešalcu. Primer za ploščo 8 × 6 m, debelo 15 cm:
@@ -3151,6 +3252,20 @@ Ritem pokaže vajin teden dogovorov, kaj je na vrsti in tedenski občutek v 30 s
 Za par brezplačno. Povezava v profilu 👆
 
 #optisejv #par #gospodinjstvo #dogovori"
+"2027-04-20","torek","20:00","Reddit r/Slovenia","besedilo","ZIDAR","","Gradbinci: gradbeni dnevnik še vedno na papirju? Kaj mora vsebovati dnevni zapis","https://github.com/LCurk/optisejv-social/blob/main/reddit/2027-04/2027-04-20-torek-gradbeni-dnevnik.md","","Gradbena sezona se začenja, zato kratek opomnik, ker se pri sporih z investitorjem vedno vse vrti okoli dnevnika.
+
+Dober dnevni zapis ima:
+
+- datum in vreme,
+- delovno silo po poklicih in stroje,
+- opravljena dela po postavkah popisa s količinami,
+- ovire in zastoje,
+- navodila nadzornika,
+- fotografije.
+
+Najpomembnejše: zapis narediti **isti dan, na gradbišču**, ne zvečer iz spomina ali za cel teden naenkrat. Nadzornik ga potrdi ali vrne s pripombo.
+
+Kdo ga že vodi digitalno in kdo še v zvezku? Kaj vas pri digitalnem moti?"
 "2027-04-21","sreda","07:30","Instagram","reel","CIMER","Nasvet","Okvara, ki se ne izgubi","https://github.com/LCurk/optisejv-social/tree/main/instagram/2027-04/po-dnevih/2027-04-21-sreda/objava","https://cdn.jsdelivr.net/gh/LCurk/optisejv-social@main/instagram/2027-04/po-dnevih/2027-04-21-sreda/objava/naslovnica.jpg
 https://cdn.jsdelivr.net/gh/LCurk/optisejv-social@main/instagram/2027-04/po-dnevih/2027-04-21-sreda/objava/reel.mp4","Pokvarjena luč, puščajoča pipa, stroj v pralnici 🔧
 

@@ -431,6 +431,28 @@ const povVrstice = pregled
       opis,
     ];
   });
+// Reddit se objavlja ročno; v pregledu je povezava do datoteke z besedilom za kopiranje.
+const redditJson = path.join(MAR, "reddit/objave.json");
+if (fs.existsSync(redditJson)) {
+  const { datotekaObjave } = await import("./reddit.mjs");
+  for (const o of JSON.parse(fs.readFileSync(redditJson, "utf8")).objave) {
+    const pot = datotekaObjave(o);
+    povVrstice.push([
+      o.datum,
+      DNEVI[new Date(o.datum + "T12:00:00").getDay()],
+      o.ura,
+      `Reddit ${o.subreddit}`,
+      "besedilo",
+      APP[o.aplikacija]?.oznaka ?? o.aplikacija,
+      "",
+      o.naslov,
+      GH.replace("/tree/", "/blob/") + pot.split("/").map(encodeURIComponent).join("/"),
+      "",
+      o.besedilo,
+    ]);
+  }
+  povVrstice.sort((x, y) => (x[0] + x[2]).localeCompare(y[0] + y[2]));
+}
 fs.writeFileSync(
   path.join(MAR, "razpored/vse-objave.csv"),
   "﻿" + [povGlava, ...povVrstice].map((r) => r.map(celica).join(",")).join("\n") + "\n",

@@ -1,0 +1,15 @@
+# Reddit: razpored objav
+
+Objavljaš ročno (Reddit nima uvoza v Metricool ali Buffer). Pred prvo objavo v subredditu preberi njegova pravila. Postopek je v `README.md`.
+
+| Datum | Ura | Subreddit | Naslov | Datoteka |
+| --- | --- | --- | --- | --- |
+| 2026-12-29 (torek) | 20:00 | r/Slovenia | S.p.-ji in normiranci: od 2028 samo še e-računi med podjetji. Kratek povzetek, kaj to pomeni | [odpri](2026-12/2026-12-29-torek-e-racuni-2028.md) |
+| 2027-01-12 (torek) | 20:00 | r/Slovenia | Prag za DDV za s.p.: 60.000 € ali 66.000 €? Razlika, ki jo veliko ljudi zamenja | [odpri](2027-01/2027-01-12-torek-prag-ddv.md) |
+| 2027-01-26 (torek) | 20:00 | r/ljubljana | Cimri: kako si delite najemnino in stroške, po glavah ali po velikosti sob? | [odpri](2027-01/2027-01-26-torek-cimri-stroski.md) |
+| 2027-02-09 (torek) | 20:00 | r/Slovenia | Freelancerji: stranka zamuja s plačilom. Kaj vam je v praksi res delovalo? | [odpri](2027-02/2027-02-09-torek-zamuda-placila.md) |
+| 2027-02-23 (torek) | 20:00 | r/Slovenia | Kako izračunati urno postavko kot s.p., da ne delaš pod ceno (primer s številkami) | [odpri](2027-02/2027-02-23-torek-urna-postavka.md) |
+| 2027-03-09 (torek) | 20:00 | r/Slovenia | Pari, ki živite skupaj: kako ste si razdelili gospodinjska opravila, tudi tista »nevidna«? | [odpri](2027-03/2027-03-09-torek-nevidno-delo.md) |
+| 2027-03-23 (torek) | 20:00 | r/Slovenia | Čebelarji in kupci medu: kako se pri nas oblikuje cena kozarca medu? | [odpri](2027-03/2027-03-23-torek-cena-medu.md) |
+| 2027-04-06 (torek) | 20:00 | r/Slovenia | Inštruktorji in lastniki studiev: kako ste zmanjšali neprihode na vadbe? | [odpri](2027-04/2027-04-06-torek-neprihodi-vadbe.md) |
+| 2027-04-20 (torek) | 20:00 | r/Slovenia | Gradbinci: gradbeni dnevnik še vedno na papirju? Kaj mora vsebovati dnevni zapis | [odpri](2027-04/2027-04-20-torek-gradbeni-dnevnik.md) |

@@ -18,6 +18,7 @@ Vsebina je samo marketinško gradivo: nič zasebnega, nobenih podatkov strank.
 | `zasloni/` | posnetki zaslonov aplikacij |
 | `razpored.csv` | vse objave vseh kanalov v eni tabeli (pregled) |
 | `razpored/vse-objave.csv` | vse objave vseh kanalov s povezavami: mapa objave na GitHubu in neposredna povezava do vsake slike, videa ali PDF-ja (pregled, Google Sheets) |
+| `reddit/` | objave za Reddit: `PLAN.md`, ena datoteka na objavo z naslovom, besedilom, prvim komentarjem in odgovori (vir `reddit/objave.json`) |
 | `razpored/metricool/` | datoteke za uvoz v Metricool |
 | `razpored/buffer/` | datoteke za uvoz v Buffer |
 | `scripts/` | skripte, ki vse to izrišejo |
@@ -42,6 +43,17 @@ Za vsak primer prenesi Metricoolovo predlogo (**Import CSV** → **Download temp
 Buffer pri množičnem uvozu sprejme samo besedilo in eno sliko (brez videov in carouselov). V `razpored/buffer/` so zato samo objave z eno sliko, po kanalu in mesecu (`instagram-2027-01.csv`, `linkedin-…`). V Bufferju: **Publish** → kanal → **Bulk upload** → naloži datoteko. Čas je v obliki `YYYY-MM-DD HH:mm`.
 
 Za vse ostalo (reeli, carouseli, TikTok, Shorts) je Metricool boljša izbira.
+
+## Reddit
+
+Reddit ni v Metricoolu ali Bufferju, zato objavljaš ročno: odpri datoteko za tisti dan v `reddit/<mesec>/`, kopiraj naslov in besedilo, po objavi dodaj prvi komentar.
+
+- **Subredditi:** večinoma `r/Slovenia`, za stanovanje in cimre `r/ljubljana`. Pred prvo objavo preberi pravila (stranska vrstica, zavihek About): nekateri prepovedujejo samopromocijo ali zahtevajo oznako (flair). Pravila iz tega okolja niso bila preverjena.
+- **Ton:** objava je vprašanje skupnosti z uporabnim povzetkom, ne oglas. Povezava ni v besedilu, samo v prvem komentarju z razkritjem »delam pri OptiSejv«, in samo, če pravila to dovolijo.
+- **Pogostost:** dve objavi na mesec. Reddit kaznuje račune, ki večinoma objavljajo svoje povezave, zato med objavami komentiraj tudi druge teme (vodilo: devet od desetih prispevkov brez povezave).
+- **Račun:** nov račun brez zgodovine pogosto obtiči v filtru proti neželeni vsebini. Pred prvo objavo nekaj tednov komentiraj.
+- Povezave imajo `utm_source=reddit`, da v analitiki portala vidiš obiske z Reddita.
+- Po urejanju `reddit/objave.json` zaženi `node scripts/reddit.mjs`, nato `node scripts/kanali.mjs` za skupni pregled.
 
 ## Excel in Google Sheets
 
