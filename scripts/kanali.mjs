@@ -510,17 +510,22 @@ for (const [mesec, vrstice] of Object.entries(mc)) {
   const mesMapa = path.join(mcMapa, "mesecno");
   fs.rmSync(mesMapa, { recursive: true, force: true });
   fs.mkdirSync(mesMapa, { recursive: true });
-  const poMesecih = {};
-  for (const r of [...po["instagram-facebook"], ...po.tiktok]) (poMesecih[r[1].slice(0, 7)] ??= []).push(r);
-  for (const [m, vr] of Object.entries(poMesecih)) {
-    const st = Math.ceil(vr.length / 50);
-    vr.sort((x, y) => (x[1] + x[2]).localeCompare(y[1] + y[2]));
-    for (let i = 0; i < st; i++)
-      fs.writeFileSync(
-        path.join(mesMapa, `${m}-instagram-facebook-tiktok${st > 1 ? `-${i + 1}` : ""}.csv`),
-        "\uFEFF" + glavaMc + "\n" + vr.slice(i * 50, (i + 1) * 50).map((r) => r.map(mcCelica).join(",")).join("\n") + "\n",
-      );
-  }
+  const mesecne = (ime, vrstice) => {
+    const poMesecih = {};
+    for (const r of vrstice) (poMesecih[r[1].slice(0, 7)] ??= []).push(r);
+    for (const [m, vr] of Object.entries(poMesecih)) {
+      const st = Math.ceil(vr.length / 50);
+      vr.sort((x, y) => (x[1] + x[2]).localeCompare(y[1] + y[2]));
+      for (let i = 0; i < st; i++)
+        fs.writeFileSync(
+          path.join(mesMapa, `${m}-${ime}${st > 1 ? `-${i + 1}` : ""}.csv`),
+          "\uFEFF" + glavaMc + "\n" + vr.slice(i * 50, (i + 1) * 50).map((r) => r.map(mcCelica).join(",")).join("\n") + "\n",
+        );
+    }
+  };
+  mesecne("instagram-facebook-tiktok", [...po["instagram-facebook"], ...po.tiktok]);
+  mesecne("linkedin", po.linkedin);
+  mesecne("youtube", po.youtube);
   console.log(`✓ razpored/metricool/vse (od ${zdaj}: Instagram, Facebook in TikTok ${n} objav)`);
 }
 for (const [kljuc, vrstice] of Object.entries(bf))
