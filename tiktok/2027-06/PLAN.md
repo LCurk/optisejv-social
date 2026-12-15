@@ -16,7 +16,7 @@ Vsaka objava ima v levem zgornjem kotu oznako aplikacije (OPTISEJV, STUDIO, FREE
 | --- | --- | --- |
 | **torek 1. 6.** | 12:00 video CIMER · Orodje tedna: [Tišina, ki *res* velja](#01-cimer-hisni-red)<br>16:00 video FREELANCER · 60 sekund: [Koliko ur *res* potrebuješ?](#k01-mesecni-cilj) | `po-dnevih/2027-06-01-torek/` |
 | sreda 2. 6. | brez objave: odgovori na komentarje in sporočila | |
-| četrtek 3. 6. | brez objave: odgovori na komentarje in sporočila | |
+| **četrtek 3. 6.** | 19:00 video FREELANCER · Vprašanje: [Ponudbe pišeš *od začetka*?](#v18-cenik) | `po-dnevih/2027-06-03-četrtek/` |
 | petek 4. 6. | brez objave: odgovori na komentarje in sporočila | |
 | **sobota 5. 6.** | 19:00 video ZIDAR · Praznik: [Gradbišče brez kupa papirja](#02-dan-okolja) | `po-dnevih/2027-06-05-sobota/` |
 | nedelja 6. 6. | brez objave: odgovori na komentarje in sporočila | |
@@ -25,22 +25,22 @@ Vsaka objava ima v levem zgornjem kotu oznako aplikacije (OPTISEJV, STUDIO, FREE
 | sreda 9. 6. | brez objave: odgovori na komentarje in sporočila | |
 | **četrtek 10. 6.** | 19:00 video SATJE · Orodje tedna: [Koliko ti prinese letina?](#04-satje-donos) | `po-dnevih/2027-06-10-četrtek/` |
 | petek 11. 6. | brez objave: odgovori na komentarje in sporočila | |
-| sobota 12. 6. | brez objave: odgovori na komentarje in sporočila | |
+| **sobota 12. 6.** | 19:00 video SATJE · Vprašanje: [Kaj naj pokaže QR koda na *kozarcu* medu?](#v19-qr-kozarec) | `po-dnevih/2027-06-12-sobota/` |
 | nedelja 13. 6. | brez objave: odgovori na komentarje in sporočila | |
 | **ponedeljek 14. 6.** | 19:00 foto RITEM · Nasvet: [Čas zase *ni* sebičen](#05-ritem-cas-zase) | `po-dnevih/2027-06-14-ponedeljek/` |
 | **torek 15. 6.** | 19:00 video OPTISEJV · Praznik: [Pol leta *OptiSejv*](#k03-pol-leta) | `po-dnevih/2027-06-15-torek/` |
 | **sreda 16. 6.** | 19:00 video ZIDAR · Orodje tedna: [Ponudba, ki se ne vrne kot spor](#06-zidar-ponudba) | `po-dnevih/2027-06-16-sreda/` |
 | četrtek 17. 6. | brez objave: odgovori na komentarje in sporočila | |
-| petek 18. 6. | brez objave: odgovori na komentarje in sporočila | |
+| **petek 18. 6.** | 19:00 foto OPTISEJV · Iz Slovenije: [Poletje se začne, ko je delo zapisano](#v22-soca-poletje) | `po-dnevih/2027-06-18-petek/` |
 | sobota 19. 6. | brez objave: odgovori na komentarje in sporočila | |
 | **nedelja 20. 6.** | 19:00 video MIDVA · Praznik: [Ena vaja za *ta* večer](#07-dan-ocetov) | `po-dnevih/2027-06-20-nedelja/` |
 | **ponedeljek 21. 6.** | 19:00 foto STUDIO · Nasvet: [Koliko te stane *prazen* prostor?](#08-studio-zasedenost) | `po-dnevih/2027-06-21-ponedeljek/` |
 | **torek 22. 6.** | 19:00 video SATJE · 60 sekund: [Je tvoj med *prevlažen*?](#k04-vlaga-medu) | `po-dnevih/2027-06-22-torek/` |
 | sreda 23. 6. | brez objave: odgovori na komentarje in sporočila | |
-| četrtek 24. 6. | brez objave: odgovori na komentarje in sporočila | |
+| **četrtek 24. 6.** | 19:00 video ZIDAR · Vprašanje: [Kdaj izveš, da projekt *ne* prinaša?](#v20-marza-projekt) | `po-dnevih/2027-06-24-četrtek/` |
 | **petek 25. 6.** | 19:00 foto OPTISEJV · Praznik: [Vse najboljše, Slovenija](#09-dan-drzavnosti) | `po-dnevih/2027-06-25-petek/` |
 | sobota 26. 6. | brez objave: odgovori na komentarje in sporočila | |
-| nedelja 27. 6. | brez objave: odgovori na komentarje in sporočila | |
+| **nedelja 27. 6.** | 19:00 video RITEM · Vprašanje: [Se poleti selita *skupaj*?](#v21-skupno-bivanje) | `po-dnevih/2027-06-27-nedelja/` |
 | **ponedeljek 28. 6.** | 19:00 foto CIMER · Nasvet: [Nov cimer? Dogovor *prvi* dan](#10-cimer-novi) | `po-dnevih/2027-06-28-ponedeljek/` |
 | **torek 29. 6.** | 19:00 video MIDVA · 60 sekund: [Pogovor, ki *prepreči* prepir](#k05-tedenski-pogovor) | `po-dnevih/2027-06-29-torek/` |
 | sreda 30. 6. | brez objave: odgovori na komentarje in sporočila | |
@@ -112,6 +112,38 @@ Kdor načrtuje samo zaračunljive ure, se konec meseca čudi, kam je šel čas.
 ```
 
 **Nadomestno besedilo (alt):** Kratek video z govorom o izračunu potrebnih ur za mesečni cilj.
+
+---
+
+## <a id="v18-cenik"></a>četrtek 3. 6. ob 19:00 · Reel · FREELANCER
+
+Steber: Kratki video · serija »Vprašanje« · `po-dnevih/2027-06-03-četrtek/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 13 s):
+
+1. 2.2 s · Ponudbe pišeš *od začetka*? · Naredi cenik enkrat
+2. 3 s · Za vsako storitev
+3. 2.6 s · Od kod cene? · Iz tvoje urne postavke.
+4. 2.6 s · Kdaj ga posodobiš? · Enkrat na leto ali ob novi postavki.
+5. 2.6 s · Ponudbe iz cenika, *dosledne* cene · Sledi za nov nasvet vsak ponedeljek. · freelancer.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/mirna.m4a`). Pri ročni objavi jo lahko zamenjaš: Mirna, optimistična instrumentalna glasba.
+
+**Opis** (v `opis.txt`):
+
+```text
+Ponudbe pišeš vsakič od začetka? 🗂️
+
+Naredi cenik storitev enkrat: za vsako storitev enota (ura, kos ali pavšal), privzeta cena in kaj je vključeno. Cene izhajajo iz tvoje urne postavke.
+
+Iz cenika sestavljaš ponudbe, zato so cene dosledne. Posodobi ga enkrat na leto ali ob spremembi postavke.
+
+🔖 Shrani in sledi za nov nasvet vsak ponedeljek.
+
+#optisejv #freelancer #sp #cenik #ponudba
+```
+
+**Nadomestno besedilo (alt):** Kratek video z govorom o ceniku storitev za freelancerje.
 
 ---
 
@@ -241,6 +273,38 @@ Izračunaj s svojimi številkami: kalkulator donosa medu na portalu (povezava v 
 
 ---
 
+## <a id="v19-qr-kozarec"></a>sobota 12. 6. ob 19:00 · Reel · SATJE
+
+Steber: Kratki video · serija »Vprašanje« · `po-dnevih/2027-06-12-sobota/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 13 s):
+
+1. 2.2 s · Kaj naj pokaže QR koda na *kozarcu* medu? · Stran serije, ki gradi zaupanje
+2. 3 s · Na strani serije
+3. 2.6 s · Ne objavljaj
+4. 2.6 s · Pred tiskom? · Kodo preizkusi s telefonom.
+5. 2.6 s · Dovolj velika, *z mirno površino* · Sledi za nov nasvet vsak ponedeljek. · satje.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/mirna.m4a`). Pri ročni objavi jo lahko zamenjaš: Mirna, optimistična instrumentalna glasba.
+
+**Opis** (v `opis.txt`):
+
+```text
+Kaj naj pokaže QR koda na kozarcu medu? 🔳
+
+Javno stran serije: vrsta medu, datum in širše območje točenja, čebelar in kontakt. Natančnih lokacij stojišč in osebnih podatkov ne objavljaj.
+
+Kodo natisni dovolj veliko, z mirno površino okoli nje, in jo pred tiskom preizkusi s telefonom.
+
+🔖 Shrani in sledi za nov nasvet vsak ponedeljek.
+
+#optisejv #čebelarstvo #med #sledljivost #čebelar
+```
+
+**Nadomestno besedilo (alt):** Kratek video z govorom o QR kodi na kozarcu medu.
+
+---
+
 ## <a id="05-ritem-cas-zase"></a>ponedeljek 14. 6. ob 19:00 · Carousel · RITEM
 
 Steber: Nasvet · serija »Nasvet« · `po-dnevih/2027-06-14-ponedeljek/objava/`: `01.jpg` … `06.jpg`
@@ -344,6 +408,30 @@ Najpogostejši spor je »mislil sem, da je to vključeno«. Točka 3 ga prepreč
 
 ---
 
+## <a id="v22-soca-poletje"></a>petek 18. 6. ob 19:00 · Slika · OPTISEJV
+
+Steber: Znamka · serija »Iz Slovenije« · `po-dnevih/2027-06-18-petek/objava/`: `01.jpg`
+
+**Strani:**
+
+1. 📷 Smaragdna reka Soča · Petek popoldne · Poletje se začne, ko je delo zapisano · Lep vikend ob vodi.
+
+**Opis** (v `opis.txt`):
+
+```text
+Smaragdna Soča 💚
+
+Ko so termini, ure in računi zapisani, lahko poleti v petek popoldne res zapreš prenosnik.
+
+Lep vikend!
+
+#optisejv #soča #slovenija #poletje #vikend
+```
+
+**Nadomestno besedilo (alt):** Reka Soča in sporočilo za petek popoldne.
+
+---
+
 ## <a id="07-dan-ocetov"></a>nedelja 20. 6. ob 19:00 · Reel · MIDVA
 
 Steber: Nasvet · serija »Praznik« · vezano na datum · `po-dnevih/2027-06-20-nedelja/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
@@ -443,6 +531,39 @@ Prevlažen med lahko fermentira. Vlago izmeri z refraktometrom pred točenjem in
 
 ---
 
+## <a id="v20-marza-projekt"></a>četrtek 24. 6. ob 19:00 · Reel · ZIDAR
+
+Steber: Kratki video · serija »Vprašanje« · `po-dnevih/2027-06-24-četrtek/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 13 s):
+
+1. 2.2 s · Kdaj izveš, da projekt *ne* prinaša? · Prepozno, če gledaš samo na koncu
+2. 2.6 s · Načrtovana marža · 15 % · Pogodba 200.000 €, stroški 170.000 €.
+3. 2.6 s · Dejanska marža · 8 % · Obračunano 100.000 €, stroški 92.000 €.
+4. 2.8 s · Spremljaj trikrat
+5. 2.6 s · Ukrepaj, *ko je še čas* · Sledi za nov nasvet vsak ponedeljek. · zidar.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hitra elektronska glasba.
+
+**Opis** (v `opis.txt`):
+
+```text
+Kdaj izveš, da projekt ne prinaša? 📉
+
+Primer: pogodba 200.000 €, proračun stroškov 170.000 €, načrtovana marža 15 %.
+Na polovici: obračunanih 100.000 €, stroškov 92.000 €, dejanska marža 8 %.
+
+Maržo spremljaj trikrat: načrtovano, dejansko in napovedano do konca. Ko napovedana pade pod mejo, je še čas za ukrep.
+
+🔖 Shrani in sledi za nov nasvet vsak ponedeljek.
+
+#optisejv #gradbeništvo #marža #izvajalec #gradbišče
+```
+
+**Nadomestno besedilo (alt):** Kratek video z govorom o spremljanju marže na gradbenem projektu.
+
+---
+
 ## <a id="09-dan-drzavnosti"></a>petek 25. 6. ob 19:00 · Slika · OPTISEJV
 
 Steber: Znamka · serija »Praznik« · vezano na datum · `po-dnevih/2027-06-25-petek/objava/`: `01.jpg`
@@ -464,6 +585,38 @@ Lep praznik!
 ```
 
 **Nadomestno besedilo (alt):** Triglav v jutranji svetlobi in voščilo ob dnevu državnosti.
+
+---
+
+## <a id="v21-skupno-bivanje"></a>nedelja 27. 6. ob 19:00 · Reel · RITEM
+
+Steber: Kratki video · serija »Vprašanje« · `po-dnevih/2027-06-27-nedelja/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 14 s):
+
+1. 2.2 s · Se poleti selita *skupaj*? · Dvanajst tem pred selitvijo
+2. 3 s · Denar in dom
+3. 3.2 s · Ljudje in prostor
+4. 2.6 s · In zadnja tema? · Kaj storita, ko se kaj ne obnese.
+5. 2.6 s · Odpreta *vsako* temo · Sledi za nov nasvet vsak ponedeljek. · ritem.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/mirna.m4a`). Pri ročni objavi jo lahko zamenjaš: Mirna, optimistična instrumentalna glasba.
+
+**Opis** (v `opis.txt`):
+
+```text
+Se poleti selita skupaj? 📦
+
+Pred selitvijo se pogovorita o dvanajstih temah: najemnina in stroški, opravila, nakupi, gostje, čas zase, prostor vsakega, spanje, čistoča, hišni ljubljenčki, družina, delo od doma in kaj storita, ko se kaj ne obnese.
+
+Ni treba rešiti vsega takoj, a vsaka tema naj bo vsaj odprta.
+
+🔖 Shrani in sledi za nov nasvet vsak ponedeljek.
+
+#optisejv #par #selitev #skupnobivanje #odnosi
+```
+
+**Nadomestno besedilo (alt):** Kratek video z govorom o dvanajstih temah pred skupno selitvijo.
 
 ---
 

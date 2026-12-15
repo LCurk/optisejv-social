@@ -1,0 +1,8 @@
+Razpored dežurstev v minuti 📋
+
+Primer: pet stanovalcev, sedem dni in štirje termini na dan da 28 terminov. Trije dobijo po šest, dva po pet.
+Naslednji teden začni z imenom, ki je bilo na vrsti zadnje, da se obremenitev izenači.
+
+Brezplačno orodje: portal.optisejv.si/cimer/orodja/generator-razporeda-dezurstev
+
+#optisejv #študentskidom #dežurstva

@@ -1,0 +1,11 @@
+Pralnica v domu brez sporov: tri pravila 🧺
+
+1. vsak stroj ima termine po urah
+2. vsak stanovalec ima dnevno omejitev
+3. prihod potrdi s kodo QR ob stroju, sicer se termin po nekaj minutah sprosti
+
+Primer: 4 stroji in 16 ur obratovanja dajo 64 terminov na dan. Pri 120 stanovalcih je smiselna kvota en termin na dan in trije na teden.
+
+Pravila objavite v pralnici in v aplikaciji.
+
+#optisejv #študentskidom #študenti

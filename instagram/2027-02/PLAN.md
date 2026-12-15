@@ -18,7 +18,7 @@ Vsaka objava ima v levem zgornjem kotu oznako aplikacije (OPTISEJV, STUDIO, FREE
 | četrtek 4. 2. | brez objave: odgovori na komentarje in sporočila | |
 | **petek 5. 2.** | 07:30 carousel FREELANCER · Nasvet: [»Samo še to malenkost …«](#03-freelancer-dodatne-zahteve) | `po-dnevih/2027-02-05-petek/` |
 | sobota 6. 2. | brez objave: odgovori na komentarje in sporočila | |
-| nedelja 7. 2. | brez objave: odgovori na komentarje in sporočila | |
+| **nedelja 7. 2.** | 18:00 reel ZIDAR · Vprašanje: [Kdaj fotografija *vzdrži* spor?](#v06-fotografije-gradbisce) | `po-dnevih/2027-02-07-nedelja/` |
 | **ponedeljek 8. 2.** | 10:00 slika OPTISEJV · Praznik: [Vse naše aplikacije govorijo slovensko.](#04-kulturni-praznik)<br>zgodba OPTISEJV: Najljubši slovenski verz? | `po-dnevih/2027-02-08-ponedeljek/` |
 | **torek 9. 2.** | 19:00 reel MIDVA · 60 sekund: [Shrani si za *naslednji prepir*](#k5-stirje-stavki) | `po-dnevih/2027-02-09-torek/` |
 | **sreda 10. 2.** | 07:30 reel MIDVA · Nasvet: [Prepir uhaja iz rok?](#05-midva-premor) | `po-dnevih/2027-02-10-sreda/` |
@@ -32,14 +32,14 @@ Vsaka objava ima v levem zgornjem kotu oznako aplikacije (OPTISEJV, STUDIO, FREE
 | **četrtek 18. 2.** | 12:00 reel STUDIO · Orodje tedna: [Studio v 13 sekundah](#p-studio) | `po-dnevih/2027-02-18-četrtek/` |
 | **petek 19. 2.** | 18:00 carousel OPTISEJV · Iz Slovenije: [Preizkusi, preden se odločiš](#09-velika-planina-demo) | `po-dnevih/2027-02-19-petek/` |
 | sobota 20. 2. | brez objave: odgovori na komentarje in sporočila | |
-| nedelja 21. 2. | brez objave: odgovori na komentarje in sporočila | |
+| **nedelja 21. 2.** | 18:00 reel CIMER · Vprašanje: [Zakaj sestanek sveta doma traja *dve uri*?](#v07-sestanek-sveta) | `po-dnevih/2027-02-21-nedelja/` |
 | **ponedeljek 22. 2.** | 07:30 reel STUDIO · Nasvet: [Bo stranka paket porabila pravočasno?](#10-studio-veljavnost-paketa) | `po-dnevih/2027-02-22-ponedeljek/` |
 | **torek 23. 2.** | 19:00 reel RITEM · 60 sekund: [Dopust za dva brez dolga: *46 € na teden*](#k6-dopust-za-dva)<br>zgodba ARHITEKT TORTE: Ceno torte izračunaš … | `po-dnevih/2027-02-23-torek/` |
 | **sreda 24. 2.** | 12:00 carousel ARHITEKT TORTE · Orodje tedna: [Koliko te res stane ena torta?](#11-torta-cena) | `po-dnevih/2027-02-24-sreda/` |
 | četrtek 25. 2. | brez objave: odgovori na komentarje in sporočila | |
 | **petek 26. 2.** | 18:00 carousel OPTISEJV · Iz Slovenije: [Kako izberemo, katero aplikacijo izdelamo naslednjo?](#12-kako-izberemo) | `po-dnevih/2027-02-26-petek/` |
 | sobota 27. 2. | brez objave: odgovori na komentarje in sporočila | |
-| nedelja 28. 2. | brez objave: odgovori na komentarje in sporočila | |
+| **nedelja 28. 2.** | 18:00 reel RITEM · Vprašanje: [Skupen račun ali *ločen*?](#v08-skupne-finance) | `po-dnevih/2027-02-28-nedelja/` |
 
 📌 = pripni na profil.
 
@@ -174,6 +174,38 @@ Tako ostaneš prijazen in plačan. Oznaci kolega, ki to potrebuje 👇
 ```
 
 **Nadomestno besedilo (alt):** Carousel o dodatnih zahtevah strank in treh možnostih, ki jih ponudiš.
+
+---
+
+## <a id="v06-fotografije-gradbisce"></a>nedelja 7. 2. ob 18:00 · Reel · ZIDAR
+
+Steber: Kratki video · serija »Vprašanje« · `po-dnevih/2027-02-07-nedelja/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 14 s):
+
+1. 2.2 s · Kdaj fotografija *vzdrži* spor? · Ko ima štiri stvari
+2. 3.2 s · Fotografija ima
+3. 3.4 s · Fotografiraj
+4. 2.6 s · Kje jih hraniš? · Pri dnevnem zapisu, ne v galeriji telefona.
+5. 2.6 s · Fotografija *pred* prekritjem · Sledi za nov nasvet vsak ponedeljek. · zidar.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hitra elektronska glasba.
+
+**Opis** (v `opis.txt`):
+
+```text
+Kdaj fotografija z gradbišča vzdrži spor? 📸
+
+Ko ima datum, lokacijo, povezavo s postavko popisa in merilo na posnetku.
+
+Fotografiraj predvsem dela, ki jih boš prekril (armatura, inštalacije, izolacija), stanje pred začetkom in ovire. Posnetke hrani pri dnevnem zapisu, ne v galeriji telefona.
+
+🔖 Shrani in sledi za nov nasvet vsak ponedeljek.
+
+#optisejv #gradbeništvo #gradbišče #gradbenidnevnik #izvajalec
+```
+
+**Nadomestno besedilo (alt):** Kratek video z govorom o fotodokumentaciji gradbišča.
 
 ---
 
@@ -430,6 +462,45 @@ portal.optisejv.si → izberi aplikacijo → Odpri demo.
 
 ---
 
+## <a id="v07-sestanek-sveta"></a>nedelja 21. 2. ob 18:00 · Reel · CIMER
+
+Steber: Kratki video · serija »Vprašanje« · `po-dnevih/2027-02-21-nedelja/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 17 s):
+
+1. 2.2 s · Zakaj sestanek sveta doma traja *dve uri*? · Ker manjka pet stvari
+2. 2.4 s · Vabilo z dnevnim redom · 1 · Teden prej.
+3. 2.4 s · Preverjena sklepčnost · 2 · Pred glasovanjem.
+4. 2.4 s · Voditelj drži čas · 3 · Vsaka točka ima minute.
+5. 2.4 s · Glasovanje po pravilih · 4 · Večina, kot jo določajo pravila.
+6. 2.6 s · Zapisnik s sklepi · 5 · Odgovorni in roki, objavljen v nekaj dneh.
+7. 2.6 s · Na naslednjem sestanku najprej: *kaj je narejeno* · Sledi za nov nasvet vsak ponedeljek. · cimer.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/mirna.m4a`). Pri ročni objavi jo lahko zamenjaš: Mirna, optimistična instrumentalna glasba.
+
+**Opis** (v `opis.txt`):
+
+```text
+Zakaj sestanek sveta doma traja dve uri? 🗳️
+
+Dober sestanek ima:
+1. vabilo z dnevnim redom teden prej
+2. preverjeno sklepčnost
+3. voditelja, ki drži čas
+4. glasovanje po pravilih
+5. zapisnik s sklepi, odgovornimi in roki
+
+Zapisnik objavite v nekaj dneh, na naslednjem sestanku pa najprej preverite, kaj je bilo narejeno.
+
+🔖 Shrani in sledi za nov nasvet vsak ponedeljek.
+
+#optisejv #študentskidom #samouprava #študenti #sestanek
+```
+
+**Nadomestno besedilo (alt):** Kratek video z govorom o petih sestavinah dobrega sestanka sveta doma.
+
+---
+
 ## <a id="10-studio-veljavnost-paketa"></a>ponedeljek 22. 2. ob 07:30 · Reel · STUDIO
 
 Steber: Nasvet · serija »Nasvet« · `po-dnevih/2027-02-22-ponedeljek/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
@@ -553,3 +624,39 @@ Tvoj poklic potrebuje svoje orodje? Napiši ga v komentar. Najbolj zanimive pred
 ```
 
 **Nadomestno besedilo (alt):** Carousel o tem, kako OptiSejv izbere poklic za novo aplikacijo.
+
+---
+
+## <a id="v08-skupne-finance"></a>nedelja 28. 2. ob 18:00 · Reel · RITEM
+
+Steber: Kratki video · serija »Vprašanje« · `po-dnevih/2027-02-28-nedelja/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 15 s):
+
+1. 2.2 s · Skupen račun ali *ločen*? · Trije modeli
+2. 2.4 s · Vse skupaj · A · En račun za vse.
+3. 2.4 s · Vse ločeno · B · Stroške delita sproti.
+4. 2.8 s · Mešani model · C · Skupni račun za skupne stroške, osebni denar za vsakega.
+5. 2.8 s · Različna dohodka? · Pogosto pravično: vsak prispeva sorazmerno dohodku.
+6. 2.6 s · Zapišita dogovor z merilom *»deluje, ko«* · Sledi za nov nasvet vsak ponedeljek. · ritem.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/mirna.m4a`). Pri ročni objavi jo lahko zamenjaš: Mirna, optimistična instrumentalna glasba.
+
+**Opis** (v `opis.txt`):
+
+```text
+Skupen račun ali ločen? 💳
+
+Pari najpogosteje izberejo enega od treh modelov:
+A) vse skupaj
+B) vse ločeno
+C) mešani model: skupni račun za skupne stroške in osebni denar za vsakega
+
+Pri različnih dohodkih je pogosto pravično, da vsak prispeva sorazmerno svojemu dohodku. Dogovor zapišita in ga enkrat na mesec preglejta.
+
+🔖 Shrani in sledi za nov nasvet vsak ponedeljek.
+
+#optisejv #finance #par #skupnifinance #denar
+```
+
+**Nadomestno besedilo (alt):** Kratek video z govorom o treh modelih skupnih financ v paru.

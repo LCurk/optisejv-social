@@ -18,20 +18,20 @@ Vsaka objava ima v levem zgornjem kotu oznako aplikacije (OPTISEJV, STUDIO, FREE
 | četrtek 4. 3. | brez objave: odgovori na komentarje in sporočila | |
 | **petek 5. 3.** | 07:30 carousel STUDIO · Nasvet: [Nove stranke pridejo iz bližine](#03-studio-nove-stranke) | `po-dnevih/2027-03-05-petek/` |
 | sobota 6. 3. | brez objave: odgovori na komentarje in sporočila | |
-| nedelja 7. 3. | brez objave: odgovori na komentarje in sporočila | |
+| **nedelja 7. 3.** | 18:00 reel MIDVA · Vprašanje: [Zakaj tvoje opravičilo *ne* deluje?](#v09-opravicilo) | `po-dnevih/2027-03-07-nedelja/` |
 | **ponedeljek 8. 3.** | 09:00 slika OPTISEJV · Praznik: [Za vse ženske, ki vodijo svoj posel.](#04-dan-zena) | `po-dnevih/2027-03-08-ponedeljek/` |
 | torek 9. 3. | brez objave: odgovori na komentarje in sporočila | |
 | **sreda 10. 3.** | 07:30 reel FREELANCER · Nasvet: [Koliko si res zaslužil na uro?](#05-freelancer-efektivna) | `po-dnevih/2027-03-10-sreda/` |
 | **četrtek 11. 3.** | 12:00 reel SATJE · Orodje tedna: [Satje v 10 sekundah](#p-satje)<br>zgodba OPTISEJV: Ali veš, kje so shranjeni podatki tvojih strank? | `po-dnevih/2027-03-11-četrtek/` |
 | **petek 12. 3.** | 18:00 carousel OPTISEJV · Iz Slovenije: [Kje so tvoji podatki?](#06-soca-podatki) | `po-dnevih/2027-03-12-petek/` |
 | sobota 13. 3. | brez objave: odgovori na komentarje in sporočila | |
-| nedelja 14. 3. | brez objave: odgovori na komentarje in sporočila | |
+| **nedelja 14. 3.** | 18:00 reel STUDIO · Vprašanje: [Koliko paketov *res* potrebuješ?](#v10-paketi-studio) | `po-dnevih/2027-03-14-nedelja/` |
 | **ponedeljek 15. 3.** | 07:30 carousel CIMER · Nasvet: [Razpored dežurstev brez sestanka](#07-cimer-dezurstva) | `po-dnevih/2027-03-15-ponedeljek/` |
 | **torek 16. 3.** | 19:00 reel STUDIO · 60 sekund: [Do kdaj je odpoved vadbe *brezplačna*?](#k8-rok-odpovedi) | `po-dnevih/2027-03-16-torek/` |
 | **sreda 17. 3.** | 07:30 carousel MIDVA · Nasvet: [Vaja hvaležnosti za dva](#08-midva-hvaleznost) | `po-dnevih/2027-03-17-sreda/` |
 | **četrtek 18. 3.** | 12:00 reel SATJE · Orodje tedna: [Od panja](#09-satje-cebelarka)<br>zgodba SATJE: Zapise o panjih vodiš … | `po-dnevih/2027-03-18-četrtek/` |
 | petek 19. 3. | brez objave: odgovori na komentarje in sporočila | |
-| sobota 20. 3. | brez objave: odgovori na komentarje in sporočila | |
+| **sobota 20. 3.** | 10:00 reel SATJE · Vprašanje: [Kaj čebelarja čaka *to* pomlad?](#v11-pomlad-panji) | `po-dnevih/2027-03-20-sobota/` |
 | nedelja 21. 3. | brez objave: odgovori na komentarje in sporočila | |
 | **ponedeljek 22. 3.** | 07:30 carousel RITEM · Nasvet: [Kdo pri vas misli na vse?](#10-ritem-nevidno-delo) | `po-dnevih/2027-03-22-ponedeljek/` |
 | **torek 23. 3.** | 19:00 reel CIMER · 60 sekund: [Prijava okvare v *1 minuti*](#k9-prijava-okvare) | `po-dnevih/2027-03-23-torek/` |
@@ -183,6 +183,42 @@ Oglasi pomagajo šele, ko je pot od ogleda do rezervacije kratka.
 
 ---
 
+## <a id="v09-opravicilo"></a>nedelja 7. 3. ob 18:00 · Reel · MIDVA
+
+Steber: Kratki video · serija »Vprašanje« · `po-dnevih/2027-03-07-nedelja/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 15 s):
+
+1. 2.2 s · Zakaj tvoje opravičilo *ne* deluje? · Manjka mu en del
+2. 2.4 s · Priznaj dejanje · 1 · Konkretno, kaj si naredil.
+3. 2.4 s · Razumi vpliv · 2 · Kako je to vplivalo na partnerja.
+4. 2.4 s · Obljubi spremembo · 3 · Kaj boš naredil drugače.
+5. 3.4 s · Izniči ga
+6. 2.6 s · Tri dele, *brez ampak* · Sledi za nov nasvet vsak ponedeljek. · midva.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/mirna.m4a`). Pri ročni objavi jo lahko zamenjaš: Mehka, topla glasba.
+
+**Opis** (v `opis.txt`):
+
+```text
+Zakaj tvoje opravičilo ne deluje? 🤝
+
+Opravičilo deluje, ko ima tri dele:
+1. priznanje konkretnega dejanja
+2. razumevanje, kako je vplivalo na partnerja
+3. obljubo konkretne spremembe
+
+Izničijo ga besede »ampak«, pogojni »če te je prizadelo«, razlaganje namena in pritisk, da ga partner takoj sprejme.
+
+🔖 Shrani in sledi za nov nasvet vsak ponedeljek.
+
+#optisejv #odnosi #par #opravičilo #komunikacija
+```
+
+**Nadomestno besedilo (alt):** Kratek video z govorom o treh delih opravičila, ki deluje.
+
+---
+
 ## <a id="04-dan-zena"></a>ponedeljek 8. 3. ob 09:00 · Slika · OPTISEJV
 
 Steber: Zgodbe · serija »Praznik« · vezano na datum · `po-dnevih/2027-03-08-ponedeljek/objava/`: `01.jpg`
@@ -291,6 +327,44 @@ Vprašanje o podatkih? Napiši nam v sporočilo.
 ```
 
 **Nadomestno besedilo (alt):** Smaragdna reka Soča in kako OptiSejv ravna s podatki.
+
+---
+
+## <a id="v10-paketi-studio"></a>nedelja 14. 3. ob 18:00 · Reel · STUDIO
+
+Steber: Kratki video · serija »Vprašanje« · `po-dnevih/2027-03-14-nedelja/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 17 s):
+
+1. 2.2 s · Koliko paketov *res* potrebuješ? · Tri do štiri
+2. 2.4 s · Posamezen obisk · 1 · Za preizkus.
+3. 2.4 s · Karta za 10 obiskov · 2 · Veljavnost tri mesece.
+4. 2.4 s · Mesečna neomejena · 3 · Za redne.
+5. 2.4 s · Uvodni paket · 4 · Za nove stranke.
+6. 3 s · Pravilo
+7. 2.6 s · Pravila zapiši *ob nakupu* · Sledi za nov nasvet vsak ponedeljek. · studio.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/mirna.m4a`). Pri ročni objavi jo lahko zamenjaš: Mirna, optimistična instrumentalna glasba.
+
+**Opis** (v `opis.txt`):
+
+```text
+Koliko paketov res potrebuje manjši studio? 🎟️
+
+Tri do štiri:
+1. posamezen obisk
+2. karta za 10 obiskov z veljavnostjo treh mesecev
+3. mesečna neomejena vadba
+4. uvodni paket za nove stranke
+
+Cena na obisk naj pada z večjim paketom, veljavnost pa naj spodbuja redno prihajanje. Vsa pravila zapiši ob nakupu.
+
+🔖 Shrani in sledi za nov nasvet vsak ponedeljek.
+
+#optisejv #pilatesslovenija #vodenjestudia #paketi #jogaslovenija
+```
+
+**Nadomestno besedilo (alt):** Kratek video z govorom o paketih in kartah za manjši studio.
 
 ---
 
@@ -419,6 +493,40 @@ Demo z izmišljenimi podatki odpreš brez prijave (povezava v profilu).
 ```
 
 **Nadomestno besedilo (alt):** Reel: čebelarka pri panju, zasloni aplikacije Satje in polnjenje kozarcev medu.
+
+---
+
+## <a id="v11-pomlad-panji"></a>sobota 20. 3. ob 10:00 · Reel · SATJE
+
+Steber: Kratki video · serija »Vprašanje« · `po-dnevih/2027-03-20-sobota/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 14 s):
+
+1. 2.2 s · Kaj čebelarja čaka *to* pomlad? · Čebelarsko leto v petih obdobjih
+2. 3.6 s · Čebelarsko leto
+3. 3.2 s · Zapisi ob tem
+4. 2.6 s · Kdaj točno? · Odvisno od lege, paše in vremena.
+5. 2.6 s · Prvi pomladni *pregled* · Sledi za nov nasvet vsak ponedeljek. · satje.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/mirna.m4a`). Pri ročni objavi jo lahko zamenjaš: Mirna, optimistična instrumentalna glasba.
+
+**Opis** (v `opis.txt`):
+
+```text
+Kaj čebelarja čaka to pomlad? 🌸
+
+Čebelarsko leto se okvirno deli na zimski mir, pomladni razvoj, rojilno obdobje in pašo, točenje ter pripravo na zimo.
+
+Za vsako obdobje so značilna dela pri panjih in zapisi: pregledi, zdravljenja s karenco, točenje s serijami in zimsko krmljenje. Natančni časi so odvisni od lege, paše in vremena.
+
+Vesel prvi pomladni dan!
+
+🔖 Shrani in sledi za nov nasvet vsak ponedeljek.
+
+#optisejv #čebelarstvo #pomlad #čebelar #kranjskačebela
+```
+
+**Nadomestno besedilo (alt):** Kratek video z govorom o obdobjih čebelarskega leta ob prvem pomladnem dnevu.
 
 ---
 

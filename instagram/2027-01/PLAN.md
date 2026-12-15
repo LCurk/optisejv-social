@@ -13,7 +13,7 @@ Vsaka objava ima v levem zgornjem kotu oznako aplikacije (OPTISEJV, STUDIO, FREE
 | Dan | Kaj objaviš | Mapa |
 | --- | --- | --- |
 | **petek 1. 1.** | zgodba OPTISEJV: Kako ambiciozno začenjaš leto? | `po-dnevih/2027-01-01-petek/` |
-| sobota 2. 1. | brez objave: odgovori na komentarje in sporočila | |
+| **sobota 2. 1.** | 11:00 reel RITEM · Vprašanje: [Imata *skupen* proračun za 2027?](#v01-proracun-para) | `po-dnevih/2027-01-02-sobota/` |
 | nedelja 3. 1. | brez objave: odgovori na komentarje in sporočila | |
 | **ponedeljek 4. 1.** | 07:30 reel OPTISEJV · Praznik: [Januarski seznam za tvoj posel](#01-januarski-seznam) | `po-dnevih/2027-01-04-ponedeljek/` |
 | **torek 5. 1.** | 19:00 reel FREELANCER · 60 sekund: [Tvoja urna postavka je *prenizka*](#k1-urna-postavka)<br>zgodba OPTISEJV: En stavek. Mi ti pomagamo s številkami. | `po-dnevih/2027-01-05-torek/` |
@@ -21,30 +21,67 @@ Vsaka objava ima v levem zgornjem kotu oznako aplikacije (OPTISEJV, STUDIO, FREE
 | četrtek 7. 1. | brez objave: odgovori na komentarje in sporočila | |
 | **petek 8. 1.** | 18:00 carousel OPTISEJV · Iz Slovenije: [Eno orodje. En poklic.](#02-vsako-orodje-en-poklic) | `po-dnevih/2027-01-08-petek/` |
 | sobota 9. 1. | brez objave: odgovori na komentarje in sporočila | |
-| nedelja 10. 1. | brez objave: odgovori na komentarje in sporočila | |
+| **nedelja 10. 1.** | 18:00 reel FREELANCER · Vprašanje: [Je januar čas za *višjo* ceno?](#v02-zvisati-ceno) | `po-dnevih/2027-01-10-nedelja/` |
 | **ponedeljek 11. 1.** | 07:30 carousel FREELANCER · Nasvet: [Kako zvišati ceno, ne da izgubiš stranke](#04-freelancer-zvisaj-ceno) | `po-dnevih/2027-01-11-ponedeljek/` |
 | **torek 12. 1.** | 19:00 reel FREELANCER · 60 sekund: [Dve številki, ki ju mora poznati *vsak s.p.*](#k2-prag-ddv)<br>zgodba FREELANCER: Boš letos zvišal ceno? | `po-dnevih/2027-01-12-torek/` |
 | **sreda 13. 1.** | 07:30 carousel FREELANCER · Nasvet: [Ponudba, ki jo stranka razume v eni minuti](#05-freelancer-ponudba) | `po-dnevih/2027-01-13-sreda/` |
 | **četrtek 14. 1.** | 12:00 reel OPTISEJV · Orodje tedna: [Katera aplikacija je zate?](#p-vse) | `po-dnevih/2027-01-14-četrtek/` |
 | **petek 15. 1.** | 07:30 carousel SATJE · Nasvet: [Zimski mir pri panjih](#06-satje-zimski-mir)<br>zgodba OPTISEJV: Hvala, da ste z nami. Katera tema vam je bila najbolj uporabna? | `po-dnevih/2027-01-15-petek/` |
 | sobota 16. 1. | brez objave: odgovori na komentarje in sporočila | |
-| nedelja 17. 1. | brez objave: odgovori na komentarje in sporočila | |
+| **nedelja 17. 1.** | 18:00 reel MIDVA · Vprašanje: [Zakaj partner *ne* sliši tvoje prošnje?](#v03-kritika-prosnja) | `po-dnevih/2027-01-17-nedelja/` |
 | **ponedeljek 18. 1.** | 07:30 reel ZIDAR · Nasvet: [Fotografija, ki vzdrži spor](#07-zidar-fotografija) | `po-dnevih/2027-01-18-ponedeljek/` |
 | torek 19. 1. | brez objave: odgovori na komentarje in sporočila | |
 | **sreda 20. 1.** | 12:00 carousel OPTISEJV · Orodje tedna: [Znanje za tvoj poklic, brezplačno](#08-portal-clanki) | `po-dnevih/2027-01-20-sreda/` |
 | četrtek 21. 1. | brez objave: odgovori na komentarje in sporočila | |
 | **petek 22. 1.** | 07:30 carousel MIDVA · Nasvet: [Kritika ali prošnja?](#09-midva-kritika-prosnja)<br>zgodba OPTISEJV: Administracija ob kavi ali ob čaju? | `po-dnevih/2027-01-22-petek/` |
 | sobota 23. 1. | brez objave: odgovori na komentarje in sporočila | |
-| nedelja 24. 1. | brez objave: odgovori na komentarje in sporočila | |
+| **nedelja 24. 1.** | 18:00 reel STUDIO · Vprašanje: [Zakaj nova stranka *ne* pride drugič?](#v04-prva-vadba) | `po-dnevih/2027-01-24-nedelja/` |
 | **ponedeljek 25. 1.** | 07:30 reel FREELANCER · Nasvet: [E-računi od 2028: kaj se spremeni zate?](#10-freelancer-e-racuni) | `po-dnevih/2027-01-25-ponedeljek/` |
 | **torek 26. 1.** | 19:00 reel FREELANCER · 60 sekund: [Ne začni dela *brez tega*](#k3-predujem) | `po-dnevih/2027-01-26-torek/` |
 | **sreda 27. 1.** | 12:00 reel FREELANCER · Orodje tedna: [Freelancer v 10 sekundah](#p-freelancer) | `po-dnevih/2027-01-27-sreda/` |
 | **četrtek 28. 1.** | 07:30 carousel CIMER · Nasvet: [Novi stanovalci v februarju?](#12-cimer-novi-stanovalci)<br>zgodba CIMER: Kaj vas v domu najbolj jezi? | `po-dnevih/2027-01-28-četrtek/` |
 | **petek 29. 1.** | 18:00 slika OPTISEJV · Iz Slovenije: [Manj administracije.](#11-bohinj-manj-administracije) | `po-dnevih/2027-01-29-petek/` |
 | sobota 30. 1. | brez objave: odgovori na komentarje in sporočila | |
-| nedelja 31. 1. | brez objave: odgovori na komentarje in sporočila | |
+| **nedelja 31. 1.** | 18:00 reel SATJE · Vprašanje: [Kaj *mora* pisati na nalepki medu?](#v05-nalepka-medu) | `po-dnevih/2027-01-31-nedelja/` |
 
 📌 = pripni na profil.
+
+---
+
+## <a id="v01-proracun-para"></a>sobota 2. 1. ob 11:00 · Reel · RITEM
+
+Steber: Kratki video · serija »Vprašanje« · `po-dnevih/2027-01-02-sobota/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 15 s):
+
+1. 2.2 s · Imata *skupen* proračun za 2027? · Štirje deli, deset minut na mesec
+2. 2.4 s · Skupni dohodek · 1 · Kar pride na oba računa.
+3. 2.4 s · Skupni stroški · 2 · Po kategorijah, iz zadnjih dveh mesecev.
+4. 2.4 s · Varčevanje · 3 · Znesek, ki gre na stran najprej.
+5. 2.8 s · Osebni denar · 4 · O njem vsak odloča sam. To zmanjša največ prepirov.
+6. 2.6 s · Enkrat na mesec, *deset minut* · Sledi za nov nasvet vsak ponedeljek. · ritem.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/mirna.m4a`). Pri ročni objavi jo lahko zamenjaš: Mirna, optimistična instrumentalna glasba.
+
+**Opis** (v `opis.txt`):
+
+```text
+Imata skupen proračun za 2027? 💶
+
+Mesečni proračun para ima štiri dele:
+1. skupni dohodek
+2. skupne stroške po kategorijah
+3. znesek za varčevanje
+4. osebni denar za vsakega
+
+Sestavita ga iz zadnjih dveh mesecev porabe in ga enkrat na mesec v desetih minutah pregledata. Osebni denar, o katerem vsak odloča sam, zmanjša največ prepirov.
+
+🔖 Shrani in sledi za nov nasvet vsak ponedeljek.
+
+#optisejv #proračun #par #novoleto #finance
+```
+
+**Nadomestno besedilo (alt):** Kratek video z govorom o štirih delih mesečnega proračuna para.
 
 ---
 
@@ -178,6 +215,39 @@ Kaj je tvoj poklic? Napiši v komentar 👇
 ```
 
 **Nadomestno besedilo (alt):** Zimski gozd na Pohorju in besedilo o tem, zakaj vsako orodje OptiSejv nastane za en poklic.
+
+---
+
+## <a id="v02-zvisati-ceno"></a>nedelja 10. 1. ob 18:00 · Reel · FREELANCER
+
+Steber: Kratki video · serija »Vprašanje« · `po-dnevih/2027-01-10-nedelja/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 14 s):
+
+1. 2.2 s · Je januar čas za *višjo* ceno? · Da. Tako jo zvišaš brez izgube strank
+2. 2.4 s · Enkrat na leto · 1 · Januar je naraven trenutek.
+3. 2.4 s · Mesec dni vnaprej · 2 · Stranke imajo čas za načrt.
+4. 2.4 s · Utemelji z vrednostjo · 3 · Ne z opravičilom.
+5. 2.4 s · Večina sprejme · 10 % · Zvišanje do približno deset odstotkov.
+6. 2.6 s · Napiši obvestilo *ta teden* · Sledi za nov nasvet vsak ponedeljek. · freelancer.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/mirna.m4a`). Pri ročni objavi jo lahko zamenjaš: Mirna, optimistična instrumentalna glasba.
+
+**Opis** (v `opis.txt`):
+
+```text
+Je januar čas za višjo ceno? 📈
+
+Da. Ceno zvišaj enkrat na leto, napovej jo vsaj mesec dni prej in jo utemelji z vrednostjo, ne z opravičilom.
+
+Zvišanje do približno 10 % večina strank sprejme brez težav. Stranke, ki ne sprejmejo nobenega zvišanja, so pogosto tiste, ki se ne splačajo.
+
+🔖 Shrani in sledi za nov nasvet vsak ponedeljek.
+
+#optisejv #freelancer #sp #cena #urnapostavka
+```
+
+**Nadomestno besedilo (alt):** Kratek video z govorom o tem, kako zvišati ceno storitev.
 
 ---
 
@@ -337,6 +407,41 @@ Natančni časi sezone so odvisni od lege, paše in vremena.
 
 ---
 
+## <a id="v03-kritika-prosnja"></a>nedelja 17. 1. ob 18:00 · Reel · MIDVA
+
+Steber: Kratki video · serija »Vprašanje« · `po-dnevih/2027-01-17-nedelja/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 13 s):
+
+1. 2.2 s · Zakaj partner *ne* sliši tvoje prošnje? · Ker zveni kot kritika
+2. 2.6 s · »Vedno si tako nemaren.« · Kritika napade osebo. Odgovor: obramba.
+3. 2.6 s · »Prosim, pospravi posodo pred spanjem.« · Prošnja opiše dejanje. Odgovor: dejanje.
+4. 2.8 s · Prošnja ima tri dele
+5. 2.6 s · Ena prošnja *ta teden* · Sledi za nov nasvet vsak ponedeljek. · midva.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/mirna.m4a`). Pri ročni objavi jo lahko zamenjaš: Mehka, topla glasba.
+
+**Opis** (v `opis.txt`):
+
+```text
+Zakaj partner ne sliši tvoje prošnje? 💬
+
+Ker pogosto zveni kot kritika.
+
+❌ »Vedno si tako nemaren.« (napade osebo, odgovor je obramba)
+✅ »Prosim, pospravi posodo pred spanjem, ker zjutraj rada začnem v čisti kuhinji.« (opiše dejanje, odgovor je dejanje)
+
+Prošnja ima tri dele: kaj, zakaj in kdaj.
+
+🔖 Shrani in sledi za nov nasvet vsak ponedeljek.
+
+#optisejv #odnosi #par #komunikacija #prošnja
+```
+
+**Nadomestno besedilo (alt):** Kratek video z govorom o razliki med kritiko in prošnjo.
+
+---
+
 ## <a id="07-zidar-fotografija"></a>ponedeljek 18. 1. ob 07:30 · Reel · ZIDAR
 
 Steber: Nasvet · serija »Nasvet« · `po-dnevih/2027-01-18-ponedeljek/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
@@ -432,6 +537,43 @@ Preizkusi brezplačnega pomočnika za izjavo (povezava v profilu).
 ```
 
 **Nadomestno besedilo (alt):** Par se pogovarja v kuhinji; razlika med kritiko in prošnjo.
+
+---
+
+## <a id="v04-prva-vadba"></a>nedelja 24. 1. ob 18:00 · Reel · STUDIO
+
+Steber: Kratki video · serija »Vprašanje« · `po-dnevih/2027-01-24-nedelja/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 15 s):
+
+1. 2.2 s · Zakaj nova stranka *ne* pride drugič? · Prva vadba odloči
+2. 2.4 s · Navodila pred obiskom · 1 · Kje, kaj prinese, kdaj naj pride.
+3. 2.4 s · Osebni sprejem · 2 · Ime, pozdrav, kratek ogled.
+4. 2.4 s · Prilagoditev med vadbo · 3 · Lažja različica vaj.
+5. 2.6 s · Sporočilo naslednji dan · 4 · S ponudbo paketa.
+6. 2.6 s · Pokliči po *dveh tednih* · Sledi za nov nasvet vsak ponedeljek. · studio.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/mirna.m4a`). Pri ročni objavi jo lahko zamenjaš: Mirna, optimistična instrumentalna glasba.
+
+**Opis** (v `opis.txt`):
+
+```text
+Zakaj nova stranka ne pride drugič? 🧘
+
+Prva vadba odloči, ali bo kupila paket. Pomagajo:
+1. jasna navodila pred obiskom
+2. osebni sprejem
+3. prilagoditev med vadbo
+4. sporočilo naslednji dan s ponudbo paketa
+
+Če se v dveh tednih ne vrne, jo pokliči ali ji piši.
+
+🔖 Shrani in sledi za nov nasvet vsak ponedeljek.
+
+#optisejv #pilatesslovenija #jogaslovenija #vodenjestudia #novestranke
+```
+
+**Nadomestno besedilo (alt):** Kratek video z govorom o tem, kako prva vadba nove stranke vpliva na nakup paketa.
 
 ---
 
@@ -576,3 +718,40 @@ Kje preživiš svojo prosto nedeljo? 👇
 ```
 
 **Nadomestno besedilo (alt):** Bohinjsko jezero pozimi in besedilo: Manj administracije. Več časa za Bohinj ob nedeljah.
+
+---
+
+## <a id="v05-nalepka-medu"></a>nedelja 31. 1. ob 18:00 · Reel · SATJE
+
+Steber: Kratki video · serija »Vprašanje« · `po-dnevih/2027-01-31-nedelja/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 14 s):
+
+1. 2.2 s · Kaj *mora* pisati na nalepki medu? · Sedem podatkov
+2. 3.4 s · Na nalepki
+3. 2.8 s · In še
+4. 2.6 s · Vrsta medu? · Le, če med pretežno izvira iz te paše.
+5. 2.6 s · Preveri nalepke *pred* sezono · Sledi za nov nasvet vsak ponedeljek. · satje.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/mirna.m4a`). Pri ročni objavi jo lahko zamenjaš: Mirna, optimistična instrumentalna glasba.
+
+**Opis** (v `opis.txt`):
+
+```text
+Kaj mora pisati na nalepki medu? 🍯
+
+→ ime živila (»med« ali vrsta medu)
+→ neto količina
+→ datum najboljše uporabe
+→ oznaka serije
+→ ime in naslov nosilca dejavnosti
+→ država porekla
+
+Vrsto medu navedeš le, če med pretežno izvira iz te paše. Zima je pravi čas, da nalepke pregledaš pred sezono.
+
+🔖 Shrani in sledi za nov nasvet vsak ponedeljek.
+
+#optisejv #čebelarstvo #med #čebelar #nalepka
+```
+
+**Nadomestno besedilo (alt):** Kratek video z govorom o obveznih podatkih na nalepki medu.

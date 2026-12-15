@@ -20,7 +20,7 @@ Vsaka objava ima v levem zgornjem kotu oznako aplikacije (OPTISEJV, STUDIO, FREE
 | četrtek 6. 5. | brez objave: odgovori na komentarje in sporočila | |
 | **petek 7. 5.** | 18:00 slika OPTISEJV · Iz Slovenije: [Zapri prenosnik, odpri okno](#04-pohorje-maj) | `po-dnevih/2027-05-07-petek/` |
 | sobota 8. 5. | brez objave: odgovori na komentarje in sporočila | |
-| nedelja 9. 5. | brez objave: odgovori na komentarje in sporočila | |
+| **nedelja 9. 5.** | 18:00 reel RITEM · Vprašanje: [Telefon za večerjo: *da* ali ne?](#v15-zasloni) | `po-dnevih/2027-05-09-nedelja/` |
 | **ponedeljek 10. 5.** | 07:30 carousel SATJE · Nasvet: [Katere barve je matica letnika 2027?](#05-satje-matica)<br>zgodba SATJE: Katere barve je matica letnika 2027? | `po-dnevih/2027-05-10-ponedeljek/` |
 | **torek 11. 5.** | 19:00 reel FREELANCER · 60 sekund: [Ne reci *takoj* da](#k02-dodatne-zahteve) | `po-dnevih/2027-05-11-torek/` |
 | sreda 12. 5. | brez objave: odgovori na komentarje in sporočila | |
@@ -34,14 +34,14 @@ Vsaka objava ima v levem zgornjem kotu oznako aplikacije (OPTISEJV, STUDIO, FREE
 | **četrtek 20. 5.** | 09:00 reel SATJE · Praznik: [Svetovni dan čebel](#09-dan-cebel)<br>zgodba SATJE: Ali kupuješ med pri lokalnem čebelarju? | `po-dnevih/2027-05-20-četrtek/` |
 | **petek 21. 5.** | 18:00 slika OPTISEJV · Iz Slovenije: [Za poklice, ki jih poznamo](#10-brda-maj) | `po-dnevih/2027-05-21-petek/` |
 | sobota 22. 5. | brez objave: odgovori na komentarje in sporočila | |
-| nedelja 23. 5. | brez objave: odgovori na komentarje in sporočila | |
+| **nedelja 23. 5.** | 18:00 reel STUDIO · Vprašanje: [Inštruktor zboli *zjutraj*. Kaj zdaj?](#v16-nadomescanje) | `po-dnevih/2027-05-23-nedelja/` |
 | **ponedeljek 24. 5.** | 07:30 carousel ZIDAR · Nasvet: [Pogodbena kazen: koliko te *res* stane zamuda?](#11-zidar-kazen) | `po-dnevih/2027-05-24-ponedeljek/` |
 | **torek 25. 5.** | 19:00 reel ZIDAR · 60 sekund: [Zakaj dobiš *manj*, kot si zaračunal?](#k04-zadrzek) | `po-dnevih/2027-05-25-torek/` |
 | **sreda 26. 5.** | 12:00 reel STUDIO · Orodje tedna: [Kako plačati inštruktorja?](#12-studio-izplacilo) | `po-dnevih/2027-05-26-sreda/` |
 | četrtek 27. 5. | brez objave: odgovori na komentarje in sporočila | |
 | **petek 28. 5.** | 18:00 slika OPTISEJV · Iz Slovenije: [Več kot 150 člankov za tvoj poklic](#13-ljubljana-maj)<br>zgodba FREELANCER: Koliko ur si ta teden zaračunal? | `po-dnevih/2027-05-28-petek/` |
 | sobota 29. 5. | brez objave: odgovori na komentarje in sporočila | |
-| nedelja 30. 5. | brez objave: odgovori na komentarje in sporočila | |
+| **nedelja 30. 5.** | 18:00 reel MIDVA · Vprašanje: [Zakaj stres iz službe *pristane* na partnerju?](#v17-stres) | `po-dnevih/2027-05-30-nedelja/` |
 | **ponedeljek 31. 5.** | 07:30 carousel FREELANCER · Nasvet: [Poročilo stranki v *4 vrsticah*](#14-freelancer-porocilo) | `po-dnevih/2027-05-31-ponedeljek/` |
 
 📌 = pripni na profil.
@@ -199,6 +199,38 @@ Lep vikend!
 ```
 
 **Nadomestno besedilo (alt):** Gozd na Pohorju in sporočilo za petek popoldne.
+
+---
+
+## <a id="v15-zasloni"></a>nedelja 9. 5. ob 18:00 · Reel · RITEM
+
+Steber: Kratki video · serija »Vprašanje« · `po-dnevih/2027-05-09-nedelja/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 13 s):
+
+1. 2.2 s · Telefon za večerjo: *da* ali ne? · Dogovor, ki zdrži
+2. 3 s · Konkretno in za oba
+3. 3 s · Pomaga
+4. 2.6 s · Kdaj preverita? · Po dveh tednih. Nato prilagodita.
+5. 2.6 s · Poskusita *dva tedna* · Sledi za nov nasvet vsak ponedeljek. · ritem.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/mirna.m4a`). Pri ročni objavi jo lahko zamenjaš: Mirna, optimistična instrumentalna glasba.
+
+**Opis** (v `opis.txt`):
+
+```text
+Telefon za večerjo: da ali ne? 📱
+
+Dogovor o zaslonih deluje, ko je konkreten in obojestranski: brez telefona med večerjo, v spalnici ali uro pred spanjem.
+
+Pomagata skupno mesto za polnjenje zunaj spalnice in jasna izjema za nujne klice. Po dveh tednih preverita, kako gre.
+
+🔖 Shrani in sledi za nov nasvet vsak ponedeljek.
+
+#optisejv #par #zasloni #telefon #družina
+```
+
+**Nadomestno besedilo (alt):** Kratek video z govorom o dogovoru o zaslonih v paru.
 
 ---
 
@@ -465,6 +497,40 @@ Vse na portal.optisejv.si
 
 ---
 
+## <a id="v16-nadomescanje"></a>nedelja 23. 5. ob 18:00 · Reel · STUDIO
+
+Steber: Kratki video · serija »Vprašanje« · `po-dnevih/2027-05-23-nedelja/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 12 s):
+
+1. 2.2 s · Inštruktor zboli *zjutraj*. Kaj zdaj? · Trije koraki
+2. 2.4 s · Zamenjava z enakim znanjem · 1 · Kdo je ob tem času prost?
+3. 2.4 s · Sicer spremeni ali odpovej · 2 · Raje kot slaba vadba.
+4. 2.6 s · Obvesti stranke takoj · 3 · Novi inštruktor ali vrnjen obisk.
+5. 2.6 s · Znanja zapiši *vnaprej* · Sledi za nov nasvet vsak ponedeljek. · studio.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/mirna.m4a`). Pri ročni objavi jo lahko zamenjaš: Mirna, optimistična instrumentalna glasba.
+
+**Opis** (v `opis.txt`):
+
+```text
+Inštruktor zboli zjutraj. Kaj zdaj? 🤒
+
+1. Poišči zamenjavo med inštruktorji z enakim znanjem, ki so ob tem času prosti.
+2. Če je ni, vadbo spremeni ali odpovej.
+3. Stranke z rezervacijo obvesti takoj: z novim inštruktorjem ali z vrnjenim obiskom na paketu.
+
+Hitro gre, ko so znanja in razpoložljivost zapisani vnaprej.
+
+🔖 Shrani in sledi za nov nasvet vsak ponedeljek.
+
+#optisejv #pilatesslovenija #vodenjestudia #inštruktor #jogaslovenija
+```
+
+**Nadomestno besedilo (alt):** Kratek video z govorom o nadomeščanju bolnega inštruktorja.
+
+---
+
 ## <a id="11-zidar-kazen"></a>ponedeljek 24. 5. ob 07:30 · Carousel · ZIDAR
 
 Steber: Nasvet · serija »Nasvet« · `po-dnevih/2027-05-24-ponedeljek/objava/`: `01.jpg` … `06.jpg`
@@ -586,6 +652,42 @@ Brez registracije: portal.optisejv.si
 ```
 
 **Nadomestno besedilo (alt):** Ljubljanski grad in sporočilo o brezplačnih člankih na portalu.
+
+---
+
+## <a id="v17-stres"></a>nedelja 30. 5. ob 18:00 · Reel · MIDVA
+
+Steber: Kratki video · serija »Vprašanje« · `po-dnevih/2027-05-30-nedelja/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 14 s):
+
+1. 2.2 s · Zakaj stres iz službe *pristane* na partnerju? · Ker je doma najvarneje
+2. 2.4 s · Čas za prehod · 1 · Nekaj minut, preden začneta.
+3. 2.4 s · Pogovor o stresu · 2 · Partner posluša, ne svetuje.
+4. 2.4 s · Kaj spustita · 3 · Začasno, skupaj odločeno.
+5. 2.4 s · Kdo je nasprotnik? · Stres, ne partner.
+6. 2.6 s · Stres je *skupni* nasprotnik · Sledi za nov nasvet vsak ponedeljek. · midva.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/mirna.m4a`). Pri ročni objavi jo lahko zamenjaš: Mehka, topla glasba.
+
+**Opis** (v `opis.txt`):
+
+```text
+Zakaj stres iz službe pristane na partnerju? 😮‍💨
+
+Ker je doma najvarneje. Pomagajo trije dogovori:
+1. kratek čas za prehod domov
+2. pogovor o stresu, v katerem partner posluša in ne svetuje
+3. skupna odločitev, kaj v obdobju stresa začasno spustita
+
+Stres je skupni nasprotnik, ne partner.
+
+🔖 Shrani in sledi za nov nasvet vsak ponedeljek.
+
+#optisejv #odnosi #par #stres #službainodnos
+```
+
+**Nadomestno besedilo (alt):** Kratek video z govorom o stresu od zunaj v odnosu.
 
 ---
 

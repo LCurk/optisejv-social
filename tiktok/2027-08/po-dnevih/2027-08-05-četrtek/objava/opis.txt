@@ -1,0 +1,11 @@
+Koliko medu še imaš? 🍯
+
+Primer: točenje akacije, 120 kg v serijo 2026-03-AK.
+Polnjenje: 60 kozarcev po 900 g in 40 po 450 g porabi 72 kg.
+Ostane 48 kg v posodi in 100 kozarcev.
+
+Zalogo vodi po serijah: med v posodah (kg) in kozarci (kosi). Enkrat na mesec naredi inventuro.
+
+Vodnik: portal.optisejv.si/satje/clanki/zaloga-medu
+
+#optisejv #čebelarstvo #med #točenjemedu #čebelar

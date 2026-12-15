@@ -14,7 +14,7 @@ Vsaka objava ima v levem zgornjem kotu oznako aplikacije (OPTISEJV, STUDIO, FREE
 | --- | --- | --- |
 | **četrtek 1. 4.** | 18:00 reel OPTISEJV · Praznik: [To ni šala](#01-prvi-april)<br>zgodba OPTISEJV: Ali si že preizkusil demo brez prijave? | `po-dnevih/2027-04-01-četrtek/` |
 | petek 2. 4. | brez objave: odgovori na komentarje in sporočila | |
-| sobota 3. 4. | brez objave: odgovori na komentarje in sporočila | |
+| **sobota 3. 4.** | 11:00 reel FREELANCER · Vprašanje: [Kaj vprašati stranko v *prvih* 30 minutah?](#v12-prvi-pogovor) | `po-dnevih/2027-04-03-sobota/` |
 | nedelja 4. 4. | brez objave: odgovori na komentarje in sporočila | |
 | **ponedeljek 5. 4.** | 07:30 carousel STUDIO · Nasvet: [Do kdaj je odpoved vadbe brezplačna?](#03-studio-odpoved)<br>zgodba ZIDAR: Koliko rezerve pri betonu na neravni podlagi? | `po-dnevih/2027-04-05-ponedeljek/` |
 | **torek 6. 4.** | 19:00 reel FREELANCER · 60 sekund: [Pošlji *ta* opomnik](#k10-opomnik) | `po-dnevih/2027-04-06-torek/` |
@@ -22,14 +22,14 @@ Vsaka objava ima v levem zgornjem kotu oznako aplikacije (OPTISEJV, STUDIO, FREE
 | **četrtek 8. 4.** | 12:00 reel ZIDAR · Orodje tedna: [Zidar v 10 sekundah](#p-zidar) | `po-dnevih/2027-04-08-četrtek/` |
 | **petek 9. 4.** | 12:00 reel SATJE · Orodje tedna: [Ali paša medi?](#04-satje-tehtnica) | `po-dnevih/2027-04-09-petek/` |
 | sobota 10. 4. | brez objave: odgovori na komentarje in sporočila | |
-| nedelja 11. 4. | brez objave: odgovori na komentarje in sporočila | |
+| **nedelja 11. 4.** | 18:00 reel CIMER · Vprašanje: [Kdo je *zadnji* uporabljal učilnico?](#v13-skupni-prostori) | `po-dnevih/2027-04-11-nedelja/` |
 | **ponedeljek 12. 4.** | 07:30 carousel FREELANCER · Nasvet: [Predujem ni nevljudnost](#05-freelancer-predujem) | `po-dnevih/2027-04-12-ponedeljek/` |
 | **torek 13. 4.** | 19:00 reel ZIDAR · 60 sekund: [Primopredaja: 5 stvari *v zapisnik*](#k11-zapisnik) | `po-dnevih/2027-04-13-torek/` |
 | **sreda 14. 4.** | 07:30 reel RITEM · Nasvet: [Pomladno čiščenje tudi za delitev opravil](#06-ritem-pomladno-ciscenje)<br>zgodba RITEM: Kdo pri vas ve, kdaj zmanjka pralnega praška? | `po-dnevih/2027-04-14-sreda/` |
 | četrtek 15. 4. | brez objave: odgovori na komentarje in sporočila | |
 | **petek 16. 4.** | 18:00 slika OPTISEJV · Iz Slovenije: [Izračunaš v brskalniku](#07-savica-brskalnik) | `po-dnevih/2027-04-16-petek/` |
 | sobota 17. 4. | brez objave: odgovori na komentarje in sporočila | |
-| nedelja 18. 4. | brez objave: odgovori na komentarje in sporočila | |
+| **nedelja 18. 4.** | 18:00 reel ZIDAR · Vprašanje: [Kdaj se zadržek *sprosti*?](#v14-primopredaja) | `po-dnevih/2027-04-18-nedelja/` |
 | **ponedeljek 19. 4.** | 07:30 carousel MIDVA · Nasvet: [Štirje stavki, da se partner počuti slišanega](#08-midva-poslusanje) | `po-dnevih/2027-04-19-ponedeljek/` |
 | **torek 20. 4.** | 12:00 reel RITEM · Orodje tedna: [Ritem v 10 sekundah](#p-ritem) | `po-dnevih/2027-04-20-torek/` |
 | **sreda 21. 4.** | 07:30 reel CIMER · Nasvet: [Okvara, ki se ne izgubi](#09-cimer-okvare) | `po-dnevih/2027-04-21-sreda/` |
@@ -75,6 +75,42 @@ portal.optisejv.si → izberi aplikacijo → Odpri demo.
 ```
 
 **Nadomestno besedilo (alt):** Ljubljanski grad in zasloni aplikacij OptiSejv z demom brez prijave.
+
+---
+
+## <a id="v12-prvi-pogovor"></a>sobota 3. 4. ob 11:00 · Reel · FREELANCER
+
+Steber: Kratki video · serija »Vprašanje« · `po-dnevih/2027-04-03-sobota/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 14 s):
+
+1. 2.2 s · Kaj vprašati stranko v *prvih* 30 minutah? · Štiri vprašanja
+2. 2.4 s · Kaj želi doseči? · 1 · Cilj, ne samo naloga.
+3. 2.4 s · Kakšen je proračun? · 2 · Prej kot ponudba.
+4. 2.4 s · Do kdaj? · 3 · Rok rezultata.
+5. 2.4 s · Kdo odloča? · 4 · Da ne čakaš tednov.
+6. 2.6 s · Iz odgovorov *točna* ponudba · Sledi za nov nasvet vsak ponedeljek. · freelancer.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/mirna.m4a`). Pri ročni objavi jo lahko zamenjaš: Mirna, optimistična instrumentalna glasba.
+
+**Opis** (v `opis.txt`):
+
+```text
+Kaj vprašati stranko v prvih 30 minutah? ☎️
+
+1. Kaj želi doseči?
+2. Kakšen je proračun?
+3. Do kdaj potrebuje rezultat?
+4. Kdo odloča?
+
+Iz odgovorov napišeš točno ponudbo in hitro prepoznaš projekte, ki se ne splačajo.
+
+🔖 Shrani in sledi za nov nasvet vsak ponedeljek.
+
+#optisejv #freelancer #sp #stranke #ponudba
+```
+
+**Nadomestno besedilo (alt):** Kratek video z govorom o štirih vprašanjih za prvi pogovor s stranko.
 
 ---
 
@@ -234,6 +270,42 @@ Brezplačno orodje za prirast panja je v povezavi v profilu.
 
 ---
 
+## <a id="v13-skupni-prostori"></a>nedelja 11. 4. ob 18:00 · Reel · CIMER
+
+Steber: Kratki video · serija »Vprašanje« · `po-dnevih/2027-04-11-nedelja/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 15 s):
+
+1. 2.2 s · Kdo je *zadnji* uporabljal učilnico? · Tri pravila za skupne prostore
+2. 2.4 s · Rezervacija vidna vsem · 1 · Ne v sporočilih, na enem mestu.
+3. 2.4 s · Odgovorna oseba · 2 · Za vsak termin.
+4. 2.4 s · Pravila pred uporabo · 3 · Zapisana, ne izrečena.
+5. 2.8 s · Prostor za zabave? · Odobri ga svet doma: čas, gostje, odgovorna oseba.
+6. 2.6 s · Rezervacija, oseba, *pravila* · Sledi za nov nasvet vsak ponedeljek. · cimer.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/mirna.m4a`). Pri ročni objavi jo lahko zamenjaš: Mirna, optimistična instrumentalna glasba.
+
+**Opis** (v `opis.txt`):
+
+```text
+Kdo je zadnji uporabljal učilnico? 🏫
+
+Skupni prostori potrebujejo tri stvari:
+1. rezervacijo, ki je vidna vsem
+2. odgovorno osebo za vsak termin
+3. pravila, zapisana pred uporabo
+
+Učilnico in fitnes stanovalci rezervirajo sami, prostor za zabave pa odobri svet doma, ki preveri čas, število gostov in odgovorno osebo.
+
+🔖 Shrani in sledi za nov nasvet vsak ponedeljek.
+
+#optisejv #študentskidom #študenti #skupniprostori #samouprava
+```
+
+**Nadomestno besedilo (alt):** Kratek video z govorom o pravilih za skupne prostore v domu.
+
+---
+
 ## <a id="05-freelancer-predujem"></a>ponedeljek 12. 4. ob 07:30 · Carousel · FREELANCER
 
 Steber: Nasvet · serija »Nasvet« · `po-dnevih/2027-04-12-ponedeljek/objava/`: `01.jpg` … `05.jpg`
@@ -358,6 +430,42 @@ Brezplačno, brez registracije: portal.optisejv.si
 ```
 
 **Nadomestno besedilo (alt):** Slap Savica nad Bohinjem in sporočilo, da orodja računajo v brskalniku.
+
+---
+
+## <a id="v14-primopredaja"></a>nedelja 18. 4. ob 18:00 · Reel · ZIDAR
+
+Steber: Kratki video · serija »Vprašanje« · `po-dnevih/2027-04-18-nedelja/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 14 s):
+
+1. 2.2 s · Kdaj se zadržek *sprosti*? · Po primopredaji in odpravi napak
+2. 2.4 s · Skupni pregled · 1 · Izvajalec in investitor.
+3. 2.4 s · Zapisnik · 2 · Napake in roki za odpravo.
+4. 2.4 s · Končna situacija · 3 · Po zapisniku.
+5. 2.4 s · Zadržek? · Praviloma po odpravi napak.
+6. 2.6 s · Zapisnik *napiši na licu mesta* · Sledi za nov nasvet vsak ponedeljek. · zidar.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hitra elektronska glasba.
+
+**Opis** (v `opis.txt`):
+
+```text
+Kdaj se zadržek sprosti? 🏠
+
+Primopredaja zaključi dela:
+1. izvajalec in investitor skupaj pregledata objekt
+2. v zapisnik vpišeta napake in roke za odpravo
+3. pripravi se končna situacija
+
+Zadržek se praviloma sprosti po odpravi napak. Za skrite napake in solidnost gradbe veljajo zakonski roki, za dela pa dogovorjena garancija.
+
+🔖 Shrani in sledi za nov nasvet vsak ponedeljek.
+
+#optisejv #gradbeništvo #primopredaja #izvajalec #investitor
+```
+
+**Nadomestno besedilo (alt):** Kratek video z govorom o primopredaji in sprostitvi zadržka.
 
 ---
 
