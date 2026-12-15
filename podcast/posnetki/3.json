@@ -1,0 +1,203 @@
+{
+ "trajanje": 334.9,
+ "poglavja": [
+  {
+   "poglavje": "Hook",
+   "od": 2.5,
+   "odstavki": [
+    {
+     "od": 2.5,
+     "do": 9.87,
+     "besedilo": "Polna vadba. Osem mest, osem rezervacij, čakalna lista. Ob pol šestih pride šest"
+    },
+    {
+     "od": 10.42,
+     "do": 18.06,
+     "besedilo": "Dve prazni blazini. In to je dvojna izguba: stranka ni prišla, nekdo s čakalne l"
+    }
+   ]
+  },
+  {
+   "poglavje": "Kdo smo",
+   "od": 19.16,
+   "odstavki": [
+    {
+     "od": 19.16,
+     "do": 32.01,
+     "besedilo": "To je podcast Opti sejv, kjer v desetih minutah rešimo en problem administracije"
+    }
+   ]
+  },
+  {
+   "poglavje": "Zakaj stranke ne pridejo",
+   "od": 33.11,
+   "odstavki": [
+    {
+     "od": 33.11,
+     "do": 38.89,
+     "besedilo": "Preden uvedeš kazni, poglej, zakaj se neprihodi sploh zgodijo. Večina ni namerni"
+    },
+    {
+     "od": 39.44,
+     "do": 46.34,
+     "besedilo": "Prvi razlog: stranka je pozabila. Rezervirala je v nedeljo za četrtek in v četrt"
+    },
+    {
+     "od": 46.89,
+     "do": 56.83,
+     "besedilo": "Drugi razlog: odpoved je bila prezapletena. Treba je bilo poklicati ali napisati"
+    },
+    {
+     "od": 57.38,
+     "do": 63.24,
+     "besedilo": "Tretji razlog: rezervirala je za vsak primer. Da ima mesto, če bo utegnila."
+    },
+    {
+     "od": 63.79,
+     "do": 68.94,
+     "besedilo": "Ukrepi zato najprej odpravijo te razloge. Šele potem pridejo posledice."
+    }
+   ]
+  },
+  {
+   "poglavje": "Korak 1: olajšaj odpoved",
+   "od": 70.04,
+   "odstavki": [
+    {
+     "od": 70.04,
+     "do": 85.28,
+     "besedilo": "Ukrep ena: opomnik dan prej. Po e-pošti ali v aplikaciji, z gumbom za odpoved. T"
+    },
+    {
+     "od": 85.83,
+     "do": 99.48,
+     "besedilo": "Pogosto vprašanje: ali je esemes boljši? esemes stranka res pogosteje prebere, a"
+    },
+    {
+     "od": 100.03,
+     "do": 116.28,
+     "besedilo": "Ukrep dva: odpoved z enim klikom. Brez klica, brez razlage, brez oprostite, ker "
+    },
+    {
+     "od": 116.83,
+     "do": 132.96,
+     "besedilo": "Ukrep tri: čakalna lista, ki sama zapolni mesto. Ko nekdo odpove, sproščeno mest"
+    },
+    {
+     "od": 133.51,
+     "do": 140.69,
+     "besedilo": "Ti trije ukrepi skupaj odpravijo večino neprihodov, ki niso namerni. In nobeden "
+    }
+   ]
+  },
+  {
+   "poglavje": "Korak 2: jasna pravila",
+   "od": 141.79,
+   "odstavki": [
+    {
+     "od": 141.79,
+     "do": 149.62,
+     "besedilo": "Ko je odpoved enostavna, lahko uvedeš pravila. Zdaj so poštena, ker ima stranka "
+    },
+    {
+     "od": 150.17,
+     "do": 166.3,
+     "besedilo": "Ukrep štiri: jasen rok za brezplačno odpoved. Na primer do dvanajst ur pred vadb"
+    },
+    {
+     "od": 166.85,
+     "do": 182.84,
+     "besedilo": "Ukrep pet: porabljen obisk ob neprihodu. Zapisano v pogojih paketa. Če stranka n"
+    },
+    {
+     "od": 183.39,
+     "do": 195.18,
+     "besedilo": "Ukrep šest: omejitev vnaprejšnjih rezervacij za stranke, ki večkrat ne pridejo. "
+    }
+   ]
+  },
+  {
+   "poglavje": "Korak 3: osebni stik in spremljanje",
+   "od": 196.28,
+   "odstavki": [
+    {
+     "od": 196.28,
+     "do": 216.67,
+     "besedilo": "Ukrep sedem: oglasi se. Stranki, ki je dvakrat zapored ni bilo, pošlji sporočilo"
+    },
+    {
+     "od": 217.22,
+     "do": 226.56,
+     "besedilo": "Kako veš, komu se oglasiti? Spremljaš. Za vsako vadbo zabeležiš prisotnost. Iz t"
+    },
+    {
+     "od": 227.11,
+     "do": 238.02,
+     "besedilo": "Prva: delež neprihodov po vadbah. Pove, ali je težava v določenem terminu. Če je"
+    },
+    {
+     "od": 238.57,
+     "do": 244.63,
+     "besedilo": "Druga: stranke z dvema ali več neprihodi v mesecu. To je seznam za ukrep sedem."
+    },
+    {
+     "od": 245.18,
+     "do": 251.44,
+     "besedilo": "Tretja: delež mest, zapolnjenih s čakalne liste. Pove, ali čakalna lista deluje."
+    },
+    {
+     "od": 251.99,
+     "do": 263.92,
+     "besedilo": "Koliko neprihodov je normalno? Odvisno od vrste vadbe in pravil. Bolj kot primer"
+    }
+   ]
+  },
+  {
+   "poglavje": "Česa ne delati",
+   "od": 265.02,
+   "odstavki": [
+    {
+     "od": 265.02,
+     "do": 266.02,
+     "besedilo": "Tri stvari."
+    },
+    {
+     "od": 266.57,
+     "do": 273.94,
+     "besedilo": "Ne kaznuj prvega neprihoda brez opozorila. Stranka, ki se počuti kaznovano, pogo"
+    },
+    {
+     "od": 274.49,
+     "do": 276.64,
+     "besedilo": "Ne zahtevaj klica za odpoved."
+    },
+    {
+     "od": 277.19,
+     "do": 283.59,
+     "besedilo": "In ne puščaj izjem nezapisanih. Ko vsak v ekipi ravna drugače, pravilo izgubi po"
+    }
+   ]
+  },
+  {
+   "poglavje": "Povzetek",
+   "od": 284.69,
+   "odstavki": [
+    {
+     "od": 284.69,
+     "do": 302.45,
+     "besedilo": "Trije koraki, sedem ukrepov. Prvič: olajšaj odpoved, z opomnikom, enim klikom in"
+    },
+    {
+     "od": 303.0,
+     "do": 323.36,
+     "besedilo": "Na portalu Opti sejv je brezplačen generator pravil odpovedi, ki ti pripravi bes"
+    },
+    {
+     "od": 323.91,
+     "do": 330.31,
+     "besedilo": "Vprašanje zate: koliko praznih blazin imaš na tipični vadbi? Napiši v komentar."
+    }
+   ]
+  }
+ ]
+}

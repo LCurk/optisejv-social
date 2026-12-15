@@ -1,0 +1,80 @@
+{
+  "opomba": "Posnetek: posnetki/<st>.m4a (lastni ali umetni glas: python3 scripts/podcast_glas.py <st>, ki tudi vpiše čase odsekov po »fraza«). Izris videa: node scripts/podcast.mjs <st>.",
+  "epizode": [
+    {
+      "st": 1,
+      "naslov": "Zakaj je tvoja urna postavka prenizka",
+      "aplikacija": "freelancer",
+      "odseki": [
+        {
+          "od": 2.2,
+          "do": 23.5,
+          "napis": "Koliko ur res lahko zaračunaš?",
+          "fraza": "Štirideset ur na teden delaš"
+        },
+        {
+          "od": 190.53,
+          "do": 217.53,
+          "napis": "9 € na uro razlike",
+          "fraza": "Poglej razliko"
+        },
+        {
+          "od": 277.71,
+          "do": 311.8,
+          "napis": "Postavko preveri čez 3 mesece",
+          "fraza": "Izračun je začetek"
+        }
+      ]
+    },
+    {
+      "st": 2,
+      "naslov": "Kako doseči, da stranka plača v roku",
+      "aplikacija": "freelancer",
+      "odseki": [
+        {
+          "od": 2.2,
+          "do": 31.38,
+          "napis": "Neplačan račun = neplačan mesec",
+          "fraza": "Pri zaposlenem"
+        },
+        {
+          "od": 130.68,
+          "do": 161.02,
+          "napis": "En stavek v ponudbi",
+          "fraza": "In zadnji stavek"
+        },
+        {
+          "od": 206.35,
+          "do": 230.34,
+          "napis": "Opomnik dan po roku",
+          "fraza": "Opomnik ni obtožba"
+        }
+      ]
+    },
+    {
+      "st": 3,
+      "naslov": "Sedem ukrepov proti neprihodom na vadbe",
+      "aplikacija": "studio",
+      "odseki": [
+        {
+          "od": 2.2,
+          "do": 32.51,
+          "napis": "Dve prazni blazini",
+          "fraza": "Polna vadba"
+        },
+        {
+          "od": 99.73,
+          "do": 133.46,
+          "napis": "Če je odpoved težja od neprihoda …",
+          "fraza": "Ukrep dva"
+        },
+        {
+          "od": 264.72,
+          "do": 302.95,
+          "napis": "Česa ne delati",
+          "fraza": "Tri stvari"
+        }
+      ]
+    }
+  ]
+}

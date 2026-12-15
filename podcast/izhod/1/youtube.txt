@@ -1,0 +1,24 @@
+NASLOV
+Zakaj je tvoja urna postavka prenizka (in kako jo izračunaš v 4 korakih)
+
+OPIS
+Zakaj je urna postavka večine freelancerjev prenizka in kako jo izračunaš iz svojih številk v štirih korakih: letni znesek, zaračunljive ure, rezerva, preverba.
+
+Primer: 2.500 € zase, 900 € stroškov, 6 tednov dopusta, 40 ur na teden, 30 % nezaračunljivega časa, 15 % rezerve → 37,27 € na uro.
+
+🧮 Brezplačni kalkulator: https://portal.optisejv.si/freelancer/orodja/kalkulator-urne-postavke
+📖 Članek: https://portal.optisejv.si/freelancer/clanki/kako-izracunati-urno-postavko
+
+Dohodnino in davčne podrobnosti preveri z računovodjo.
+
+Poglavja:
+0:00 Uvod
+0:24 O podcastu
+0:37 Korak 1: koliko potrebuješ na leto
+1:56 Korak 2: koliko ur res lahko zaračunaš
+3:38 Korak 3: rezerva
+4:38 Kako postavko preveriš
+5:40 Orodje
+6:10 Povzetek
+
+Glas: Artur (Piper TTS, model ppisljar, podatki Artur CC BY 4.0). Glasba: OptiSejv.

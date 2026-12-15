@@ -1,0 +1,202 @@
+{
+ "trajanje": 335.4,
+ "poglavja": [
+  {
+   "poglavje": "Hook",
+   "od": 2.5,
+   "odstavki": [
+    {
+     "od": 2.5,
+     "do": 10.07,
+     "besedilo": "Pri zaposlenem pride plača vsak mesec. Pri frilenserju neplačan račun pomeni nep"
+    },
+    {
+     "od": 10.62,
+     "do": 17.81,
+     "besedilo": "In najcenejša zaščita ni odvetnik. So trije stavki v ponudbi, ki jih napišeš, pr"
+    }
+   ]
+  },
+  {
+   "poglavje": "Kdo smo",
+   "od": 18.91,
+   "odstavki": [
+    {
+     "od": 18.91,
+     "do": 30.88,
+     "besedilo": "To je podcast Opti sejv, kjer v desetih minutah rešimo en problem administracije"
+    }
+   ]
+  },
+  {
+   "poglavje": "Korak 1: predujem",
+   "od": 31.98,
+   "odstavki": [
+    {
+     "od": 31.98,
+     "do": 36.3,
+     "besedilo": "Prvi pogoj je predujem. Del plačila pred začetkom dela."
+    },
+    {
+     "od": 36.85,
+     "do": 54.64,
+     "besedilo": "Veliko frilenserjev se ga boji. Kaj če bo stranka mislila, da ji ne zaupam? Izku"
+    },
+    {
+     "od": 55.19,
+     "do": 59.36,
+     "besedilo": "Kdaj ga zahtevaš? Preprosto pravilo v štirih primerih."
+    },
+    {
+     "od": 59.91,
+     "do": 68.3,
+     "besedilo": "Nova stranka: predujem pred začetkom. Ne poznaš je, ona ne pozna tebe. Predujem "
+    },
+    {
+     "od": 68.85,
+     "do": 78.47,
+     "besedilo": "Projekt, ki je večji od tvojega mesečnega prihodka: predujem in plačilo po fazah"
+    },
+    {
+     "od": 79.02,
+     "do": 85.73,
+     "besedilo": "Stalna stranka, ki plačuje redno: brez predujma, mesečni račun. Zaupanje se je ž"
+    },
+    {
+     "od": 86.28,
+     "do": 94.66,
+     "besedilo": "In stranka, ki je že zamujala: predujem ali plačilo vnaprej za vsak mesec. To ni"
+    },
+    {
+     "od": 95.21,
+     "do": 108.36,
+     "besedilo": "Koliko? Pogosto od trideset do petdeset odstotkov. In še nekaj: za prejeti predu"
+    }
+   ]
+  },
+  {
+   "poglavje": "Korak 2: plačilo po fazah in rok",
+   "od": 109.46,
+   "odstavki": [
+    {
+     "od": 109.46,
+     "do": 114.46,
+     "besedilo": "Drugi pogoj: pri projektih, daljših od meseca, plačilo po fazah."
+    },
+    {
+     "od": 115.01,
+     "do": 130.43,
+     "besedilo": "Primer iz prakse za izdelavo spletne strani. Štirideset odstotkov ob potrditvi p"
+    },
+    {
+     "od": 130.98,
+     "do": 137.47,
+     "besedilo": "In zadnji stavek, ki je najpomembnejši: delo na naslednji fazi začnem po prejemu"
+    },
+    {
+     "od": 138.02,
+     "do": 150.22,
+     "besedilo": "Zakaj je ta stavek tako pomemben? Ker je jasno, kdaj se delo nadaljuje. Ne rabiš"
+    },
+    {
+     "od": 150.77,
+     "do": 160.52,
+     "besedilo": "Odstotke in faze prilagodi projektu. Lahko so tri faze, lahko dve. Pomembno je, "
+    },
+    {
+     "od": 161.07,
+     "do": 181.24,
+     "besedilo": "Potem plačilni rok. Krajši rok pomeni hitrejši denar. Pri podjetjih so pogosti r"
+    }
+   ]
+  },
+  {
+   "poglavje": "Korak 3: opomnik dan po roku",
+   "od": 182.34,
+   "odstavki": [
+    {
+     "od": 182.34,
+     "do": 186.84,
+     "besedilo": "Tretji korak je tisti, ki ga skoraj vsi delamo narobe. Čakamo."
+    },
+    {
+     "od": 187.39,
+     "do": 198.57,
+     "besedilo": "Rok je bil desetega. Mi pa si mislimo: ne bom težil, počakam še teden ali dva. P"
+    },
+    {
+     "od": 199.12,
+     "do": 206.1,
+     "besedilo": "Pravilo je preprosto. Dan po roku pošlji prijazen opomnik. Ne čez mesec. Dan po "
+    },
+    {
+     "od": 206.65,
+     "do": 213.31,
+     "besedilo": "Opomnik ni obtožba. Večina strank je račun preprosto spregledala. Takole zveni:"
+    },
+    {
+     "od": 213.86,
+     "do": 229.84,
+     "besedilo": "Pozdravljeni, račun številka štirinajst za oblikovanje spletne strani je zapadel"
+    },
+    {
+     "od": 230.39,
+     "do": 233.9,
+     "besedilo": "To je vse. Vljudno, kratko, z novim rokom."
+    },
+    {
+     "od": 234.45,
+     "do": 247.71,
+     "besedilo": "Če plačila ni, sledi lestvica. Teden po roku: opomin z novim rokom. Po novem rok"
+    },
+    {
+     "od": 248.26,
+     "do": 259.96,
+     "besedilo": "In če stranka plača samo del? Zapiši plačilo, pošlji opomnik za razliko in ne za"
+    },
+    {
+     "od": 260.51,
+     "do": 270.98,
+     "besedilo": "Ključ je, da opomnik pošlješ pravočasno, ne ko se slučajno spomniš. Zato potrebu"
+    }
+   ]
+  },
+  {
+   "poglavje": "Orodje",
+   "od": 272.08,
+   "odstavki": [
+    {
+     "od": 272.08,
+     "do": 288.61,
+     "besedilo": "Na portalu Opti sejv je brezplačen generator opomina. Izbereš ton (prijazen, odl"
+    },
+    {
+     "od": 289.16,
+     "do": 300.36,
+     "besedilo": "Če uporabljaš aplikacijo Frilenser, ti na začetni strani pokaže zapadle račune i"
+    },
+    {
+     "od": 300.91,
+     "do": 302.29,
+     "besedilo": "Povezave so v opisu."
+    }
+   ]
+  },
+  {
+   "poglavje": "Povzetek",
+   "od": 303.39,
+   "odstavki": [
+    {
+     "od": 303.39,
+     "do": 317.58,
+     "besedilo": "Trije koraki. Prvič: predujem pri novih strankah in večjih projektih. Drugič: pl"
+    },
+    {
+     "od": 318.13,
+     "do": 330.81,
+     "besedilo": "Vprašanje zate: koliko dni po roku običajno pošlješ prvi opomnik? Napiši v komen"
+    }
+   ]
+  }
+ ]
+}
