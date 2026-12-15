@@ -488,6 +488,33 @@ for (const [mesec, vrstice] of Object.entries(mc)) {
       "\uFEFF" + MC_STOLPCI.map(celica).join(",") + "\n" + vrstice.slice(i, i + 50).map((v) => v.vrstica).join("\n") + "\n",
     );
 }
+// Zbirne datoteke vseh mesecev za uvoz naenkrat; objave, katerih čas je že mimo, so izpuščene.
+{
+  const zdaj = new Date().toLocaleString("sv-SE", { timeZone: "Europe/Ljubljana" }).slice(0, 16);
+  const vseMapa = path.join(mcMapa, "vse");
+  fs.rmSync(vseMapa, { recursive: true, force: true });
+  fs.mkdirSync(vseMapa, { recursive: true });
+  const glavaMc = MC_STOLPCI.map(celica).join(",");
+  const beri = (g) =>
+    fs
+      .readdirSync(path.join(mcMapa, g))
+      .filter((f) => f.endsWith(".csv"))
+      .flatMap((f) => beriCsv(fs.readFileSync(path.join(mcMapa, g, f), "utf8").replace(/^\uFEFF/, "")).slice(1))
+      .filter((r) => r.length === MC_STOLPCI.length && `${r[1]} ${r[2].slice(0, 5)}` > zdaj);
+  const pisi = (ime, vrstice) => {
+    vrstice.sort((x, y) => (x[1] + x[2]).localeCompare(y[1] + y[2]));
+    fs.writeFileSync(
+      path.join(vseMapa, ime),
+      "\uFEFF" + glavaMc + "\n" + vrstice.map((r) => r.map(celica).join(",")).join("\n") + "\n",
+    );
+    return vrstice.length;
+  };
+  const po = Object.fromEntries(MC_SKUPINE.map((g) => [g, beri(g)]));
+  for (const g of MC_SKUPINE) pisi(`${g}.csv`, [...po[g]]);
+  const n = pisi("instagram-facebook-tiktok.csv", [...po["instagram-facebook"], ...po.tiktok]);
+  pisi("vsa-omrezja.csv", MC_SKUPINE.flatMap((g) => po[g]));
+  console.log(`✓ razpored/metricool/vse (od ${zdaj}: Instagram, Facebook in TikTok ${n} objav)`);
+}
 for (const [kljuc, vrstice] of Object.entries(bf))
   fs.writeFileSync(
     path.join(bfMapa, `${kljuc}.csv`),

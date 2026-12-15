@@ -27,6 +27,7 @@ Vsebina je samo marketinško gradivo: nič zasebnega, nobenih podatkov strank.
 
 1. Metricool → **Planner** → meni s tremi pikami nad koledarjem → **Import CSV**.
 2. Naloži datoteke samo za omrežja, ki jih imaš v Metricoolu povezana: `razpored/metricool/instagram-facebook/<mesec>-1.csv`, `razpored/metricool/tiktok/<mesec>-1.csv`, po povezavi še `linkedin/` in `youtube/`. Datoteka za omrežje, ki ni povezano, javi napako. Če ima mesec več kot 50 objav, je še `-2.csv`.
+   **Vse naenkrat:** `razpored/metricool/vse/instagram-facebook-tiktok.csv` ima vse prihodnje objave za Instagram, Facebook in TikTok do konca zadnjega izrisanega meseca (`vsa-omrezja.csv` še z LinkedInom in YouTubom). Objave, katerih čas je ob izrisu že minil, so izpuščene. Če Metricool velike datoteke ne sprejme, uvozi mesečne.
 3. V predogledu izberi obliko datuma **YYYY-MM-DD** in časa **HH:mm:ss**.
 4. Preglej opozorila in uvozi.
 
