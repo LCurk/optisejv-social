@@ -17,6 +17,7 @@ Vsebina je samo marketinško gradivo: nič zasebnega, nobenih podatkov strank.
 | `glasba/` | lastne glasbene podlage brez avtorskih pravic tretjih |
 | `zasloni/` | posnetki zaslonov aplikacij |
 | `razpored.csv` | vse objave vseh kanalov v eni tabeli (pregled) |
+| `razpored/vse-objave.csv` | vse objave vseh kanalov s povezavami: mapa objave na GitHubu in neposredna povezava do vsake slike, videa ali PDF-ja (pregled, Google Sheets) |
 | `razpored/metricool/` | datoteke za uvoz v Metricool |
 | `razpored/buffer/` | datoteke za uvoz v Buffer |
 | `scripts/` | skripte, ki vse to izrišejo |
@@ -42,6 +43,10 @@ Buffer pri množičnem uvozu sprejme samo besedilo in eno sliko (brez videov in 
 
 Za vse ostalo (reeli, carouseli, TikTok, Shorts) je Metricool boljša izbira.
 
+## Excel in Google Sheets
+
+Datotek CSV ne shranjuj iz slovenskega Excela: zapiše podpičja namesto vejic in pokvari šumnike, nato jih Metricool ne prebere. Za pregled odpri `razpored/vse-objave.csv` v Google Sheets (Datoteka → Uvozi). Če urejaš v Excelu, shrani kot »CSV UTF-8 (z vejicami ločene vrednosti)«. Metricool ne zna prebrati povezave do mape, zato imajo datoteke za uvoz povezavo do vsake datoteke posebej (`Picture Url 1` … `10`).
+
 ## Ponovni izris
 
 Potrebuješ Node 22, Playwright s Chromiumom, ffmpeg, Python 3 z numpy in Pillow, za podcast še `pip install piper-tts` in glas `sl_SI-artur-medium` (Hugging Face, `rhasspy/piper-voices`).
@@ -58,7 +63,7 @@ node scripts/izdelaj.mjs 2027-01 --tiktok
 node scripts/kanali.mjs
 ```
 
-`kanali.mjs` napiše LinkedIn, YouTube Shorts, `razpored.csv` in datoteke za Metricool in Buffer. Predstavitveni videi: `node scripts/predstavitve.mjs`, glasba: `python3 scripts/glasba.py`, podcast: `python3 scripts/podcast_glas.py 1` in `node scripts/podcast.mjs 1`. Podrobnosti so v `podcast/README.md`.
+`kanali.mjs` napiše LinkedIn, YouTube Shorts, `razpored.csv`, `razpored/vse-objave.csv` in datoteke za Metricool in Buffer. Predstavitveni videi: `node scripts/predstavitve.mjs`, glasba: `python3 scripts/glasba.py`, podcast: `python3 scripts/podcast_glas.py 1` in `node scripts/podcast.mjs 1`. Podrobnosti so v `podcast/README.md`.
 
 Opis postopka in pravila vsebine so v bazi znanja portala (repozitorij `saas-portal`, stran `docs/knowledge/common/instagram.md`).
 

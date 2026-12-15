@@ -390,6 +390,53 @@ const vse = [...stare.map((r) => r.replace(/\n$/, "")), ...csv].sort();
 fs.writeFileSync(datRazpored, "﻿" + glava + "\n" + vse.join("\n") + "\n");
 console.log(`✓ razpored.csv (${vse.length} vrstic)`);
 
+// Pregled z javnimi povezavami: mapa objave na GitHubu in neposredne povezave do vsake datoteke.
+function beriCsv(t) {
+  const vrstice = [];
+  let v = [], c = "", nar = false;
+  for (let i = 0; i < t.length; i++) {
+    const z = t[i];
+    if (nar) {
+      if (z === '"' && t[i + 1] === '"') (c += '"'), i++;
+      else if (z === '"') nar = false;
+      else c += z;
+    } else if (z === '"') nar = true;
+    else if (z === ",") v.push(c), (c = "");
+    else if (z === "\n") v.push(c), vrstice.push(v), (v = []), (c = "");
+    else if (z !== "\r") c += z;
+  }
+  if (c || v.length) v.push(c), vrstice.push(v);
+  return vrstice;
+}
+const DNEVI = ["nedelja", "ponedeljek", "torek", "sreda", "četrtek", "petek", "sobota"];
+const GH = "https://github.com/LCurk/optisejv-social/tree/main/";
+const ghMapa = (p) => GH + p.split("/").map(encodeURIComponent).join("/");
+const [, ...pregled] = beriCsv(fs.readFileSync(datRazpored, "utf8").replace(/^﻿/, ""));
+const povGlava = ["datum", "dan", "ura", "kanal", "vrsta", "aplikacija", "serija", "naslov", "mapa", "datoteke", "opis"];
+const povVrstice = pregled
+  .filter((r) => r.length >= 9)
+  .map(([datum, ura, kanal, vrsta, aplikacija, serija, naslov, datoteke, opis]) => {
+    const dat = datoteke.split(" ").filter(Boolean);
+    return [
+      datum,
+      DNEVI[new Date(datum + "T12:00:00").getDay()],
+      ura,
+      kanal,
+      vrsta,
+      aplikacija,
+      serija,
+      naslov,
+      dat.length ? ghMapa(path.posix.dirname(dat[0])) : "",
+      dat.map((d) => javno(d)).join("\n"),
+      opis,
+    ];
+  });
+fs.writeFileSync(
+  path.join(MAR, "razpored/vse-objave.csv"),
+  "﻿" + [povGlava, ...povVrstice].map((r) => r.map(celica).join(",")).join("\n") + "\n",
+);
+console.log(`✓ razpored/vse-objave.csv (${povVrstice.length} objav s povezavami)`);
+
 // Uvoz v Metricool (največ 50 objav na datoteko, kot priporoča Metricool) in v Buffer.
 const mcMapa = path.join(MAR, "razpored/metricool");
 const bfMapa = path.join(MAR, "razpored/buffer");
