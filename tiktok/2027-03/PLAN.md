@@ -17,30 +17,30 @@ Vsaka objava ima v levem zgornjem kotu oznako aplikacije (OPTISEJV, STUDIO, FREE
 | **ponedeljek 1. 3.** | 19:00 foto SATJE · Praznik: [Pomladni razvoj se začenja](#01-satje-pomlad) | `po-dnevih/2027-03-01-ponedeljek/` |
 | **torek 2. 3.** | 19:00 video SATJE · 60 sekund: [Na nalepki mora biti *6 podatkov*](#k7-nalepka-medu) | `po-dnevih/2027-03-02-torek/` |
 | **sreda 3. 3.** | 19:00 video ZIDAR · Nasvet: [Na projektu zaslužiš manj, kot misliš?](#02-zidar-marza) | `po-dnevih/2027-03-03-sreda/` |
-| četrtek 4. 3. | brez objave: odgovori na komentarje in sporočila | |
+| **četrtek 4. 3.** | 19:00 video SATJE · Brez filtra: [Soseda: *»A me bodo čebele pičile?«*](#bf18-satje) | `po-dnevih/2027-03-04-četrtek/` |
 | **petek 5. 3.** | 19:00 foto STUDIO · Nasvet: [Nove stranke pridejo iz bližine](#03-studio-nove-stranke) | `po-dnevih/2027-03-05-petek/` |
-| sobota 6. 3. | brez objave: odgovori na komentarje in sporočila | |
+| **sobota 6. 3.** | 19:00 foto SATJE · Brez filtra: [Etiketa medu: *kaj mora pisati*](#bf19-satje) | `po-dnevih/2027-03-06-sobota/` |
 | **nedelja 7. 3.** | 19:00 video MIDVA · Vprašanje: [Zakaj tvoje opravičilo *ne* deluje?](#v09-opravicilo) | `po-dnevih/2027-03-07-nedelja/` |
 | **ponedeljek 8. 3.** | 19:00 foto OPTISEJV · Praznik: [Za vse ženske, ki vodijo svoj posel.](#04-dan-zena) | `po-dnevih/2027-03-08-ponedeljek/` |
-| torek 9. 3. | brez objave: odgovori na komentarje in sporočila | |
+| **torek 9. 3.** | 19:00 video FREELANCER · Brez filtra: [»Nižja cena = *več strank*«](#bf20-freelancer) | `po-dnevih/2027-03-09-torek/` |
 | **sreda 10. 3.** | 19:00 video FREELANCER · Nasvet: [Koliko si res zaslužil na uro?](#05-freelancer-efektivna) | `po-dnevih/2027-03-10-sreda/` |
 | **četrtek 11. 3.** | 19:00 video SATJE · Orodje tedna: [Satje v 10 sekundah](#p-satje) | `po-dnevih/2027-03-11-četrtek/` |
 | **petek 12. 3.** | 19:00 foto OPTISEJV · Iz Slovenije: [Kje so tvoji podatki?](#06-soca-podatki) | `po-dnevih/2027-03-12-petek/` |
-| sobota 13. 3. | brez objave: odgovori na komentarje in sporočila | |
+| **sobota 13. 3.** | 19:00 foto FREELANCER · Brez filtra: [Kaj mora imeti *ponudba*](#bf21-freelancer) | `po-dnevih/2027-03-13-sobota/` |
 | **nedelja 14. 3.** | 19:00 video STUDIO · Vprašanje: [Koliko paketov *res* potrebuješ?](#v10-paketi-studio) | `po-dnevih/2027-03-14-nedelja/` |
 | **ponedeljek 15. 3.** | 19:00 foto CIMER · Nasvet: [Razpored dežurstev brez sestanka](#07-cimer-dezurstva) | `po-dnevih/2027-03-15-ponedeljek/` |
 | **torek 16. 3.** | 19:00 video STUDIO · 60 sekund: [Do kdaj je odpoved vadbe *brezplačna*?](#k8-rok-odpovedi) | `po-dnevih/2027-03-16-torek/` |
 | **sreda 17. 3.** | 19:00 foto MIDVA · Nasvet: [Vaja hvaležnosti za dva](#08-midva-hvaleznost) | `po-dnevih/2027-03-17-sreda/` |
 | **četrtek 18. 3.** | 19:00 video SATJE · Orodje tedna: [Od panja](#09-satje-cebelarka) | `po-dnevih/2027-03-18-četrtek/` |
-| petek 19. 3. | brez objave: odgovori na komentarje in sporočila | |
+| **petek 19. 3.** | 19:00 video SATJE · Brez filtra: [»Kristaliziran med je *pokvarjen*«](#bf22-satje) | `po-dnevih/2027-03-19-petek/` |
 | **sobota 20. 3.** | 19:00 video SATJE · Vprašanje: [Kaj čebelarja čaka *to* pomlad?](#v11-pomlad-panji) | `po-dnevih/2027-03-20-sobota/` |
-| nedelja 21. 3. | brez objave: odgovori na komentarje in sporočila | |
+| **nedelja 21. 3.** | 19:00 foto SATJE · Brez filtra: [Koledar čebelarja *na hitro*](#bf23-satje) | `po-dnevih/2027-03-21-nedelja/` |
 | **ponedeljek 22. 3.** | 19:00 foto RITEM · Nasvet: [Kdo pri vas misli na vse?](#10-ritem-nevidno-delo) | `po-dnevih/2027-03-22-ponedeljek/` |
 | **torek 23. 3.** | 19:00 video CIMER · 60 sekund: [Prijava okvare v *1 minuti*](#k9-prijava-okvare) | `po-dnevih/2027-03-23-torek/` |
 | **sreda 24. 3.** | 19:00 foto ARHITEKT TORTE · Praznik: [Velikonočna naročila](#11-torta-velika-noc) | `po-dnevih/2027-03-24-sreda/` |
-| četrtek 25. 3. | brez objave: odgovori na komentarje in sporočila | |
+| **četrtek 25. 3.** | 19:00 video RITEM · Brez filtra: [50 : 50 *ne obstaja*](#bf24-ritem) | `po-dnevih/2027-03-25-četrtek/` |
 | **petek 26. 3.** | 19:00 foto OPTISEJV · Iz Slovenije: [Pomlad je čas za red.](#12-brda-pomlad) | `po-dnevih/2027-03-26-petek/` |
-| sobota 27. 3. | brez objave: odgovori na komentarje in sporočila | |
+| **sobota 27. 3.** | 19:00 foto RITEM · Brez filtra: [Kako začeti pogovor o *opravilih*](#bf25-ritem) | `po-dnevih/2027-03-27-sobota/` |
 | **nedelja 28. 3.** | 19:00 foto OPTISEJV · Praznik: [Vesela velika noč](#15-velika-noc) | `po-dnevih/2027-03-28-nedelja/` |
 | **ponedeljek 29. 3.** | 19:00 video ZIDAR · Nasvet: [Sezona se začenja: preveri situacijo podizvajalca](#13-zidar-podizvajalec) | `po-dnevih/2027-03-29-ponedeljek/` |
 | **torek 30. 3.** | 19:00 video CIMER · Orodje tedna: [Cimer v 13 sekundah](#p-cimer) | `po-dnevih/2027-03-30-torek/` |
@@ -151,6 +151,46 @@ Stroški pridejo iz prejetih računov, ur iz dnevnika in podizvajalcev. Ko napov
 
 ---
 
+## <a id="bf18-satje"></a>četrtek 4. 3. ob 19:00 · Reel · SATJE
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-03-04-četrtek/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 11 s):
+
+1. 2.2 s · Soseda: *»A me bodo čebele pičile?«* · Tretjič ta teden
+2. 3.4 s · Kaj ji poveš
+3. 2.8 s · Kaj res pomaga? · Kozarec medu za soseda vsako leto.
+4. 2.6 s · Dobri sosedje, *mirne čebele* · Označi čebelarja s sitnim sosedom. · satje.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, ritmičen zvok.
+
+**Opis** (v `opis.txt`):
+
+```text
+Soseda: »A me bodo čebele pičile?« 👀
+
+Tretjič ta teden.
+
+Kaj ji poveš:
+• čebele pri cvetju ne napadajo
+• vodo naj imajo pri panju
+• kozarec medu pomaga
+
+Kaj res pomaga? Kozarec medu za soseda vsako leto.
+
+🔖 Shrani si za pozneje. Označi čebelarja s sitnim sosedom.
+
+Naslednja objava: petek – Nove stranke pridejo iz bližine
+
+satje.optisejv.si
+
+#optisejv #čebelar #sosedje #čebele #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Soseda: »A me bodo čebele pičile?«. Tretjič ta teden.
+
+---
+
 ## <a id="03-studio-nove-stranke"></a>petek 5. 3. ob 19:00 · Carousel · STUDIO
 
 Steber: Nasvet · serija »Nasvet« · `po-dnevih/2027-03-05-petek/objava/`: `01.jpg` … `07.jpg`
@@ -182,6 +222,52 @@ Oglasi pomagajo šele, ko je pot od ogleda do rezervacije kratka.
 ```
 
 **Nadomestno besedilo (alt):** Jutranja joga v studiu in štirje koraki za pridobivanje novih strank.
+
+---
+
+## <a id="bf19-satje"></a>sobota 6. 3. ob 19:00 · Carousel · SATJE
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-03-06-sobota/objava/`: `01.jpg` … `05.jpg`
+
+**Strani:**
+
+1. Šablona · Etiketa medu: *kaj mora pisati* · Preveri svoj kozarec
+2. Obvezno · vrsta medu · neto količina · ime in naslov čebelarja
+3. Tudi · rok uporabe · država porekla · številka serije
+4. Pametno dodati · kraj panjev · leto točenja
+5. Shrani pred *polnjenjem* · Pošlji čebelarju, ki dela nove etikete. · satje.optisejv.si
+
+**Opis** (v `opis.txt`):
+
+```text
+Etiketa medu: kaj mora pisati 👀
+
+Preveri svoj kozarec.
+
+Obvezno:
+• vrsta medu
+• neto količina
+• ime in naslov čebelarja
+
+Tudi:
+• rok uporabe
+• država porekla
+• številka serije
+
+Pametno dodati:
+• kraj panjev
+• leto točenja
+
+🔖 Shrani si, da ne iščeš znova. Pošlji čebelarju, ki dela nove etikete.
+
+Naslednja objava: nedelja – Zakaj tvoje opravičilo ne deluje?
+
+satje.optisejv.si
+
+#optisejv #med #etiketa #čebelarstvo #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Etiketa medu: kaj mora pisati. Preveri svoj kozarec.
 
 ---
 
@@ -242,6 +328,46 @@ Označite podjetnico, ki vas navdihuje 👇
 ```
 
 **Nadomestno besedilo (alt):** Tri podjetnice v Ljubljani in voščilo za dan žena.
+
+---
+
+## <a id="bf20-freelancer"></a>torek 9. 3. ob 19:00 · Reel · FREELANCER
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-03-09-torek/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 13 s):
+
+1. 2.2 s · »Nižja cena = *več strank*« · Ni čisto res
+2. 2.8 s · Več strank? · Da. In več dela za manj denarja.
+3. 2.8 s · Boljše stranke? · Ne. Tiste, ki iščejo najcenejše.
+4. 2.8 s · Kaj deluje? · Višja cena in jasna ponudba.
+5. 2.6 s · Poceni *ni strategija* · Pošlji freelancerju na začetku. · freelancer.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, ritmičen zvok.
+
+**Opis** (v `opis.txt`):
+
+```text
+»Nižja cena = več strank« 👀
+
+Ni čisto res.
+
+Več strank? Da. In več dela za manj denarja.
+
+Boljše stranke? Ne. Tiste, ki iščejo najcenejše.
+
+Kaj deluje? Višja cena in jasna ponudba.
+
+🔖 Shrani si za pozneje. Pošlji freelancerju na začetku.
+
+Naslednja objava: sreda – Koliko si res zaslužil na uro?
+
+freelancer.optisejv.si
+
+#optisejv #freelancer #cena #sp #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** »Nižja cena = več strank«. Ni čisto res.
 
 ---
 
@@ -329,6 +455,50 @@ Vprašanje o podatkih? Napiši nam v sporočilo.
 ```
 
 **Nadomestno besedilo (alt):** Smaragdna reka Soča in kako OptiSejv ravna s podatki.
+
+---
+
+## <a id="bf21-freelancer"></a>sobota 13. 3. ob 19:00 · Carousel · FREELANCER
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-03-13-sobota/objava/`: `01.jpg` … `07.jpg`
+
+**Strani:**
+
+1. Shrani si · Kaj mora imeti *ponudba* · Da te stranka ne izkoristi
+2. Obseg · 1 · Kaj točno dobi.
+3. Kaj ni vključeno · 2 · Enako pomembno.
+4. Popravki · 3 · Koliko krogov.
+5. Plačilo · 4 · Avans in rok plačila.
+6. Veljavnost · 5 · Do kdaj velja cena.
+7. Shrani *za naslednjo ponudbo* · Pošlji nekomu, ki pošilja ponudbe v enem stavku. · freelancer.optisejv.si
+
+**Opis** (v `opis.txt`):
+
+```text
+Kaj mora imeti ponudba 👀
+
+Da te stranka ne izkoristi.
+
+1. Obseg: Kaj točno dobi.
+
+2. Kaj ni vključeno: Enako pomembno.
+
+3. Popravki: Koliko krogov.
+
+4. Plačilo: Avans in rok plačila.
+
+5. Veljavnost: Do kdaj velja cena.
+
+🔖 Shrani si, da ne iščeš znova. Pošlji nekomu, ki pošilja ponudbe v enem stavku.
+
+Naslednja objava: nedelja – Koliko paketov res potrebuješ?
+
+freelancer.optisejv.si
+
+#optisejv #ponudba #freelancer #sp #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Kaj mora imeti ponudba. Da te stranka ne izkoristi.
 
 ---
 
@@ -498,6 +668,46 @@ Demo z izmišljenimi podatki odpreš brez prijave (povezava v profilu).
 
 ---
 
+## <a id="bf22-satje"></a>petek 19. 3. ob 19:00 · Reel · SATJE
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-03-19-petek/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 13 s):
+
+1. 2.2 s · »Kristaliziran med je *pokvarjen*« · Najpogostejši mit
+2. 2.8 s · Je pokvarjen? · Ne. Kristalizacija je naravna.
+3. 2.8 s · Kaj pove? · Da med ni pregret.
+4. 2.8 s · Kako ga utekočiniš? · V vodni kopeli do 40 stopinj.
+5. 2.6 s · Kristali so *dober znak* · Pošlji nekomu, ki je zavrgel med. · satje.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, ritmičen zvok.
+
+**Opis** (v `opis.txt`):
+
+```text
+»Kristaliziran med je pokvarjen« 👀
+
+Najpogostejši mit.
+
+Je pokvarjen? Ne. Kristalizacija je naravna.
+
+Kaj pove? Da med ni pregret.
+
+Kako ga utekočiniš? V vodni kopeli do 40 stopinj.
+
+🔖 Shrani si za pozneje. Pošlji nekomu, ki je zavrgel med.
+
+Naslednja objava: sobota – Kaj čebelarja čaka to pomlad?
+
+satje.optisejv.si
+
+#optisejv #med #mit #čebelarstvo #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** »Kristaliziran med je pokvarjen«. Najpogostejši mit.
+
+---
+
 ## <a id="v11-pomlad-panji"></a>sobota 20. 3. ob 19:00 · Reel · SATJE
 
 Steber: Kratki video · serija »Vprašanje« · `po-dnevih/2027-03-20-sobota/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
@@ -529,6 +739,50 @@ Vesel prvi pomladni dan!
 ```
 
 **Nadomestno besedilo (alt):** Kratek video z govorom o obdobjih čebelarskega leta ob prvem pomladnem dnevu.
+
+---
+
+## <a id="bf23-satje"></a>nedelja 21. 3. ob 19:00 · Carousel · SATJE
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-03-21-nedelja/objava/`: `01.jpg` … `07.jpg`
+
+**Strani:**
+
+1. Shrani si · Koledar čebelarja *na hitro* · Kaj kdaj
+2. Prvi pregled · Pomlad · Hrana, matica, zalega.
+3. Rojenje · Maj · Prostor in nadzor matičnikov.
+4. Točenje · Poletje · Pobiraj zrel, pokrit med.
+5. Varoja · Avgust · Zatiranje po zadnjem točenju.
+6. Mir · Zima · Le teža in žrelo.
+7. Shrani na *telefon* · Pošlji začetniku. · satje.optisejv.si
+
+**Opis** (v `opis.txt`):
+
+```text
+Koledar čebelarja na hitro 👀
+
+Kaj kdaj.
+
+Pomlad: Prvi pregled. Hrana, matica, zalega.
+
+Maj: Rojenje. Prostor in nadzor matičnikov.
+
+Poletje: Točenje. Pobiraj zrel, pokrit med.
+
+Avgust: Varoja. Zatiranje po zadnjem točenju.
+
+Zima: Mir. Le teža in žrelo.
+
+🔖 Shrani si, da ne iščeš znova. Pošlji začetniku.
+
+Naslednja objava: ponedeljek – Kdo pri vas misli na vse?
+
+satje.optisejv.si
+
+#optisejv #čebelarstvo #koledar #čebele #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Koledar čebelarja na hitro. Kaj kdaj.
 
 ---
 
@@ -622,6 +876,46 @@ Za slaščičarne in domače peke po naročilu. Povezava v profilu.
 
 ---
 
+## <a id="bf24-ritem"></a>četrtek 25. 3. ob 19:00 · Reel · RITEM
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-03-25-četrtek/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 11 s):
+
+1. 2.2 s · 50 : 50 *ne obstaja* · In ni treba
+2. 3.4 s · Kaj je pošteno
+3. 2.8 s · Kaj šteje? · Občutek, da sta ekipa.
+4. 2.6 s · Ekipa, *ne knjigovodstvo* · Pošlji partnerju. · ritem.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, ritmičen zvok.
+
+**Opis** (v `opis.txt`):
+
+```text
+50 : 50 ne obstaja 👀
+
+In ni treba.
+
+Kaj je pošteno:
+• da oba vesta, kdo kaj dela
+• da se dogovorita, ne domnevata
+• da se preveri vsak mesec
+
+Kaj šteje? Občutek, da sta ekipa.
+
+🔖 Shrani si za pozneje. Pošlji partnerju.
+
+Naslednja objava: petek – Pomlad je čas za red.
+
+ritem.optisejv.si
+
+#optisejv #par #delitevdela #odnosi #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** 50 : 50 ne obstaja. In ni treba.
+
+---
+
 ## <a id="12-brda-pomlad"></a>petek 26. 3. ob 19:00 · Slika · OPTISEJV
 
 Steber: Znamka · serija »Iz Slovenije« · `po-dnevih/2027-03-26-petek/objava/`: `01.jpg`
@@ -643,6 +937,47 @@ portal.optisejv.si/orodja (povezava v profilu).
 ```
 
 **Nadomestno besedilo (alt):** Griči Goriških brd spomladi in vabilo na brezplačna orodja.
+
+---
+
+## <a id="bf25-ritem"></a>sobota 27. 3. ob 19:00 · Carousel · RITEM
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-03-27-sobota/objava/`: `01.jpg` … `05.jpg`
+
+**Strani:**
+
+1. Šablona · Kako začeti pogovor o *opravilih* · Brez obtoževanja
+2. Namesto »nikoli ne …« · »Opazil sem, da …«
+3. Namesto »vedno jaz …« · »Rad bi, da si razdeliva …«
+4. Konec · »Poskusiva en mesec in se pogovoriva.«
+5. Shrani za *pravi trenutek* · Pošlji nekomu, ki se boji tega pogovora. · ritem.optisejv.si
+
+**Opis** (v `opis.txt`):
+
+```text
+Kako začeti pogovor o opravilih 👀
+
+Brez obtoževanja.
+
+Namesto »nikoli ne …«:
+• »Opazil sem, da …«
+
+Namesto »vedno jaz …«:
+• »Rad bi, da si razdeliva …«
+
+Konec:
+• »Poskusiva en mesec in se pogovoriva.«
+
+🔖 Shrani si, da ne iščeš znova. Pošlji nekomu, ki se boji tega pogovora.
+
+Naslednja objava: nedelja – Vesela velika noč
+
+ritem.optisejv.si
+
+#optisejv #par #komunikacija #odnosi #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Kako začeti pogovor o opravilih. Brez obtoževanja.
 
 ---
 

@@ -14,39 +14,79 @@ Vsaka objava ima v levem zgornjem kotu oznako aplikacije (OPTISEJV, STUDIO, FREE
 
 | Dan | Kaj objaviš | Mapa |
 | --- | --- | --- |
-| petek 1. 1. | brez objave: odgovori na komentarje in sporočila | |
+| **petek 1. 1.** | 19:00 video RITEM · Brez filtra: [»Saj bi pomagal, samo *reci*«](#bf01-ritem) | `po-dnevih/2027-01-01-petek/` |
 | **sobota 2. 1.** | 19:00 video RITEM · Vprašanje: [Imata *skupen* proračun za 2027?](#v01-proracun-para) | `po-dnevih/2027-01-02-sobota/` |
-| nedelja 3. 1. | brez objave: odgovori na komentarje in sporočila | |
+| **nedelja 3. 1.** | 19:00 foto RITEM · Brez filtra: [Nevidna opravila *v gospodinjstvu*](#bf02-ritem) | `po-dnevih/2027-01-03-nedelja/` |
 | **ponedeljek 4. 1.** | 19:00 video OPTISEJV · Praznik: [Januarski seznam za tvoj posel](#01-januarski-seznam) | `po-dnevih/2027-01-04-ponedeljek/` |
 | **torek 5. 1.** | 19:00 video FREELANCER · 60 sekund: [Tvoja urna postavka je *prenizka*](#k1-urna-postavka) | `po-dnevih/2027-01-05-torek/` |
 | **sreda 6. 1.** | 19:00 foto STUDIO · Nasvet: [Januar pripelje nove stranke. Kako jih obdržiš?](#03-studio-prva-vadba) | `po-dnevih/2027-01-06-sreda/` |
-| četrtek 7. 1. | brez objave: odgovori na komentarje in sporočila | |
+| **četrtek 7. 1.** | 19:00 video FREELANCER · Brez filtra: [»Hitro vprašanje« *ni brezplačno*](#bf03-freelancer) | `po-dnevih/2027-01-07-četrtek/` |
 | **petek 8. 1.** | 19:00 foto OPTISEJV · Iz Slovenije: [Eno orodje. En poklic.](#02-vsako-orodje-en-poklic) | `po-dnevih/2027-01-08-petek/` |
-| sobota 9. 1. | brez objave: odgovori na komentarje in sporočila | |
+| **sobota 9. 1.** | 19:00 foto FREELANCER · Brez filtra: [Rdeče zastavice *stranke*](#bf04-freelancer) | `po-dnevih/2027-01-09-sobota/` |
 | **nedelja 10. 1.** | 19:00 video FREELANCER · Vprašanje: [Je januar čas za *višjo* ceno?](#v02-zvisati-ceno) | `po-dnevih/2027-01-10-nedelja/` |
 | **ponedeljek 11. 1.** | 19:00 foto FREELANCER · Nasvet: [Kako zvišati ceno, ne da izgubiš stranke](#04-freelancer-zvisaj-ceno) | `po-dnevih/2027-01-11-ponedeljek/` |
 | **torek 12. 1.** | 19:00 video FREELANCER · 60 sekund: [Dve številki, ki ju mora poznati *vsak s.p.*](#k2-prag-ddv) | `po-dnevih/2027-01-12-torek/` |
 | **sreda 13. 1.** | 19:00 foto FREELANCER · Nasvet: [Ponudba, ki jo stranka razume v eni minuti](#05-freelancer-ponudba) | `po-dnevih/2027-01-13-sreda/` |
 | **četrtek 14. 1.** | 19:00 video OPTISEJV · Orodje tedna: [Katera aplikacija je zate?](#p-vse) | `po-dnevih/2027-01-14-četrtek/` |
 | **petek 15. 1.** | 19:00 foto SATJE · Nasvet: [Zimski mir pri panjih](#06-satje-zimski-mir) | `po-dnevih/2027-01-15-petek/` |
-| sobota 16. 1. | brez objave: odgovori na komentarje in sporočila | |
+| **sobota 16. 1.** | 19:00 video FREELANCER · Brez filtra: [Stranka: *»Samo še ena majhna sprememba«*](#bf05-freelancer) | `po-dnevih/2027-01-16-sobota/` |
 | **nedelja 17. 1.** | 19:00 video MIDVA · Vprašanje: [Zakaj partner *ne* sliši tvoje prošnje?](#v03-kritika-prosnja) | `po-dnevih/2027-01-17-nedelja/` |
 | **ponedeljek 18. 1.** | 19:00 video ZIDAR · Nasvet: [Fotografija, ki vzdrži spor](#07-zidar-fotografija) | `po-dnevih/2027-01-18-ponedeljek/` |
-| torek 19. 1. | brez objave: odgovori na komentarje in sporočila | |
+| **torek 19. 1.** | 19:00 video ZIDAR · Brez filtra: [Najcenejša ponudba je *najdražja*](#bf06-zidar) | `po-dnevih/2027-01-19-torek/` |
 | **sreda 20. 1.** | 19:00 foto OPTISEJV · Orodje tedna: [Znanje za tvoj poklic, brezplačno](#08-portal-clanki) | `po-dnevih/2027-01-20-sreda/` |
-| četrtek 21. 1. | brez objave: odgovori na komentarje in sporočila | |
+| **četrtek 21. 1.** | 19:00 foto ZIDAR · Brez filtra: [Rdeče zastavice *investitorja*](#bf07-zidar) | `po-dnevih/2027-01-21-četrtek/` |
 | **petek 22. 1.** | 19:00 foto MIDVA · Nasvet: [Kritika ali prošnja?](#09-midva-kritika-prosnja) | `po-dnevih/2027-01-22-petek/` |
-| sobota 23. 1. | brez objave: odgovori na komentarje in sporočila | |
+| **sobota 23. 1.** | 19:00 video ZIDAR · Brez filtra: [Investitor ob 21.47: *»Samo hitro vprašanje«*](#bf08-zidar) | `po-dnevih/2027-01-23-sobota/` |
 | **nedelja 24. 1.** | 19:00 video STUDIO · Vprašanje: [Zakaj nova stranka *ne* pride drugič?](#v04-prva-vadba) | `po-dnevih/2027-01-24-nedelja/` |
 | **ponedeljek 25. 1.** | 19:00 video FREELANCER · Nasvet: [E-računi od 2028: kaj se spremeni zate?](#10-freelancer-e-racuni) | `po-dnevih/2027-01-25-ponedeljek/` |
 | **torek 26. 1.** | 19:00 video FREELANCER · 60 sekund: [Ne začni dela *brez tega*](#k3-predujem) | `po-dnevih/2027-01-26-torek/` |
 | **sreda 27. 1.** | 19:00 video FREELANCER · Orodje tedna: [Freelancer v 10 sekundah](#p-freelancer) | `po-dnevih/2027-01-27-sreda/` |
 | **četrtek 28. 1.** | 19:00 foto CIMER · Nasvet: [Novi stanovalci v februarju?](#12-cimer-novi-stanovalci) | `po-dnevih/2027-01-28-četrtek/` |
 | **petek 29. 1.** | 19:00 foto OPTISEJV · Iz Slovenije: [Manj administracije.](#11-bohinj-manj-administracije) | `po-dnevih/2027-01-29-petek/` |
-| sobota 30. 1. | brez objave: odgovori na komentarje in sporočila | |
+| **sobota 30. 1.** | 19:00 foto FREELANCER · Brez filtra: [Kako reči *ne* stranki](#bf09-freelancer) | `po-dnevih/2027-01-30-sobota/` |
 | **nedelja 31. 1.** | 19:00 video SATJE · Vprašanje: [Kaj *mora* pisati na nalepki medu?](#v05-nalepka-medu) | `po-dnevih/2027-01-31-nedelja/` |
 
 📌 = pripni na profil.
+
+---
+
+## <a id="bf01-ritem"></a>petek 1. 1. ob 19:00 · Reel · RITEM
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-01-01-petek/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 11 s):
+
+1. 2.2 s · »Saj bi pomagal, samo *reci*« · Klasika
+2. 3.4 s · Zakaj to ne deluje
+3. 2.8 s · Kaj deluje? · Opravila razdelita enkrat, ne vsak dan znova.
+4. 2.6 s · Ne pomagaj, *prevzemi* · Pošlji partnerju. Brez komentarja. · ritem.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, ritmičen zvok.
+
+**Opis** (v `opis.txt`):
+
+```text
+»Saj bi pomagal, samo reci« 👀
+
+Klasika.
+
+Zakaj to ne deluje:
+• kdor mora reči, nosi načrtovanje
+• načrtovanje je tudi delo
+• tega nihče ne vidi
+
+Kaj deluje? Opravila razdelita enkrat, ne vsak dan znova.
+
+🔖 Shrani si za pozneje. Pošlji partnerju. Brez komentarja.
+
+Naslednja objava: sobota – Imata skupen proračun za 2027?
+
+ritem.optisejv.si
+
+#optisejv #par #gospodinjstvo #ritem #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** »Saj bi pomagal, samo reci«. Klasika.
 
 ---
 
@@ -84,6 +124,50 @@ Sestavita ga iz zadnjih dveh mesecev porabe in ga enkrat na mesec v desetih minu
 ```
 
 **Nadomestno besedilo (alt):** Kratek video z govorom o štirih delih mesečnega proračuna para.
+
+---
+
+## <a id="bf02-ritem"></a>nedelja 3. 1. ob 19:00 · Carousel · RITEM
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-01-03-nedelja/objava/`: `01.jpg` … `07.jpg`
+
+**Strani:**
+
+1. Shrani si · Nevidna opravila *v gospodinjstvu* · Ki jih nekdo dela
+2. Da zmanjka mleka · 1 · Nekdo to opazi.
+3. Rojstni dnevi · 2 · Darila in voščila.
+4. Zdravnik · 3 · Termini za otroke.
+5. Računi · 4 · Kdaj in koliko.
+6. Jedilnik · 5 · Kaj bo za večerjo.
+7. Shrani in *preštejta* · Označi partnerja. · ritem.optisejv.si
+
+**Opis** (v `opis.txt`):
+
+```text
+Nevidna opravila v gospodinjstvu 👀
+
+Ki jih nekdo dela.
+
+1. Da zmanjka mleka: Nekdo to opazi.
+
+2. Rojstni dnevi: Darila in voščila.
+
+3. Zdravnik: Termini za otroke.
+
+4. Računi: Kdaj in koliko.
+
+5. Jedilnik: Kaj bo za večerjo.
+
+🔖 Shrani si, da ne iščeš znova. Označi partnerja.
+
+Naslednja objava: ponedeljek – Januarski seznam za tvoj posel
+
+ritem.optisejv.si
+
+#optisejv #par #nevidnodelo #gospodinjstvo #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Nevidna opravila v gospodinjstvu. Ki jih nekdo dela.
 
 ---
 
@@ -191,6 +275,46 @@ Shrani za naslednjo novo stranko 🔖 Cel članek je na portalu (povezava v prof
 
 ---
 
+## <a id="bf03-freelancer"></a>četrtek 7. 1. ob 19:00 · Reel · FREELANCER
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-01-07-četrtek/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 11 s):
+
+1. 2.2 s · »Hitro vprašanje« *ni brezplačno* · Je svetovanje
+2. 3.4 s · Kaj narediš
+3. 2.8 s · Kaj, če se stranka razjezi? · Ni bila stranka, bila je gost.
+4. 2.6 s · Tvoj čas *ima ceno* · Pošlji freelancerju, ki vse naredi zastonj. · freelancer.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, ritmičen zvok.
+
+**Opis** (v `opis.txt`):
+
+```text
+»Hitro vprašanje« ni brezplačno 👀
+
+Je svetovanje.
+
+Kaj narediš:
+• odgovoriš na prvo vprašanje
+• drugo zapišeš v ponudbo
+• tretje zaračunaš
+
+Kaj, če se stranka razjezi? Ni bila stranka, bila je gost.
+
+🔖 Shrani si za pozneje. Pošlji freelancerju, ki vse naredi zastonj.
+
+Naslednja objava: petek – Eno orodje. En poklic.
+
+freelancer.optisejv.si
+
+#optisejv #freelancer #sp #stranke #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** »Hitro vprašanje« ni brezplačno. Je svetovanje.
+
+---
+
 ## <a id="02-vsako-orodje-en-poklic"></a>petek 8. 1. ob 19:00 · Carousel · OPTISEJV
 
 Steber: Znamka · serija »Iz Slovenije« · `po-dnevih/2027-01-08-petek/objava/`: `01.jpg` … `04.jpg`
@@ -217,6 +341,50 @@ Kaj je tvoj poklic? Napiši v komentar 👇
 ```
 
 **Nadomestno besedilo (alt):** Zimski gozd na Pohorju in besedilo o tem, zakaj vsako orodje OptiSejv nastane za en poklic.
+
+---
+
+## <a id="bf04-freelancer"></a>sobota 9. 1. ob 19:00 · Carousel · FREELANCER
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-01-09-sobota/objava/`: `01.jpg` … `07.jpg`
+
+**Strani:**
+
+1. Shrani si · Rdeče zastavice *stranke* · Preden podpišeš
+2. »Za portfelj bo dobro« · 1 · Portfelj ne plača najemnine.
+3. »Prejšnji je bil nesposoben« · 2 · Že tretji.
+4. »Je nujno, a plačamo čez 90 dni« · 3 · Nujno je samo zate.
+5. Brez jasnega obsega · 4 · Obseg raste, cena ne.
+6. Pogaja se pri prvi ceni · 5 · In pri vsaki naslednji.
+7. Shrani *pred sestankom* · Označi freelancerja, ki je to doživel. · freelancer.optisejv.si
+
+**Opis** (v `opis.txt`):
+
+```text
+Rdeče zastavice stranke 👀
+
+Preden podpišeš.
+
+1. »Za portfelj bo dobro«: Portfelj ne plača najemnine.
+
+2. »Prejšnji je bil nesposoben«: Že tretji.
+
+3. »Je nujno, a plačamo čez 90 dni«: Nujno je samo zate.
+
+4. Brez jasnega obsega: Obseg raste, cena ne.
+
+5. Pogaja se pri prvi ceni: In pri vsaki naslednji.
+
+🔖 Shrani si, da ne iščeš znova. Označi freelancerja, ki je to doživel.
+
+Naslednja objava: nedelja – Je januar čas za višjo ceno?
+
+freelancer.optisejv.si
+
+#optisejv #freelancer #stranke #redflags #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Rdeče zastavice stranke. Preden podpišeš.
 
 ---
 
@@ -409,6 +577,46 @@ Natančni časi sezone so odvisni od lege, paše in vremena.
 
 ---
 
+## <a id="bf05-freelancer"></a>sobota 16. 1. ob 19:00 · Reel · FREELANCER
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-01-16-sobota/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 11 s):
+
+1. 2.2 s · Stranka: *»Samo še ena majhna sprememba«* · Sedma
+2. 3.4 s · Kaj imaš v ponudbi
+3. 2.8 s · In če tega nimaš? · Delaš brezplačno do upokojitve.
+4. 2.6 s · Popravki *v ponudbo* · Pošlji nekomu sredi sedmega kroga. · freelancer.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, ritmičen zvok.
+
+**Opis** (v `opis.txt`):
+
+```text
+Stranka: »Samo še ena majhna sprememba« 👀
+
+Sedma.
+
+Kaj imaš v ponudbi:
+• dva kroga popravkov
+• vsak nadaljnji po urni postavki
+• rok se premakne
+
+In če tega nimaš? Delaš brezplačno do upokojitve.
+
+🔖 Shrani si za pozneje. Pošlji nekomu sredi sedmega kroga.
+
+Naslednja objava: nedelja – Zakaj partner ne sliši tvoje prošnje?
+
+freelancer.optisejv.si
+
+#optisejv #freelancer #popravki #oblikovanje #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Stranka: »Samo še ena majhna sprememba«. Sedma.
+
+---
+
 ## <a id="v03-kritika-prosnja"></a>nedelja 17. 1. ob 19:00 · Reel · MIDVA
 
 Steber: Kratki video · serija »Vprašanje« · `po-dnevih/2027-01-17-nedelja/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
@@ -480,6 +688,46 @@ Fotografiraj predvsem dela, ki jih boš prekril (armatura, inštalacije, izolaci
 
 ---
 
+## <a id="bf06-zidar"></a>torek 19. 1. ob 19:00 · Reel · ZIDAR
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-01-19-torek/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 11 s):
+
+1. 2.2 s · Najcenejša ponudba je *najdražja* · Za investitorja in zate
+2. 3.4 s · Kaj manjka v poceni ponudbi
+3. 2.8 s · Kdo plača razliko? · Vedno tisti, ki ni prebral popisa.
+4. 2.6 s · Popis del je *zavarovanje* · Pošlji nekomu, ki gradi. · zidar.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, ritmičen zvok.
+
+**Opis** (v `opis.txt`):
+
+```text
+Najcenejša ponudba je najdražja 👀
+
+Za investitorja in zate.
+
+Kaj manjka v poceni ponudbi:
+• odvoz gradbenih odpadkov
+• zaščita obstoječih tal
+• dodatna dela, ki se »pojavijo«
+
+Kdo plača razliko? Vedno tisti, ki ni prebral popisa.
+
+🔖 Shrani si za pozneje. Pošlji nekomu, ki gradi.
+
+Naslednja objava: sreda – Znanje za tvoj poklic, brezplačno
+
+zidar.optisejv.si
+
+#optisejv #gradnja #prenova #investitor #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Najcenejša ponudba je najdražja. Za investitorja in zate.
+
+---
+
 ## <a id="08-portal-clanki"></a>sreda 20. 1. ob 19:00 · Carousel · OPTISEJV
 
 Steber: Brezplačna orodja · serija »Orodje tedna« · `po-dnevih/2027-01-20-sreda/objava/`: `01.jpg` … `07.jpg`
@@ -512,6 +760,50 @@ Povezava v profilu 👆
 
 ---
 
+## <a id="bf07-zidar"></a>četrtek 21. 1. ob 19:00 · Carousel · ZIDAR
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-01-21-četrtek/objava/`: `01.jpg` … `07.jpg`
+
+**Strani:**
+
+1. Shrani si · Rdeče zastavice *investitorja* · Pet znakov, da boš čakal na denar
+2. »Pogodbo naredimo kasneje« · 1 · Kasneje ne pride nikoli.
+3. »Avansa ne dajem« · 2 · Material plačaš ti.
+4. »To je samo malenkost« · 3 · Malenkosti so 20 % dela.
+5. »Moj svak je rekel …« · 4 · Svak ne bo podpisal primopredaje.
+6. Spreminja načrt vsak teden · 5 · Brez pisnega aneksa ni dela.
+7. Shrani, preden podpišeš · Označi kolega, ki je to že doživel. · zidar.optisejv.si
+
+**Opis** (v `opis.txt`):
+
+```text
+Rdeče zastavice investitorja 👀
+
+Pet znakov, da boš čakal na denar.
+
+1. »Pogodbo naredimo kasneje«: Kasneje ne pride nikoli.
+
+2. »Avansa ne dajem«: Material plačaš ti.
+
+3. »To je samo malenkost«: Malenkosti so 20 % dela.
+
+4. »Moj svak je rekel …«: Svak ne bo podpisal primopredaje.
+
+5. Spreminja načrt vsak teden: Brez pisnega aneksa ni dela.
+
+🔖 Shrani si, da ne iščeš znova. Označi kolega, ki je to že doživel.
+
+Naslednja objava: petek – Kritika ali prošnja?
+
+zidar.optisejv.si
+
+#optisejv #gradbeništvo #sp #investitor #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Rdeče zastavice investitorja. Pet znakov, da boš čakal na denar.
+
+---
+
 ## <a id="09-midva-kritika-prosnja"></a>petek 22. 1. ob 19:00 · Carousel · MIDVA
 
 Steber: Nasvet · serija »Nasvet« · `po-dnevih/2027-01-22-petek/objava/`: `01.jpg` … `05.jpg`
@@ -539,6 +831,46 @@ Preizkusi brezplačnega pomočnika za izjavo (povezava v profilu).
 ```
 
 **Nadomestno besedilo (alt):** Par se pogovarja v kuhinji; razlika med kritiko in prošnjo.
+
+---
+
+## <a id="bf08-zidar"></a>sobota 23. 1. ob 19:00 · Reel · ZIDAR
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-01-23-sobota/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 11 s):
+
+1. 2.2 s · Investitor ob 21.47: *»Samo hitro vprašanje«* · Ti si na kavču
+2. 3.4 s · Kaj narediš
+3. 2.8 s · Zakaj pisno? · Ker se čez tri mesece nihče ne spomni klica.
+4. 2.6 s · Delovni čas velja *tudi zate* · Pošlji nekomu, ki dobiva klice ponoči. · zidar.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, ritmičen zvok.
+
+**Opis** (v `opis.txt`):
+
+```text
+Investitor ob 21.47: »Samo hitro vprašanje« 👀
+
+Ti si na kavču.
+
+Kaj narediš:
+• odgovoriš zjutraj
+• vprašanje zapišeš v gradbeni dnevnik
+• odgovor pošlješ pisno
+
+Zakaj pisno? Ker se čez tri mesece nihče ne spomni klica.
+
+🔖 Shrani si za pozneje. Pošlji nekomu, ki dobiva klice ponoči.
+
+Naslednja objava: nedelja – Zakaj nova stranka ne pride drugič?
+
+zidar.optisejv.si
+
+#optisejv #gradnja #delovnicas #obrtnik #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Investitor ob 21.47: »Samo hitro vprašanje«. Ti si na kavču.
 
 ---
 
@@ -720,6 +1052,47 @@ Kje preživiš svojo prosto nedeljo? 👇
 ```
 
 **Nadomestno besedilo (alt):** Bohinjsko jezero pozimi in besedilo: Manj administracije. Več časa za Bohinj ob nedeljah.
+
+---
+
+## <a id="bf09-freelancer"></a>sobota 30. 1. ob 19:00 · Carousel · FREELANCER
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-01-30-sobota/objava/`: `01.jpg` … `05.jpg`
+
+**Strani:**
+
+1. Šablona · Kako reči *ne* stranki · Vljudno in jasno
+2. Ko je cena prenizka · »Za to ceno lahko naredim …, celoto pa za …«
+3. Ko je rok nemogoč · »Rok … je izvedljiv, … pa ne brez kakovosti.«
+4. Ko ni tvoje delo · »To ni moje področje, priporočam …«
+5. Shrani za *težke maile* · Pošlji nekomu, ki ne zna reči ne. · freelancer.optisejv.si
+
+**Opis** (v `opis.txt`):
+
+```text
+Kako reči ne stranki 👀
+
+Vljudno in jasno.
+
+Ko je cena prenizka:
+• »Za to ceno lahko naredim …, celoto pa za …«
+
+Ko je rok nemogoč:
+• »Rok … je izvedljiv, … pa ne brez kakovosti.«
+
+Ko ni tvoje delo:
+• »To ni moje področje, priporočam …«
+
+🔖 Shrani si, da ne iščeš znova. Pošlji nekomu, ki ne zna reči ne.
+
+Naslednja objava: nedelja – Kaj mora pisati na nalepki medu?
+
+freelancer.optisejv.si
+
+#optisejv #freelancer #komunikacija #sp #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Kako reči ne stranki. Vljudno in jasno.
 
 ---
 

@@ -15,30 +15,30 @@ Vsaka objava ima v levem zgornjem kotu oznako aplikacije (OPTISEJV, STUDIO, FREE
 | **ponedeljek 1. 2.** | 07:30 reel CIMER · Nasvet: [Pralnica v domu brez sporov](#01-cimer-pralnica) | `po-dnevih/2027-02-01-ponedeljek/` |
 | **torek 2. 2.** | 19:00 reel STUDIO · 60 sekund: [Prazne blazine: *4.365 €* na mesec](#k4-prazne-blazine) | `po-dnevih/2027-02-02-torek/` |
 | **sreda 3. 2.** | 07:30 carousel STUDIO · Nasvet: [Stranka redko odide nenadoma](#02-studio-zadrzevanje) | `po-dnevih/2027-02-03-sreda/` |
-| četrtek 4. 2. | brez objave: odgovori na komentarje in sporočila | |
+| **četrtek 4. 2.** | 20:30 reel STUDIO · Brez filtra: [Brezplačna prva vadba *ne prinese strank*](#bf10-studio) | `po-dnevih/2027-02-04-četrtek/` |
 | **petek 5. 2.** | 07:30 carousel FREELANCER · Nasvet: [»Samo še to malenkost …«](#03-freelancer-dodatne-zahteve) | `po-dnevih/2027-02-05-petek/` |
-| sobota 6. 2. | brez objave: odgovori na komentarje in sporočila | |
+| **sobota 6. 2.** | 20:30 carousel STUDIO · Brez filtra: [Rdeče zastavice *studia*](#bf11-studio) | `po-dnevih/2027-02-06-sobota/` |
 | **nedelja 7. 2.** | 18:00 reel ZIDAR · Vprašanje: [Kdaj fotografija *vzdrži* spor?](#v06-fotografije-gradbisce) | `po-dnevih/2027-02-07-nedelja/` |
 | **ponedeljek 8. 2.** | 10:00 slika OPTISEJV · Praznik: [Vse naše aplikacije govorijo slovensko.](#04-kulturni-praznik)<br>zgodba OPTISEJV: Najljubši slovenski verz? | `po-dnevih/2027-02-08-ponedeljek/` |
 | **torek 9. 2.** | 19:00 reel MIDVA · 60 sekund: [Shrani si za *naslednji prepir*](#k5-stirje-stavki) | `po-dnevih/2027-02-09-torek/` |
 | **sreda 10. 2.** | 07:30 reel MIDVA · Nasvet: [Prepir uhaja iz rok?](#05-midva-premor) | `po-dnevih/2027-02-10-sreda/` |
-| četrtek 11. 2. | brez objave: odgovori na komentarje in sporočila | |
+| **četrtek 11. 2.** | 20:30 reel MIDVA · Brez filtra: [»Nič mi ni.« *Nekaj mu je.*](#bf12-midva) | `po-dnevih/2027-02-11-četrtek/` |
 | **petek 12. 2.** | 18:00 carousel RITEM · Praznik: [Letos za valentinovo: en dogovor, ki res drži](#06-ritem-valentinovo) | `po-dnevih/2027-02-12-petek/` |
-| sobota 13. 2. | brez objave: odgovori na komentarje in sporočila | |
+| **sobota 13. 2.** | 20:30 reel RITEM · Brez filtra: [Prepir ni zaradi *posode*](#bf13-ritem) | `po-dnevih/2027-02-13-sobota/` |
 | **nedelja 14. 2.** | 12:00 reel MIDVA · Praznik: [Midva za valentinovo](#p-midva)<br>zgodba RITEM: Kdo pri vas pospravi kuhinjo? | `po-dnevih/2027-02-14-nedelja/` |
 | **ponedeljek 15. 2.** | 07:30 carousel SATJE · Nasvet: [Prvi pomladni pregled se bliža](#07-satje-zapis-pregleda) | `po-dnevih/2027-02-15-ponedeljek/` |
-| torek 16. 2. | brez objave: odgovori na komentarje in sporočila | |
+| **torek 16. 2.** | 20:30 reel SATJE · Brez filtra: [Med iz trgovine ni *tvoja konkurenca*](#bf14-satje) | `po-dnevih/2027-02-16-torek/` |
 | **sreda 17. 2.** | 07:30 carousel ZIDAR · Nasvet: [Kaj mora biti v dnevnem zapisu gradbenega dnevnika?](#08-zidar-dnevnik) | `po-dnevih/2027-02-17-sreda/` |
 | **četrtek 18. 2.** | 12:00 reel STUDIO · Orodje tedna: [Studio v 13 sekundah](#p-studio) | `po-dnevih/2027-02-18-četrtek/` |
 | **petek 19. 2.** | 18:00 carousel OPTISEJV · Iz Slovenije: [Preizkusi, preden se odločiš](#09-velika-planina-demo) | `po-dnevih/2027-02-19-petek/` |
-| sobota 20. 2. | brez objave: odgovori na komentarje in sporočila | |
+| **sobota 20. 2.** | 20:30 carousel SATJE · Brez filtra: [Rdeče zastavice *v panju*](#bf15-satje) | `po-dnevih/2027-02-20-sobota/` |
 | **nedelja 21. 2.** | 18:00 reel CIMER · Vprašanje: [Zakaj sestanek sveta doma traja *dve uri*?](#v07-sestanek-sveta) | `po-dnevih/2027-02-21-nedelja/` |
 | **ponedeljek 22. 2.** | 07:30 reel STUDIO · Nasvet: [Bo stranka paket porabila pravočasno?](#10-studio-veljavnost-paketa) | `po-dnevih/2027-02-22-ponedeljek/` |
 | **torek 23. 2.** | 19:00 reel RITEM · 60 sekund: [Dopust za dva brez dolga: *46 € na teden*](#k6-dopust-za-dva)<br>zgodba ARHITEKT TORTE: Ceno torte izračunaš … | `po-dnevih/2027-02-23-torek/` |
 | **sreda 24. 2.** | 12:00 carousel ARHITEKT TORTE · Orodje tedna: [Koliko te res stane ena torta?](#11-torta-cena) | `po-dnevih/2027-02-24-sreda/` |
-| četrtek 25. 2. | brez objave: odgovori na komentarje in sporočila | |
+| **četrtek 25. 2.** | 20:30 carousel RITEM · Brez filtra: [Kdo v vašem paru *…*](#bf16-ritem) | `po-dnevih/2027-02-25-četrtek/` |
 | **petek 26. 2.** | 18:00 carousel OPTISEJV · Iz Slovenije: [Kako izberemo, katero aplikacijo izdelamo naslednjo?](#12-kako-izberemo) | `po-dnevih/2027-02-26-petek/` |
-| sobota 27. 2. | brez objave: odgovori na komentarje in sporočila | |
+| **sobota 27. 2.** | 20:30 carousel MIDVA · Brez filtra: [Stavki, ki *rešijo prepir*](#bf17-midva) | `po-dnevih/2027-02-27-sobota/` |
 | **nedelja 28. 2.** | 18:00 reel RITEM · Vprašanje: [Skupen račun ali *ločen*?](#v08-skupne-finance) | `po-dnevih/2027-02-28-nedelja/` |
 
 📌 = pripni na profil.
@@ -144,6 +144,46 @@ Cel vodnik je na portalu, povezava v profilu.
 
 ---
 
+## <a id="bf10-studio"></a>četrtek 4. 2. ob 20:30 · Reel · STUDIO
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-02-04-četrtek/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 11 s):
+
+1. 2.2 s · Brezplačna prva vadba *ne prinese strank* · Prinese radovedneže
+2. 3.4 s · Kaj deluje bolje
+3. 2.8 s · Zakaj? · Kdor plača, pride znova.
+4. 2.6 s · Brezplačno *ni vabilo* · Pošlji lastnici studia. · studio.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, ritmičen zvok.
+
+**Opis** (v `opis.txt`):
+
+```text
+Brezplačna prva vadba ne prinese strank 👀
+
+Prinese radovedneže.
+
+Kaj deluje bolje:
+• poskusni paket po nižji ceni
+• jasna pot do rednega paketa
+• osebni klic po prvi vadbi
+
+Zakaj? Kdor plača, pride znova.
+
+🔖 Shrani si za pozneje. Pošlji lastnici studia.
+
+Naslednja objava: petek – »Samo še to malenkost …«
+
+studio.optisejv.si
+
+#optisejv #studio #pilates #joga #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Brezplačna prva vadba ne prinese strank. Prinese radovedneže.
+
+---
+
 ## <a id="03-freelancer-dodatne-zahteve"></a>petek 5. 2. ob 07:30 · Carousel · FREELANCER
 
 Steber: Nasvet · serija »Nasvet« · `po-dnevih/2027-02-05-petek/objava/`: `01.jpg` … `06.jpg`
@@ -174,6 +214,50 @@ Tako ostaneš prijazen in plačan. Oznaci kolega, ki to potrebuje 👇
 ```
 
 **Nadomestno besedilo (alt):** Carousel o dodatnih zahtevah strank in treh možnostih, ki jih ponudiš.
+
+---
+
+## <a id="bf11-studio"></a>sobota 6. 2. ob 20:30 · Carousel · STUDIO
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-02-06-sobota/objava/`: `01.jpg` … `07.jpg`
+
+**Strani:**
+
+1. Shrani si · Rdeče zastavice *studia* · Ki odženejo stranke
+2. Rezervacija po telefonu · 1 · Ob 22h ne dobi nikogar.
+3. Ni čakalne vrste · 2 · Prosta mesta ostanejo prazna.
+4. Ni pravil odpovedi · 3 · Prazni termini.
+5. Brez opomnikov · 4 · Pozabljene vadbe.
+6. Plačilo samo z gotovino · 5 · Leto 2027 je.
+7. Shrani in *preveri svoj studio* · Pošlji inštruktorici. · studio.optisejv.si
+
+**Opis** (v `opis.txt`):
+
+```text
+Rdeče zastavice studia 👀
+
+Ki odženejo stranke.
+
+1. Rezervacija po telefonu: Ob 22h ne dobi nikogar.
+
+2. Ni čakalne vrste: Prosta mesta ostanejo prazna.
+
+3. Ni pravil odpovedi: Prazni termini.
+
+4. Brez opomnikov: Pozabljene vadbe.
+
+5. Plačilo samo z gotovino: Leto 2027 je.
+
+🔖 Shrani si, da ne iščeš znova. Pošlji inštruktorici.
+
+Naslednja objava: nedelja – Kdaj fotografija vzdrži spor?
+
+studio.optisejv.si
+
+#optisejv #studio #vodenjestudia #pilates #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Rdeče zastavice studia. Ki odženejo stranke.
 
 ---
 
@@ -304,6 +388,46 @@ Shrani za težke dni 🤍
 
 ---
 
+## <a id="bf12-midva"></a>četrtek 11. 2. ob 20:30 · Reel · MIDVA
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-02-11-četrtek/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 11 s):
+
+1. 2.2 s · »Nič mi ni.« *Nekaj mu je.* · Vsi poznamo
+2. 3.4 s · Kaj pomaga
+3. 2.8 s · Kaj ne pomaga? · »Kaj ti je spet?«
+4. 2.6 s · Prostor, *ne zasliševanje* · Pošlji partnerju. · midva.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, ritmičen zvok.
+
+**Opis** (v `opis.txt`):
+
+```text
+»Nič mi ni.« Nekaj mu je. 👀
+
+Vsi poznamo.
+
+Kaj pomaga:
+• »Vidim, da si slabe volje.«
+• »Ko boš pripravljen, sem tu.«
+• brez pritiska
+
+Kaj ne pomaga? »Kaj ti je spet?«
+
+🔖 Shrani si za pozneje. Pošlji partnerju.
+
+Naslednja objava: petek – Letos za valentinovo: en dogovor, ki res drži
+
+midva.optisejv.si
+
+#optisejv #par #odnosi #komunikacija #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** »Nič mi ni.« Nekaj mu je.. Vsi poznamo.
+
+---
+
 ## <a id="06-ritem-valentinovo"></a>petek 12. 2. ob 18:00 · Carousel · RITEM
 
 Steber: Nasvet · serija »Praznik« · vezano na datum · `po-dnevih/2027-02-12-petek/objava/`: `01.jpg` … `05.jpg`
@@ -333,6 +457,46 @@ Kaj bi bil vajin dogovor? 👇
 ```
 
 **Nadomestno besedilo (alt):** Par skupaj kuha; štiri lastnosti dogovora, ki zdrži.
+
+---
+
+## <a id="bf13-ritem"></a>sobota 13. 2. ob 20:30 · Reel · RITEM
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-02-13-sobota/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 11 s):
+
+1. 2.2 s · Prepir ni zaradi *posode* · Je zaradi občutka
+2. 3.4 s · Za kaj gre v resnici
+3. 2.8 s · Kaj pomaga? · Pogovor o občutku, ne o krožnikih.
+4. 2.6 s · Posoda je *samo povod* · Pošlji nekomu po prepiru. · ritem.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, ritmičen zvok.
+
+**Opis** (v `opis.txt`):
+
+```text
+Prepir ni zaradi posode 👀
+
+Je zaradi občutka.
+
+Za kaj gre v resnici:
+• »Sam nosim vse«
+• »Ne vidiš, kaj delam«
+• »Nisem slišan«
+
+Kaj pomaga? Pogovor o občutku, ne o krožnikih.
+
+🔖 Shrani si za pozneje. Pošlji nekomu po prepiru.
+
+Naslednja objava: nedelja – Midva za valentinovo
+
+ritem.optisejv.si
+
+#optisejv #par #odnosi #prepir #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Prepir ni zaradi posode. Je zaradi občutka.
 
 ---
 
@@ -383,6 +547,46 @@ Enak zapis omogoči primerjavo med pregledi in družinami ter pravočasne odloč
 ```
 
 **Nadomestno besedilo (alt):** Carousel s sedmimi polji zapisa pregleda panja.
+
+---
+
+## <a id="bf14-satje"></a>torek 16. 2. ob 20:30 · Reel · SATJE
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-02-16-torek/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 11 s):
+
+1. 2.2 s · Med iz trgovine ni *tvoja konkurenca* · Tvoja zgodba je
+2. 3.4 s · Kaj kupec plača pri tebi
+3. 2.8 s · Kaj torej prodajaš? · Zaupanje v kozarcu.
+4. 2.6 s · Povej, *od kod* je med · Pošlji čebelarju, ki se boji nizkih cen. · satje.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, ritmičen zvok.
+
+**Opis** (v `opis.txt`):
+
+```text
+Med iz trgovine ni tvoja konkurenca 👀
+
+Tvoja zgodba je.
+
+Kaj kupec plača pri tebi:
+• poreklo, ki ga vidi
+• čebelarja, ki ga pozna
+• okus svoje okolice
+
+Kaj torej prodajaš? Zaupanje v kozarcu.
+
+🔖 Shrani si za pozneje. Pošlji čebelarju, ki se boji nizkih cen.
+
+Naslednja objava: sreda – Kaj mora biti v dnevnem zapisu gradbenega dnevnika?
+
+satje.optisejv.si
+
+#optisejv #čebelarstvo #med #slovenskimed #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Med iz trgovine ni tvoja konkurenca. Tvoja zgodba je.
 
 ---
 
@@ -459,6 +663,50 @@ portal.optisejv.si → izberi aplikacijo → Odpri demo.
 ```
 
 **Nadomestno besedilo (alt):** Pastirske koče na Veliki planini in besedilo o demu brez prijave.
+
+---
+
+## <a id="bf15-satje"></a>sobota 20. 2. ob 20:30 · Carousel · SATJE
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-02-20-sobota/objava/`: `01.jpg` … `07.jpg`
+
+**Strani:**
+
+1. Shrani si · Rdeče zastavice *v panju* · Kdaj ukrepati takoj
+2. Ni zalege · 1 · Matica morda manjka.
+3. Raztresena zalega · 2 · Preveri bolezni.
+4. Mrtve čebele pred panjem · 3 · Več kot običajno.
+5. Ropanje · 4 · Zoži žrelo.
+6. Malo hrane · 5 · Preveri težo panja.
+7. Shrani *za pregled* · Pošlji začetniku. · satje.optisejv.si
+
+**Opis** (v `opis.txt`):
+
+```text
+Rdeče zastavice v panju 👀
+
+Kdaj ukrepati takoj.
+
+1. Ni zalege: Matica morda manjka.
+
+2. Raztresena zalega: Preveri bolezni.
+
+3. Mrtve čebele pred panjem: Več kot običajno.
+
+4. Ropanje: Zoži žrelo.
+
+5. Malo hrane: Preveri težo panja.
+
+🔖 Shrani si, da ne iščeš znova. Pošlji začetniku.
+
+Naslednja objava: nedelja – Zakaj sestanek sveta doma traja dve uri?
+
+satje.optisejv.si
+
+#optisejv #čebelarstvo #čebele #panj #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Rdeče zastavice v panju. Kdaj ukrepati takoj.
 
 ---
 
@@ -599,6 +847,47 @@ Za slaščičarne in domače peke po naročilu. Povezava v profilu.
 
 ---
 
+## <a id="bf16-ritem"></a>četrtek 25. 2. ob 20:30 · Carousel · RITEM
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-02-25-četrtek/objava/`: `01.jpg` … `06.jpg`
+
+**Strani:**
+
+1. Test · Kdo v vašem paru *…* · Igra za dva
+2. 
+3. 
+4. 
+5. 
+6. Shrani in *igrajta zvečer* · Označi partnerja in preštej. · ritem.optisejv.si
+
+**Opis** (v `opis.txt`):
+
+```text
+Kdo v vašem paru … 👀
+
+Igra za dva.
+
+… opazi, da zmanjka toaletnega papirja? Ti ali partner?
+
+… ve, kdaj je roditeljski sestanek? Ti ali partner?
+
+… kupi darilo za tašče? Ti ali partner?
+
+… plača položnice? Ti ali partner?
+
+🔖 Shrani si, da ne iščeš znova. Označi partnerja in preštej.
+
+Naslednja objava: petek – Kako izberemo, katero aplikacijo izdelamo naslednjo?
+
+ritem.optisejv.si
+
+#optisejv #par #igra #odnosi #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Kdo v vašem paru …. Igra za dva.
+
+---
+
 ## <a id="12-kako-izberemo"></a>petek 26. 2. ob 18:00 · Carousel · OPTISEJV
 
 Steber: Zgodbe · serija »Iz Slovenije« · `po-dnevih/2027-02-26-petek/objava/`: `01.jpg` … `05.jpg`
@@ -624,6 +913,50 @@ Tvoj poklic potrebuje svoje orodje? Napiši ga v komentar. Najbolj zanimive pred
 ```
 
 **Nadomestno besedilo (alt):** Carousel o tem, kako OptiSejv izbere poklic za novo aplikacijo.
+
+---
+
+## <a id="bf17-midva"></a>sobota 27. 2. ob 20:30 · Carousel · MIDVA
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-02-27-sobota/objava/`: `01.jpg` … `07.jpg`
+
+**Strani:**
+
+1. Shrani si · Stavki, ki *rešijo prepir* · Shrani za vroče trenutke
+2. »Prav imaš glede …« · 1 · Tudi če le deloma.
+3. »Kaj potrebuješ od mene?« · 2 · Ne ugibaj.
+4. »Odmor 20 minut?« · 3 · Potem nadaljujta.
+5. »Razumem, da te je prizadelo.« · 4 · Brez »ampak«.
+6. »Midva proti problemu.« · 5 · Ne drug proti drugemu.
+7. Shrani *pred prepirom* · Označi partnerja. · midva.optisejv.si
+
+**Opis** (v `opis.txt`):
+
+```text
+Stavki, ki rešijo prepir 👀
+
+Shrani za vroče trenutke.
+
+1. »Prav imaš glede …«: Tudi če le deloma.
+
+2. »Kaj potrebuješ od mene?«: Ne ugibaj.
+
+3. »Odmor 20 minut?«: Potem nadaljujta.
+
+4. »Razumem, da te je prizadelo.«: Brez »ampak«.
+
+5. »Midva proti problemu.«: Ne drug proti drugemu.
+
+🔖 Shrani si, da ne iščeš znova. Označi partnerja.
+
+Naslednja objava: nedelja – Skupen račun ali ločen?
+
+midva.optisejv.si
+
+#optisejv #par #prepir #odnosi #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Stavki, ki rešijo prepir. Shrani za vroče trenutke.
 
 ---
 
