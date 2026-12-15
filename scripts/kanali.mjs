@@ -466,71 +466,52 @@ console.log(`✓ razpored/vse-objave.csv (${povVrstice.length} objav s povezavam
 // Uvoz v Metricool (največ 50 objav na datoteko, kot priporoča Metricool) in v Buffer.
 const mcMapa = path.join(MAR, "razpored/metricool");
 const bfMapa = path.join(MAR, "razpored/buffer");
-// Metricool: ena mapa na povezano omrežje, da uvoziš samo omrežja, ki jih imaš povezana.
-const MC_SKUPINE = ["instagram-facebook", "tiktok", "linkedin", "youtube"];
-for (const mapa of [mcMapa, bfMapa, ...MC_SKUPINE.map((g) => path.join(mcMapa, g))]) {
-  fs.mkdirSync(mapa, { recursive: true });
-  for (const f of fs.readdirSync(mapa))
-    if (f.endsWith(".csv") && meseci.some((m) => f.includes(m))) fs.rmSync(path.join(mapa, f));
-}
-for (const [mesec, vrstice] of Object.entries(mc)) {
-  vrstice.sort((a, b) => a.k.localeCompare(b.k));
-  for (let i = 0; i < vrstice.length; i += 50)
-    fs.writeFileSync(
-      path.join(mcMapa, `${mesec}-${i / 50 + 1}.csv`), // mesec = "<skupina>/<YYYY-MM>"
-      "\uFEFF" + MC_STOLPCI.join(",") + "\n" + vrstice.slice(i, i + 50).map((v) => v.vrstica).join("\n") + "\n",
-    );
-}
-// Zbirne datoteke vseh mesecev za uvoz naenkrat; objave, katerih čas je že mimo, so izpuščene.
+// Metricool: mesecno/<mesec>-<skupina>.csv (uvoz po mesecih) in vse/<skupina>.csv (vse naenkrat).
+// Skupine: instagram-facebook-tiktok (ena objava gre na Instagram in Facebook), linkedin, youtube.
+// Objave, katerih čas je ob izrisu že minil, so izpuščene. Meseci, ki jih ta zagon ne izriše,
+// se preberejo iz obstoječih mesečnih datotek.
+fs.mkdirSync(bfMapa, { recursive: true });
+for (const f of fs.readdirSync(bfMapa)) if (meseci.some((m) => f.includes(m))) fs.rmSync(path.join(bfMapa, f));
 {
+  const SKUPINE = ["instagram-facebook-tiktok", "linkedin", "youtube"];
+  const skupina = (g) => (g === "linkedin" || g === "youtube" ? g : "instagram-facebook-tiktok");
   const zdaj = new Date().toLocaleString("sv-SE", { timeZone: "Europe/Ljubljana" }).slice(0, 16);
-  const vseMapa = path.join(mcMapa, "vse");
-  fs.rmSync(vseMapa, { recursive: true, force: true });
-  fs.mkdirSync(vseMapa, { recursive: true });
-  const glavaMc = MC_STOLPCI.join(",");
-  const beri = (g) =>
-    fs
-      .readdirSync(path.join(mcMapa, g))
-      .filter((f) => f.endsWith(".csv"))
-      .flatMap((f) => beriCsv(fs.readFileSync(path.join(mcMapa, g, f), "utf8").replace(/^\uFEFF/, "")).slice(1))
-      .filter((r) => r.length === MC_STOLPCI.length && `${r[1]} ${r[2].slice(0, 5)}` > zdaj);
-  const pisi = (ime, vrstice) => {
-    vrstice.sort((x, y) => (x[1] + x[2]).localeCompare(y[1] + y[2]));
-    fs.writeFileSync(
-      path.join(vseMapa, ime),
-      "\uFEFF" + glavaMc + "\n" + vrstice.map((r) => r.map(mcCelica).join(",")).join("\n") + "\n",
-    );
-    return vrstice.length;
-  };
-  const po = Object.fromEntries(MC_SKUPINE.map((g) => [g, beri(g)]));
-  for (const g of MC_SKUPINE) pisi(`${g}.csv`, [...po[g]]);
-  const n = pisi("instagram-facebook-tiktok.csv", [...po["instagram-facebook"], ...po.tiktok]);
-  pisi("vsa-omrezja.csv", MC_SKUPINE.flatMap((g) => po[g]));
-  // Ena datoteka na mesec za Instagram, Facebook in TikTok skupaj (pod 50 objav, kot priporoča Metricool).
   const mesMapa = path.join(mcMapa, "mesecno");
-  fs.rmSync(mesMapa, { recursive: true, force: true });
+  const vseMapa = path.join(mcMapa, "vse");
   fs.mkdirSync(mesMapa, { recursive: true });
-  const mesecne = (ime, vrstice) => {
+  const po = Object.fromEntries(SKUPINE.map((g) => [g, []]));
+  for (const f of fs.readdirSync(mesMapa)) {
+    const m = f.slice(0, 7);
+    const g = SKUPINE.find((x) => f.slice(8).startsWith(x));
+    if (!g || meseci.includes(m)) continue;
+    po[g].push(...beriCsv(fs.readFileSync(path.join(mesMapa, f), "utf8").replace(/^\uFEFF/, "")).slice(1));
+  }
+  for (const [kljuc, vrstice] of Object.entries(mc)) {
+    const g = skupina(kljuc.split("/")[0]);
+    po[g].push(...vrstice.flatMap((v) => beriCsv(v.vrstica + "\n")));
+  }
+  for (const g of SKUPINE) {
+    po[g] = po[g].filter((r) => r.length === MC_STOLPCI.length && `${r[1]} ${r[2].slice(0, 5)}` > zdaj);
+    po[g].sort((x, y) => (x[1] + x[2]).localeCompare(y[1] + y[2]));
+  }
+  const pisi = (dat, vrstice) =>
+    fs.writeFileSync(dat, "\uFEFF" + MC_STOLPCI.join(",") + "\n" + vrstice.map((r) => r.map(mcCelica).join(",")).join("\n") + "\n");
+  for (const d of [mesMapa, vseMapa]) fs.rmSync(d, { recursive: true, force: true }), fs.mkdirSync(d, { recursive: true });
+  for (const g of SKUPINE) {
+    pisi(path.join(vseMapa, `${g}.csv`), po[g]);
     const poMesecih = {};
-    for (const r of vrstice) (poMesecih[r[1].slice(0, 7)] ??= []).push(r);
+    for (const r of po[g]) (poMesecih[r[1].slice(0, 7)] ??= []).push(r);
     for (const [m, vr] of Object.entries(poMesecih)) {
-      const st = Math.ceil(vr.length / 50);
-      vr.sort((x, y) => (x[1] + x[2]).localeCompare(y[1] + y[2]));
+      const st = Math.ceil(vr.length / 50); // Metricool priporoča največ 50 objav na datoteko
       for (let i = 0; i < st; i++)
-        fs.writeFileSync(
-          path.join(mesMapa, `${m}-${ime}${st > 1 ? `-${i + 1}` : ""}.csv`),
-          "\uFEFF" + glavaMc + "\n" + vr.slice(i * 50, (i + 1) * 50).map((r) => r.map(mcCelica).join(",")).join("\n") + "\n",
-        );
+        pisi(path.join(mesMapa, `${m}-${g}${st > 1 ? `-${i + 1}` : ""}.csv`), vr.slice(i * 50, (i + 1) * 50));
     }
-  };
-  mesecne("instagram-facebook-tiktok", [...po["instagram-facebook"], ...po.tiktok]);
-  mesecne("linkedin", po.linkedin);
-  mesecne("youtube", po.youtube);
-  console.log(`✓ razpored/metricool/vse (od ${zdaj}: Instagram, Facebook in TikTok ${n} objav)`);
+  }
+  console.log(`✓ razpored/metricool od ${zdaj}: ${SKUPINE.map((g) => `${g} ${po[g].length}`).join(", ")}`);
 }
 for (const [kljuc, vrstice] of Object.entries(bf))
   fs.writeFileSync(
     path.join(bfMapa, `${kljuc}.csv`),
     "\uFEFF" + ["Text", "Image URL", "Tags", "Posting Time"].join(",") + "\n" + vrstice.sort().join("\n") + "\n",
   );
-console.log(`✓ razpored/metricool (${Object.values(mc).flat().length} objav), razpored/buffer (${Object.values(bf).flat().length})`);
+console.log(`✓ razpored/buffer (${Object.values(bf).flat().length})`);

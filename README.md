@@ -19,20 +19,19 @@ Vsebina je samo marketinško gradivo: nič zasebnega, nobenih podatkov strank.
 | `razpored.csv` | vse objave vseh kanalov v eni tabeli (pregled) |
 | `razpored/vse-objave.csv` | vse objave vseh kanalov s povezavami: mapa objave na GitHubu in neposredna povezava do vsake slike, videa ali PDF-ja (pregled, Google Sheets) |
 | `reddit/` | objave za Reddit: vse v eni datoteki (`vse-objave.md` za kopiranje, `vse-objave.csv` za preglednico), `PLAN.md`, ena datoteka na objavo z naslovom, besedilom, prvim komentarjem in odgovori (vir `reddit/objave.json`) |
-| `razpored/metricool/<omrežje>/` | datoteke za uvoz v Metricool, ena mapa na omrežje: `instagram-facebook`, `tiktok`, `linkedin`, `youtube` |
+| `razpored/metricool/mesecno/` | uvoz v Metricool po mesecih: `<mesec>-instagram-facebook-tiktok.csv`, `<mesec>-linkedin.csv`, `<mesec>-youtube.csv` |
+| `razpored/metricool/vse/` | isto za vse mesece naenkrat: `instagram-facebook-tiktok.csv`, `linkedin.csv`, `youtube.csv` |
 | `razpored/buffer/` | datoteke za uvoz v Buffer |
 | `scripts/` | skripte, ki vse to izrišejo |
 
 ## Uvoz v Metricool
 
 1. Metricool → **Planner** → meni s tremi pikami nad koledarjem → **Import CSV**.
-2. Naloži datoteke samo za omrežja, ki jih imaš v Metricoolu povezana: `razpored/metricool/instagram-facebook/<mesec>-1.csv`, `razpored/metricool/tiktok/<mesec>-1.csv`, po povezavi še `linkedin/` in `youtube/`. Datoteka za omrežje, ki ni povezano, javi napako. Če ima mesec več kot 50 objav, je še `-2.csv`.
-   **Po mesecih, vsa povezana omrežja skupaj:** `razpored/metricool/mesecno/<mesec>-instagram-facebook-tiktok.csv`, ločeno `<mesec>-linkedin.csv` in `<mesec>-youtube.csv` (ena datoteka na mesec, pod 50 objav, brez objav, katerih čas je že minil).
-   **Vse naenkrat:** `razpored/metricool/vse/instagram-facebook-tiktok.csv` ima vse prihodnje objave za Instagram, Facebook in TikTok do konca zadnjega izrisanega meseca (`vsa-omrezja.csv` še z LinkedInom in YouTubom). Objave, katerih čas je ob izrisu že minil, so izpuščene. Če Metricool velike datoteke ne sprejme, uvozi mesečne.
+2. Naloži datoteko iz `razpored/metricool/mesecno/` (po mesecih, pod 50 objav) ali iz `razpored/metricool/vse/` (vsi meseci naenkrat). Datoteke `linkedin` in `youtube` uvozi samo, če sta ti omrežji povezani, sicer uvoz javi napako. Objave, katerih čas je ob izrisu že minil, so izpuščene. Če Metricool velike datoteke ne sprejme, uvozi mesečne.
 3. V predogledu izberi obliko datuma **YYYY-MM-DD** in časa **HH:mm:ss**.
 4. Preglej opozorila in uvozi.
 
-V mapi `instagram-facebook` gre ista objava hkrati na Instagram in Facebook stran (reel kot reel, carousel kot objava z več slikami). Ostala omrežja imajo svoje vrstice, ker se opis, ura in format razlikujejo. Slike, videi in PDF imajo javne povezave na `cdn.jsdelivr.net/gh/LCurk/optisejv-social@main/…` (jsDelivr, CDN za javne repozitorije na GitHubu, ki vrne pravilno vrsto datoteke; nove datoteke so tam vidne v nekaj minutah do 12 urah). Datoteke morajo biti na veji `main`.
+V datotekah `instagram-facebook-tiktok` gre ista objava hkrati na Instagram in Facebook stran (reel kot reel, carousel kot objava z več slikami). Ostala omrežja imajo svoje vrstice, ker se opis, ura in format razlikujejo. Slike, videi in PDF imajo javne povezave na `cdn.jsdelivr.net/gh/LCurk/optisejv-social@main/…` (jsDelivr, CDN za javne repozitorije na GitHubu, ki vrne pravilno vrsto datoteke; nove datoteke so tam vidne v nekaj minutah do 12 urah). Datoteke morajo biti na veji `main`.
 
 Glava in zapis vrednosti (`true`/`false` brez narekovajev) sta enaka Metricoolovi predlogi (Import CSV → Download template), preverjeno decembra 2026. Če Metricool predlogo spremeni, posodobi `MC_STOLPCI` v `scripts/kanali.mjs`.
 
