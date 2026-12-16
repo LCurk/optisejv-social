@@ -364,7 +364,8 @@
           "nadnaslov": "Mit ali resnica",
           "naslov": "»Poleti studio *mora biti prazen*«",
           "podnaslov": "Ni nujno",
-          "trajanje": 2.2
+          "trajanje": 2.2,
+          "foto": "studio-dvorana"
         },
         {
           "tip": "vprasanje",
@@ -480,7 +481,8 @@
           "tip": "naslov",
           "nadnaslov": "Lestvica",
           "naslov": "Zakaj stranke *odidejo*",
-          "podnaslov": "Najpogostejši razlogi"
+          "podnaslov": "Najpogostejši razlogi",
+          "foto": "studio-dvorana-2"
         },
         {
           "tip": "korak",
@@ -579,7 +581,8 @@
           "nadnaslov": "Brez filtra",
           "naslov": "Stranka, ki ne pride tri tedne, *je že odšla*",
           "podnaslov": "Če je ne pokličeš",
-          "trajanje": 2.2
+          "trajanje": 2.2,
+          "foto": "studio-dvorana"
         },
         {
           "tip": "seznam",
@@ -761,7 +764,8 @@
           "nadnaslov": "Brez filtra",
           "naslov": "Gradbeni dnevnik ni *birokracija*",
           "podnaslov": "To je tvoj alibi",
-          "trajanje": 2.2
+          "trajanje": 2.2,
+          "foto": "gradbisce-armatura"
         },
         {
           "tip": "seznam",
@@ -879,7 +883,8 @@
           "tip": "naslov",
           "nadnaslov": "Test",
           "naslov": "Ali si *preveč poceni*?",
-          "podnaslov": "Če veljajo trije, dvigni ceno"
+          "podnaslov": "Če veljajo trije, dvigni ceno",
+          "foto": "beton-zlivanje"
         },
         {
           "tip": "vprasanje",
@@ -967,7 +972,8 @@
           "nadnaslov": "POV",
           "naslov": "Prvi dan na gradbišču, *nič ni dogovorjeno*",
           "podnaslov": "Ključi, elektrika, voda?",
-          "trajanje": 2.2
+          "trajanje": 2.2,
+          "foto": "opeka"
         },
         {
           "tip": "seznam",
@@ -1532,7 +1538,8 @@
           "tip": "naslov",
           "nadnaslov": "Test",
           "naslov": "Ali si freelancer ali *zaposlen brez pravic*?",
-          "podnaslov": "Bodi iskren"
+          "podnaslov": "Bodi iskren",
+          "foto": "miza-zgoraj"
         },
         {
           "tip": "vprasanje",
@@ -1662,7 +1669,8 @@
           "nadnaslov": "Brez filtra",
           "naslov": "Najboljša stranka je *tista, ki jo že imaš*",
           "podnaslov": "Ne nova",
-          "trajanje": 2.2
+          "trajanje": 2.2,
+          "foto": "miza-tipkanje"
         },
         {
           "tip": "seznam",

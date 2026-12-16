@@ -86,7 +86,8 @@
           "tip": "naslov",
           "nadnaslov": "Šablona",
           "naslov": "Sporočilo za *dodatna dela*",
-          "podnaslov": "Kopiraj in pošlji"
+          "podnaslov": "Kopiraj in pošlji",
+          "foto": "beton-zlivanje"
         },
         {
           "tip": "seznam",
@@ -215,7 +216,8 @@
           "nadnaslov": "Mit ali resnica",
           "naslov": "»Saj se dogovorimo *ustno*«",
           "podnaslov": "Najdražji stavek na gradbišču",
-          "trajanje": 2.2
+          "trajanje": 2.2,
+          "foto": "opeka"
         },
         {
           "tip": "vprasanje",
@@ -544,7 +546,8 @@
           "tip": "naslov",
           "nadnaslov": "Shrani si",
           "naslov": "Fotografiraj to, *preden zapreš*",
-          "podnaslov": "Seznam za vsako gradbišče"
+          "podnaslov": "Seznam za vsako gradbišče",
+          "foto": "armatura-roke"
         },
         {
           "tip": "korak",
@@ -878,7 +881,8 @@
           "nadnaslov": "Brez filtra",
           "naslov": "Obrtnik, ki *ne odgovori*, izgubi posel",
           "podnaslov": "Ne zaradi cene",
-          "trajanje": 2.2
+          "trajanje": 2.2,
+          "foto": "gradbisce-beton"
         },
         {
           "tip": "seznam",
@@ -957,7 +961,8 @@
           "tip": "naslov",
           "nadnaslov": "Shrani si",
           "naslov": "Primopredaja *brez prepira*",
-          "podnaslov": "Seznam za zadnji dan"
+          "podnaslov": "Seznam za zadnji dan",
+          "foto": "gradbisce-armatura"
         },
         {
           "tip": "korak",
@@ -1583,7 +1588,8 @@
           "nadnaslov": "POV",
           "naslov": "»Še to steno bi *prestavili*«",
           "podnaslov": "Teden pred koncem",
-          "trajanje": 2.2
+          "trajanje": 2.2,
+          "foto": "beton-zlivanje"
         },
         {
           "tip": "seznam",

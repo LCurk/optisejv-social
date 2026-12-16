@@ -205,7 +205,8 @@
           "nadnaslov": "POV",
           "naslov": "Soseda: *»A me bodo čebele pičile?«*",
           "podnaslov": "Tretjič ta teden",
-          "trajanje": 2.2
+          "trajanje": 2.2,
+          "foto": "panji-travnik"
         },
         {
           "tip": "seznam",
@@ -319,7 +320,8 @@
           "tip": "naslov",
           "nadnaslov": "Šablona",
           "naslov": "Etiketa medu: *kaj mora pisati*",
-          "podnaslov": "Preveri svoj kozarec"
+          "podnaslov": "Preveri svoj kozarec",
+          "foto": "cebela-zafran"
         },
         {
           "tip": "seznam",
@@ -484,7 +486,8 @@
           "nadnaslov": "Mit ali resnica",
           "naslov": "»Nižja cena = *več strank*«",
           "podnaslov": "Ni čisto res",
-          "trajanje": 2.2
+          "trajanje": 2.2,
+          "foto": "miza-laptop"
         },
         {
           "tip": "vprasanje",
@@ -672,7 +675,8 @@
           "tip": "naslov",
           "nadnaslov": "Shrani si",
           "naslov": "Kaj mora imeti *ponudba*",
-          "podnaslov": "Da te stranka ne izkoristi"
+          "podnaslov": "Da te stranka ne izkoristi",
+          "foto": "miza-zgoraj"
         },
         {
           "tip": "korak",
@@ -1048,7 +1052,8 @@
           "nadnaslov": "Mit ali resnica",
           "naslov": "»Kristaliziran med je *pokvarjen*«",
           "podnaslov": "Najpogostejši mit",
-          "trajanje": 2.2
+          "trajanje": 2.2,
+          "foto": "panji-sneg"
         },
         {
           "tip": "vprasanje",
@@ -1168,7 +1173,8 @@
           "tip": "naslov",
           "nadnaslov": "Shrani si",
           "naslov": "Koledar čebelarja *na hitro*",
-          "podnaslov": "Kaj kdaj"
+          "podnaslov": "Kaj kdaj",
+          "foto": "panji-terasa"
         },
         {
           "tip": "korak",

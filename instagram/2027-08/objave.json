@@ -15,7 +15,8 @@
           "tip": "naslov",
           "nadnaslov": "Shrani si",
           "naslov": "Poletje brez stresa *za freelancerje*",
-          "podnaslov": "Pred dopustom"
+          "podnaslov": "Pred dopustom",
+          "foto": "miza-laptop"
         },
         {
           "tip": "korak",
@@ -215,7 +216,8 @@
           "nadnaslov": "POV",
           "naslov": "Točiš med, *kuhinja je lepljiva*",
           "podnaslov": "Do stropa",
-          "trajanje": 2.2
+          "trajanje": 2.2,
+          "foto": "panji-sneg"
         },
         {
           "tip": "seznam",
@@ -339,7 +341,8 @@
           "tip": "naslov",
           "nadnaslov": "Test",
           "naslov": "Si že *pravi čebelar*?",
-          "podnaslov": "Če prepoznaš tri, si"
+          "podnaslov": "Če prepoznaš tri, si",
+          "foto": "panji-terasa"
         },
         {
           "tip": "vprasanje",
@@ -427,7 +430,8 @@
           "nadnaslov": "Nepopularno mnenje",
           "naslov": "Avgust je *najpomembnejši mesec*",
           "podnaslov": "Ne maj",
-          "trajanje": 2.2
+          "trajanje": 2.2,
+          "foto": "med-kozarci"
         },
         {
           "tip": "seznam",
@@ -967,7 +971,8 @@
           "tip": "naslov",
           "nadnaslov": "Shrani si",
           "naslov": "Kako napolniti *jutranje termine*",
-          "podnaslov": "Ki so vedno prazni"
+          "podnaslov": "Ki so vedno prazni",
+          "foto": "studio-dvorana-2"
         },
         {
           "tip": "korak",
@@ -1102,7 +1107,8 @@
           "nadnaslov": "Nepopularno mnenje",
           "naslov": "Popust *uniči* tvoj paket",
           "podnaslov": "Dodaj vrednost",
-          "trajanje": 2.2
+          "trajanje": 2.2,
+          "foto": "studio-dvorana"
         },
         {
           "tip": "seznam",
@@ -1181,7 +1187,8 @@
           "tip": "naslov",
           "nadnaslov": "Test",
           "naslov": "Ali tvoj studio *raste*?",
-          "podnaslov": "Štiri vprašanja"
+          "podnaslov": "Štiri vprašanja",
+          "foto": "studio-dvorana-2"
         },
         {
           "tip": "vprasanje",
@@ -1367,7 +1374,8 @@
           "tip": "naslov",
           "nadnaslov": "Shrani si",
           "naslov": "Kaj mora imeti *ponudba*",
-          "podnaslov": "Da ne bo spora"
+          "podnaslov": "Da ne bo spora",
+          "foto": "armatura-roke"
         },
         {
           "tip": "korak",
@@ -1516,7 +1524,8 @@
           "nadnaslov": "Nepopularno mnenje",
           "naslov": "»Zmenimo se za *keš*« je past",
           "podnaslov": "Za obe strani",
-          "trajanje": 2.2
+          "trajanje": 2.2,
+          "foto": "gradbisce-beton"
         },
         {
           "tip": "seznam",
@@ -1598,7 +1607,8 @@
           "tip": "naslov",
           "nadnaslov": "Shrani si",
           "naslov": "Poletje na gradbišču",
-          "podnaslov": "Pet pravil za vročino"
+          "podnaslov": "Pet pravil za vročino",
+          "foto": "gradbisce-armatura"
         },
         {
           "tip": "korak",

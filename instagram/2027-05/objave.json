@@ -44,7 +44,8 @@
           "tip": "naslov",
           "nadnaslov": "Lestvica",
           "naslov": "Najdražje napake na *prenovi*",
-          "podnaslov": "Od majhnih do bolečih"
+          "podnaslov": "Od majhnih do bolečih",
+          "foto": "opeka"
         },
         {
           "tip": "korak",
@@ -306,7 +307,8 @@
           "nadnaslov": "Brez filtra",
           "naslov": "Če ne veš, *koliko delaš*, ne veš, koliko zaslužiš",
           "podnaslov": "Merjenje ur ni nadzor",
-          "trajanje": 2.2
+          "trajanje": 2.2,
+          "foto": "miza-tipkanje"
         },
         {
           "tip": "seznam",
@@ -385,7 +387,8 @@
           "tip": "naslov",
           "nadnaslov": "Lestvica",
           "naslov": "Kako freelancerji *izgubijo denar*",
-          "podnaslov": "Od majhnega do velikega"
+          "podnaslov": "Od majhnega do velikega",
+          "foto": "miza-laptop"
         },
         {
           "tip": "korak",
@@ -644,7 +647,8 @@
           "nadnaslov": "Brez filtra",
           "naslov": "Če ne tehtaš panja, *ugibaš*",
           "podnaslov": "Teža pove vse",
-          "trajanje": 2.2
+          "trajanje": 2.2,
+          "foto": "med-kozarci"
         },
         {
           "tip": "seznam",
@@ -763,7 +767,8 @@
           "tip": "naslov",
           "nadnaslov": "Lestvica",
           "naslov": "Najpogostejše napake *začetnika*",
-          "podnaslov": "Vsi smo jih naredili"
+          "podnaslov": "Vsi smo jih naredili",
+          "foto": "panji-travnik"
         },
         {
           "tip": "korak",
@@ -906,7 +911,8 @@
           "nadnaslov": "POV",
           "naslov": "Maj, roj na *sosedovi češnji*",
           "podnaslov": "Ob osmih zjutraj",
-          "trajanje": 2.2
+          "trajanje": 2.2,
+          "foto": "cebela-zafran"
         },
         {
           "tip": "seznam",
@@ -1070,7 +1076,8 @@
           "tip": "naslov",
           "nadnaslov": "Shrani si",
           "naslov": "Cena medu: *ne podcenjuj se*",
-          "podnaslov": "Kaj mora pokriti"
+          "podnaslov": "Kaj mora pokriti",
+          "foto": "panji-sneg"
         },
         {
           "tip": "korak",
@@ -1231,7 +1238,8 @@
           "nadnaslov": "Nepopularno mnenje",
           "naslov": "Panjske končnice niso *samo okras*",
           "podnaslov": "So naša zgodba",
-          "trajanje": 2.2
+          "trajanje": 2.2,
+          "foto": "panji-terasa"
         },
         {
           "tip": "seznam",
@@ -1535,7 +1543,8 @@
           "nadnaslov": "Nepopularno mnenje",
           "naslov": "Avans ni *nezaupanje*",
           "podnaslov": "Avans je red",
-          "trajanje": 2.2
+          "trajanje": 2.2,
+          "foto": "armatura-roke"
         },
         {
           "tip": "seznam",
@@ -1614,7 +1623,8 @@
           "tip": "naslov",
           "nadnaslov": "Šablona",
           "naslov": "Opomin za *neplačan račun*",
-          "podnaslov": "Vljudno, a jasno"
+          "podnaslov": "Vljudno, a jasno",
+          "foto": "gradbisce-beton"
         },
         {
           "tip": "seznam",

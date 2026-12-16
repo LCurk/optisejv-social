@@ -310,5 +310,135 @@
     "nadomestek": {
       "foto": "cebela-zafran"
     }
+  },
+  "gradbisce-armatura": {
+    "vrsta": "tema",
+    "vir": "commons",
+    "opis": "Armaturne palice na gradbišču",
+    "naslov": "File:Rebar 01.JPG",
+    "avtor": "Vsolymossy",
+    "licenca": "by 3.0",
+    "povezava": "https://commons.wikimedia.org/wiki/File:Rebar_01.JPG",
+    "razmerje": "tall"
+  },
+  "armatura-roke": {
+    "vrsta": "tema",
+    "vir": "commons",
+    "opis": "Vezanje armature z rokavicami",
+    "naslov": "File:A worker ties together reinforcing bar, or rebar, to strengthen concrete floors for a facility that will house 372 students as part of the Herat University Women's Dormitory Project in Herat province 140311-A-DT641-242.jpg",
+    "avtor": "Bill Dowell",
+    "licenca": "pdm",
+    "povezava": "https://commons.wikimedia.org/wiki/File:A_worker_ties_together_reinforcing_bar,_or_rebar,_to_strengthen_concrete_floors_for_a_facility_that_will_house_372_students_as_part_of_the_Herat_University_Women%27s_Dormitory_Project_in_Herat_province_140311-A-DT641-242.jpg",
+    "razmerje": "tall"
+  },
+  "gradbisce-beton": {
+    "vrsta": "tema",
+    "vir": "commons",
+    "opis": "Betoniranje na gradbišču s črpalkami",
+    "naslov": "File:Concrete pouring for the new Spangdahlem Elementary School (8062805).jpg",
+    "avtor": "U.S. Air Force",
+    "licenca": "pdm",
+    "povezava": "https://commons.wikimedia.org/wiki/File:Concrete_pouring_for_the_new_Spangdahlem_Elementary_School_(8062805).jpg",
+    "razmerje": "tall"
+  },
+  "beton-zlivanje": {
+    "vrsta": "tema",
+    "vir": "commons",
+    "opis": "Žleb mešalnika med zlivanjem betona",
+    "naslov": "File:Concrete pouring for the new Spangdahlem Elementary School (8062806).jpg",
+    "avtor": "U.S. Air Force",
+    "licenca": "pdm",
+    "povezava": "https://commons.wikimedia.org/wiki/File:Concrete_pouring_for_the_new_Spangdahlem_Elementary_School_(8062806).jpg",
+    "razmerje": "tall"
+  },
+  "opeka": {
+    "vrsta": "tema",
+    "vir": "commons",
+    "opis": "Opečni zid",
+    "naslov": "File:Brick wall 09 diff 16k (Matterfield and Rob Tuytel via Poly Haven).png",
+    "avtor": "Matterfield",
+    "licenca": "cc0",
+    "povezava": "https://commons.wikimedia.org/wiki/File:Brick_wall_09_diff_16k_(Matterfield_and_Rob_Tuytel_via_Poly_Haven).png",
+    "razmerje": "tall"
+  },
+  "panji-terasa": {
+    "vrsta": "tema",
+    "vir": "commons",
+    "opis": "Panji na kamniti terasi",
+    "naslov": "File:2026-05-24 Apiary at Passadiços do Mondego 2.jpg",
+    "avtor": "Alexkom000",
+    "licenca": "by 4.0",
+    "povezava": "https://commons.wikimedia.org/wiki/File:2026-05-24_Apiary_at_Passadi%C3%A7os_do_Mondego_2.jpg",
+    "razmerje": "tall"
+  },
+  "panji-travnik": {
+    "vrsta": "tema",
+    "vir": "commons",
+    "opis": "Panji ob robu gozda",
+    "naslov": "File:35 beehives apiary in Latvia, 2026-08-16.jpg",
+    "avtor": "Mr-L4PSA",
+    "licenca": "by 4.0",
+    "povezava": "https://commons.wikimedia.org/wiki/File:35_beehives_apiary_in_Latvia,_2026-08-16.jpg",
+    "razmerje": "tall"
+  },
+  "miza-laptop": {
+    "vrsta": "tema",
+    "vir": "commons",
+    "opis": "Pisalna miza z računalnikom in skodelico",
+    "naslov": "File:Working at a desk with a laptop coffee cup and a plant on a white surface.jpg",
+    "avtor": "Shixart1985",
+    "licenca": "by 2.0",
+    "povezava": "https://commons.wikimedia.org/wiki/File:Working_at_a_desk_with_a_laptop_coffee_cup_and_a_plant_on_a_white_surface.jpg",
+    "razmerje": "tall"
+  },
+  "miza-tipkanje": {
+    "vrsta": "tema",
+    "vir": "commons",
+    "opis": "Roke tipkajo na prenosniku",
+    "naslov": "File:Woman in professional attire typing on laptop with handcuffs on desk near coffee cup in modern office setting.jpg",
+    "avtor": "Shixart1985",
+    "licenca": "by 2.0",
+    "povezava": "https://commons.wikimedia.org/wiki/File:Woman_in_professional_attire_typing_on_laptop_with_handcuffs_on_desk_near_coffee_cup_in_modern_office_setting.jpg",
+    "razmerje": "tall"
+  },
+  "miza-zgoraj": {
+    "vrsta": "tema",
+    "vir": "commons",
+    "opis": "Prenosnik na mizi od zgoraj",
+    "naslov": "File:Laptop on a desk (Unsplash).jpg",
+    "avtor": "Aleksi Tappura a",
+    "licenca": "cc0",
+    "povezava": "https://commons.wikimedia.org/wiki/File:Laptop_on_a_desk_(Unsplash).jpg",
+    "razmerje": "tall"
+  },
+  "studio-dvorana": {
+    "vrsta": "tema",
+    "vir": "commons",
+    "opis": "Prazna dvorana za vadbo z žogami",
+    "naslov": "File:Yoga Room - 03 RAW-Export (Sergej Majboroda via Poly Haven).png",
+    "avtor": "Sergej Majboroda",
+    "licenca": "cc0",
+    "povezava": "https://commons.wikimedia.org/wiki/File:Yoga_Room_-_03_RAW-Export_(Sergej_Majboroda_via_Poly_Haven).png",
+    "razmerje": "tall"
+  },
+  "studio-dvorana-2": {
+    "vrsta": "tema",
+    "vir": "commons",
+    "opis": "Svetla dvorana za vadbo z okni",
+    "naslov": "File:Yoga Room - 01 RAW-Export (Sergej Majboroda via Poly Haven).png",
+    "avtor": "Sergej Majboroda",
+    "licenca": "cc0",
+    "povezava": "https://commons.wikimedia.org/wiki/File:Yoga_Room_-_01_RAW-Export_(Sergej_Majboroda_via_Poly_Haven).png",
+    "razmerje": "tall"
+  },
+  "torta-okrasena": {
+    "vrsta": "tema",
+    "vir": "commons",
+    "opis": "Okrašena torta",
+    "naslov": "File:Birthday Cake (decorated).jpg",
+    "avtor": "Horacio Cambeiro",
+    "licenca": "by 3.0",
+    "povezava": "https://commons.wikimedia.org/wiki/File:Birthday_Cake_(decorated).jpg",
+    "razmerje": "tall"
   }
 }

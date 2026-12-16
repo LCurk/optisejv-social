@@ -201,7 +201,8 @@
           "nadnaslov": "Nepopularno mnenje",
           "naslov": "Brezplačna prva vadba *ne prinese strank*",
           "podnaslov": "Prinese radovedneže",
-          "trajanje": 2.2
+          "trajanje": 2.2,
+          "foto": "studio-dvorana"
         },
         {
           "tip": "seznam",
@@ -312,7 +313,8 @@
           "tip": "naslov",
           "nadnaslov": "Shrani si",
           "naslov": "Rdeče zastavice *studia*",
-          "podnaslov": "Ki odženejo stranke"
+          "podnaslov": "Ki odženejo stranke",
+          "foto": "studio-dvorana-2"
         },
         {
           "tip": "korak",
@@ -845,7 +847,8 @@
           "nadnaslov": "Nepopularno mnenje",
           "naslov": "Med iz trgovine ni *tvoja konkurenca*",
           "podnaslov": "Tvoja zgodba je",
-          "trajanje": 2.2
+          "trajanje": 2.2,
+          "foto": "panji-terasa"
         },
         {
           "tip": "seznam",
@@ -1017,7 +1020,8 @@
           "tip": "naslov",
           "nadnaslov": "Shrani si",
           "naslov": "Rdeče zastavice *v panju*",
-          "podnaslov": "Kdaj ukrepati takoj"
+          "podnaslov": "Kdaj ukrepati takoj",
+          "foto": "med-kozarci"
         },
         {
           "tip": "korak",

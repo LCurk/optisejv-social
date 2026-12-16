@@ -383,7 +383,8 @@
           "nadnaslov": "Nepopularno mnenje",
           "naslov": "»Hitro vprašanje« *ni brezplačno*",
           "podnaslov": "Je svetovanje",
-          "trajanje": 2.2
+          "trajanje": 2.2,
+          "foto": "miza-tipkanje"
         },
         {
           "tip": "seznam",
@@ -485,7 +486,8 @@
           "tip": "naslov",
           "nadnaslov": "Shrani si",
           "naslov": "Rdeče zastavice *stranke*",
-          "podnaslov": "Preden podpišeš"
+          "podnaslov": "Preden podpišeš",
+          "foto": "miza-laptop"
         },
         {
           "tip": "korak",
@@ -877,7 +879,8 @@
           "nadnaslov": "POV",
           "naslov": "Stranka: *»Samo še ena majhna sprememba«*",
           "podnaslov": "Sedma",
-          "trajanje": 2.2
+          "trajanje": 2.2,
+          "foto": "miza-zgoraj"
         },
         {
           "tip": "seznam",
@@ -1064,7 +1067,8 @@
           "nadnaslov": "Nepopularno mnenje",
           "naslov": "Najcenejša ponudba je *najdražja*",
           "podnaslov": "Za investitorja in zate",
-          "trajanje": 2.2
+          "trajanje": 2.2,
+          "foto": "armatura-roke"
         },
         {
           "tip": "seznam",
@@ -1187,7 +1191,8 @@
           "tip": "naslov",
           "nadnaslov": "Shrani si",
           "naslov": "Rdeče zastavice *investitorja*",
-          "podnaslov": "Pet znakov, da boš čakal na denar"
+          "podnaslov": "Pet znakov, da boš čakal na denar",
+          "foto": "gradbisce-beton"
         },
         {
           "tip": "korak",
@@ -1317,7 +1322,8 @@
           "nadnaslov": "POV",
           "naslov": "Investitor ob 21.47: *»Samo hitro vprašanje«*",
           "podnaslov": "Ti si na kavču",
-          "trajanje": 2.2
+          "trajanje": 2.2,
+          "foto": "gradbisce-armatura"
         },
         {
           "tip": "seznam",
@@ -1662,7 +1668,8 @@
           "tip": "naslov",
           "nadnaslov": "Šablona",
           "naslov": "Kako reči *ne* stranki",
-          "podnaslov": "Vljudno in jasno"
+          "podnaslov": "Vljudno in jasno",
+          "foto": "miza-tipkanje"
         },
         {
           "tip": "seznam",

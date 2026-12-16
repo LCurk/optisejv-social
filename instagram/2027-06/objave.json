@@ -143,7 +143,8 @@
           "nadnaslov": "POV",
           "naslov": "Petek, 17.00. *»Lahko do ponedeljka?«*",
           "podnaslov": "Spet",
-          "trajanje": 2.2
+          "trajanje": 2.2,
+          "foto": "miza-zgoraj"
         },
         {
           "tip": "seznam",
@@ -254,7 +255,8 @@
           "tip": "naslov",
           "nadnaslov": "Šablona",
           "naslov": "Opomin za *zamujeno plačilo*",
-          "podnaslov": "Tri stopnje"
+          "podnaslov": "Tri stopnje",
+          "foto": "miza-tipkanje"
         },
         {
           "tip": "seznam",
@@ -368,7 +370,8 @@
           "nadnaslov": "Nepopularno mnenje",
           "naslov": "Dopust je *strošek posla*",
           "podnaslov": "Vključi ga v ceno",
-          "trajanje": 2.2
+          "trajanje": 2.2,
+          "foto": "miza-laptop"
         },
         {
           "tip": "seznam",
@@ -539,7 +542,8 @@
           "tip": "naslov",
           "nadnaslov": "Šablona",
           "naslov": "Kaj reči kupcu, ki *se pogaja*",
-          "podnaslov": "Brez zadrege"
+          "podnaslov": "Brez zadrege",
+          "foto": "med-kozarci"
         },
         {
           "tip": "seznam",
@@ -664,7 +668,8 @@
           "nadnaslov": "Brez filtra",
           "naslov": "Brez zapiskov *nimaš čebelarstva*",
           "podnaslov": "Imaš loterijo",
-          "trajanje": 2.2
+          "trajanje": 2.2,
+          "foto": "panji-travnik"
         },
         {
           "tip": "seznam",
@@ -778,7 +783,8 @@
           "tip": "naslov",
           "nadnaslov": "Shrani si",
           "naslov": "Poletna paša: *kontrolni seznam*",
-          "podnaslov": "Pred selitvijo panjev"
+          "podnaslov": "Pred selitvijo panjev",
+          "foto": "cebela-zafran"
         },
         {
           "tip": "korak",
@@ -1358,7 +1364,8 @@
           "nadnaslov": "POV",
           "naslov": "Pet minut pred vadbo: *»Ne morem priti«*",
           "podnaslov": "Tretjič ta mesec",
-          "trajanje": 2.2
+          "trajanje": 2.2,
+          "foto": "studio-dvorana"
         },
         {
           "tip": "seznam",
@@ -1502,7 +1509,8 @@
           "tip": "naslov",
           "nadnaslov": "Šablona",
           "naslov": "Sporočilo strankam o *novih pravilih*",
-          "podnaslov": "Kopiraj in prilagodi"
+          "podnaslov": "Kopiraj in prilagodi",
+          "foto": "studio-dvorana-2"
         },
         {
           "tip": "seznam",

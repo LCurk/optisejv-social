@@ -144,6 +144,8 @@ ${CSS_ZASLON}
 .s-foto .sredina.spodaj{justify-content:flex-end;padding-bottom:70px}
 .s-foto h1,.s-foto h2,.s-foto .besedilo,.s-foto .pod{text-shadow:0 2px 24px rgba(0,0,0,.35)}
 .s-foto .oznaka{background:var(--a);border-color:var(--a)}
+.s-temno .fbg::after{background:linear-gradient(180deg,rgba(6,14,14,.6) 0%,rgba(6,14,14,.68) 45%,rgba(6,14,14,.86) 100%)}
+.s-temno h1,.s-temno h2,.s-temno .pod,.s-temno .besedilo,.s-temno .nad{text-shadow:0 2px 18px rgba(0,0,0,.6)}
 .kartica{position:absolute;left:0;right:0;bottom:0;height:var(--kh);background:var(--a);z-index:1}
 .s-kartica .fbg{bottom:var(--kh)}
 .s-kartica .fbg::after{background:linear-gradient(180deg,rgba(8,20,20,.45) 0%,rgba(8,20,20,0) 30%)}
@@ -213,6 +215,8 @@ function stran(s, privzeta, { w, h, stevec, prekrivni = false }) {
   const v = s.foto ? vir(s.foto) : null;
   if (s.foto && !v?.brez) {
     razred += s.tip === "foto-kartica" ? " s-foto s-kartica" : " s-foto";
+    // Besedilo na sredini (hook, naslov, koraki) potrebuje temnejšo fotografijo kot napis spodaj.
+    if (s.tip !== "foto" && s.tip !== "foto-kartica") razred += " s-temno";
     ozadje = v?.foto
       ? `<div class="fbg" style="background-image:url('${foto(v.foto)}');background-position:${v.foto === s.foto ? (s.fokus ?? "center") : "center"}"></div>`
       : v?.zaslon
@@ -283,8 +287,13 @@ function reel(prizori, datoteka, kratek = false) {
     if (p.ozadje) {
       const b = vhod++,
         o = vhod++;
-      args.push("-loop", "1", "-framerate", String(fps), "-t", String(d), "-i", p.ozadje);
+      // Pravi video posnetek kot ozadje (fotografije.json: "video"), sicer mirujoča fotografija.
+      if (p.video) args.push("-ss", String(p.zacetek ?? 0), "-t", String(d), "-i", p.video);
+      else args.push("-loop", "1", "-framerate", String(fps), "-t", String(d), "-i", p.ozadje);
       args.push("-loop", "1", "-framerate", String(fps), "-t", String(d), "-i", p.slika);
+      const pokrij = p.video
+        ? `fps=${fps},scale=${OZ_W}:${OZ_H}:force_original_aspect_ratio=increase,crop=${OZ_W}:${OZ_H},eq=brightness=-0.06,`
+        : "";
       const fx = (1.7 + i * 0.37).toFixed(2),
         fy = (2.3 + i * 0.29).toFixed(2);
       // Približevanje: slika v trajanju prizora zraste za 6 %, izrez 1080 × 1920 niha okoli sredine.
@@ -292,7 +301,7 @@ function reel(prizori, datoteka, kratek = false) {
       const x = `(iw-1080)/2+14*sin(2*PI*t/${fx})+5*sin(2*PI*t*1.9)+2*sin(2*PI*t*7)`;
       const y = `(ih-1920)/2+12*cos(2*PI*t/${fy})+4*sin(2*PI*t*2.3)+2*cos(2*PI*t*6.1)`;
       f.push(
-        `[${b}:v]scale=w='${rast}':h=-2:eval=frame,crop=1080:1920:x='${x}':y='${y}',setsar=1,` +
+        `[${b}:v]${pokrij}scale=w='${rast}':h=-2:eval=frame,crop=1080:1920:x='${x}':y='${y}',setsar=1,` +
           `noise=alls=9:allf=t+u,eq=saturation=0.96:contrast=1.03,vignette=PI/5[bg${i}]`,
       );
       f.push(`[bg${i}][${o}:v]overlay=0:0,fps=${fps},trim=end_frame=${n},format=yuv420p[v${i}]`);
@@ -389,7 +398,11 @@ async function izdelajVideo(o, scene, cilj, izhod, naslovnica = true) {
     const imaFoto = Boolean(s.foto) && !vir(s.foto)?.brez;
     if (imaFoto) {
       p.ozadje = ime + "-ozadje.png";
-      await izrisi(page, ozadjeHtml(s.foto, s.aplikacija ?? o.aplikacija), OZ_W, OZ_H, p.ozadje);
+      const fv = FOTO[s.foto]?.video && path.join(FOTO_MAPA, FOTO[s.foto].video);
+      if (fv && fs.existsSync(fv)) {
+        p.video = fv;
+        p.zacetek = (FOTO[s.foto].zacetek ?? 0) + i * 2.5;
+      } else await izrisi(page, ozadjeHtml(s.foto, s.aplikacija ?? o.aplikacija), OZ_W, OZ_H, p.ozadje);
     }
     const html = stran(s, o.aplikacija, { w: 1080, h: 1920, prekrivni: imaFoto });
     await izrisi(page, html, 1080, 1920, p.slika, imaFoto);
