@@ -19,7 +19,8 @@ Vsebina je samo marketinško gradivo: nič zasebnega, nobenih podatkov strank.
 | `razpored.csv` | vse objave vseh kanalov v eni tabeli (pregled) |
 | `razpored/vse-objave.csv` | vse objave vseh kanalov s povezavami: mapa objave na GitHubu in neposredna povezava do vsake slike, videa ali PDF-ja (pregled, Google Sheets) |
 | `reddit/` | objave za Reddit: vse v eni datoteki (`vse-objave.md` za kopiranje, `vse-objave.csv` za preglednico), `PLAN.md`, ena datoteka na objavo z naslovom, besedilom, prvim komentarjem in odgovori (vir `reddit/objave.json`) |
-| `razpored/metricool/mesecno/` | uvoz v Metricool po mesecih: `<mesec>-instagram-facebook-tiktok.csv`, `<mesec>-linkedin.csv`, `<mesec>-youtube.csv` |
+| `razpored/metricool/mesecno/` | uvoz v Metricool po mesecih: `<mesec>-instagram-facebook-tiktok.csv` (nad 50 objav razdeljeno na `-1`, `-2`), `<mesec>-linkedin.csv`, `<mesec>-youtube.csv` |
+| `razpored/metricool/dodatne/` | samo objave, ki jih v Metricoolu še ni (`python3 scripts/dodatne.py <commit_uvoza> <od> <do>`): primerja z že uvoženo različico, da se nič ne podvoji |
 | `razpored/metricool/vse/` | isto za vse mesece naenkrat: `instagram-facebook-tiktok.csv`, `linkedin.csv`, `youtube.csv` |
 | `razpored/buffer/mesecno/`, `razpored/buffer/vse/` | uvoz v Buffer za X, Threads, Bluesky in LinkedIn, po mesecih ali vse naenkrat |
 | `scripts/` | skripte, ki vse to izrišejo |
