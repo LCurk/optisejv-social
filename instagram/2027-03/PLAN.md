@@ -155,7 +155,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-03-04-četrtek/
 
 **Prizori** (skupaj 11 s):
 
-1. 2.2 s · Soseda: *»A me bodo čebele pičile?«* · Tretjič ta teden
+1. 2.2 s · 📷 Panji ob robu gozda · Soseda: *»A me bodo čebele pičile?«* · Tretjič ta teden
 2. 3.4 s · Kaj ji poveš
 3. 2.8 s · Kaj res pomaga? · Kozarec medu za soseda vsako leto.
 4. 2.6 s · Dobri sosedje, *mirne čebele* · Označi čebelarja s sitnim sosedom. · satje.optisejv.si
@@ -229,7 +229,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-03-06-sobota/ob
 
 **Strani:**
 
-1. Šablona · Etiketa medu: *kaj mora pisati* · Preveri svoj kozarec
+1. 📷 Čebela na spomladanskem žafranu · Šablona · Etiketa medu: *kaj mora pisati* · Preveri svoj kozarec
 2. Obvezno · vrsta medu · neto količina · ime in naslov čebelarja
 3. Tudi · rok uporabe · država porekla · številka serije
 4. Pametno dodati · kraj panjev · leto točenja
@@ -335,7 +335,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-03-09-torek/obj
 
 **Prizori** (skupaj 13 s):
 
-1. 2.2 s · »Nižja cena = *več strank*« · Ni čisto res
+1. 2.2 s · 📷 Pisalna miza z računalnikom in skodelico · »Nižja cena = *več strank*« · Ni čisto res
 2. 2.8 s · Več strank? · Da. In več dela za manj denarja.
 3. 2.8 s · Boljše stranke? · Ne. Tiste, ki iščejo najcenejše.
 4. 2.8 s · Kaj deluje? · Višja cena in jasna ponudba.
@@ -462,7 +462,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-03-13-sobota/ob
 
 **Strani:**
 
-1. Shrani si · Kaj mora imeti *ponudba* · Da te stranka ne izkoristi
+1. 📷 Prenosnik na mizi od zgoraj · Shrani si · Kaj mora imeti *ponudba* · Da te stranka ne izkoristi
 2. Obseg · 1 · Kaj točno dobi.
 3. Kaj ni vključeno · 2 · Enako pomembno.
 4. Popravki · 3 · Koliko krogov.
@@ -672,7 +672,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-03-19-petek/obj
 
 **Prizori** (skupaj 13 s):
 
-1. 2.2 s · »Kristaliziran med je *pokvarjen*« · Najpogostejši mit
+1. 2.2 s · 📷 Poslikane panjske končnice · »Kristaliziran med je *pokvarjen*« · Najpogostejši mit
 2. 2.8 s · Je pokvarjen? · Ne. Kristalizacija je naravna.
 3. 2.8 s · Kaj pove? · Da med ni pregret.
 4. 2.8 s · Kako ga utekočiniš? · V vodni kopeli do 40 stopinj.
@@ -746,7 +746,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-03-21-nedelja/o
 
 **Strani:**
 
-1. Shrani si · Koledar čebelarja *na hitro* · Kaj kdaj
+1. 📷 Panji na kamniti terasi · Shrani si · Koledar čebelarja *na hitro* · Kaj kdaj
 2. Prvi pregled · Pomlad · Hrana, matica, zalega.
 3. Rojenje · Maj · Prostor in nadzor matičnikov.
 4. Točenje · Poletje · Pobiraj zrel, pokrit med.

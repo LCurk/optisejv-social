@@ -281,7 +281,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-01-07-četrtek/
 
 **Prizori** (skupaj 11 s):
 
-1. 2.2 s · »Hitro vprašanje« *ni brezplačno* · Je svetovanje
+1. 2.2 s · 📷 Roke tipkajo na prenosniku · »Hitro vprašanje« *ni brezplačno* · Je svetovanje
 2. 3.4 s · Kaj narediš
 3. 2.8 s · Kaj, če se stranka razjezi? · Ni bila stranka, bila je gost.
 4. 2.6 s · Tvoj čas *ima ceno* · Pošlji freelancerju, ki vse naredi zastonj. · freelancer.optisejv.si
@@ -350,7 +350,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-01-09-sobota/ob
 
 **Strani:**
 
-1. Shrani si · Rdeče zastavice *stranke* · Preden podpišeš
+1. 📷 Pisalna miza z računalnikom in skodelico · Shrani si · Rdeče zastavice *stranke* · Preden podpišeš
 2. »Za portfelj bo dobro« · 1 · Portfelj ne plača najemnine.
 3. »Prejšnji je bil nesposoben« · 2 · Že tretji.
 4. »Je nujno, a plačamo čez 90 dni« · 3 · Nujno je samo zate.
@@ -583,7 +583,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-01-16-sobota/ob
 
 **Prizori** (skupaj 11 s):
 
-1. 2.2 s · Stranka: *»Samo še ena majhna sprememba«* · Sedma
+1. 2.2 s · 📷 Prenosnik na mizi od zgoraj · Stranka: *»Samo še ena majhna sprememba«* · Sedma
 2. 3.4 s · Kaj imaš v ponudbi
 3. 2.8 s · In če tega nimaš? · Delaš brezplačno do upokojitve.
 4. 2.6 s · Popravki *v ponudbo* · Pošlji nekomu sredi sedmega kroga. · freelancer.optisejv.si
@@ -694,7 +694,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-01-19-torek/obj
 
 **Prizori** (skupaj 11 s):
 
-1. 2.2 s · Najcenejša ponudba je *najdražja* · Za investitorja in zate
+1. 2.2 s · 📷 Vezanje armature z rokavicami · Najcenejša ponudba je *najdražja* · Za investitorja in zate
 2. 3.4 s · Kaj manjka v poceni ponudbi
 3. 2.8 s · Kdo plača razliko? · Vedno tisti, ki ni prebral popisa.
 4. 2.6 s · Popis del je *zavarovanje* · Pošlji nekomu, ki gradi. · zidar.optisejv.si
@@ -766,7 +766,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-01-21-četrtek/
 
 **Strani:**
 
-1. Shrani si · Rdeče zastavice *investitorja* · Pet znakov, da boš čakal na denar
+1. 📷 Betoniranje na gradbišču s črpalkami · Shrani si · Rdeče zastavice *investitorja* · Pet znakov, da boš čakal na denar
 2. »Pogodbo naredimo kasneje« · 1 · Kasneje ne pride nikoli.
 3. »Avansa ne dajem« · 2 · Material plačaš ti.
 4. »To je samo malenkost« · 3 · Malenkosti so 20 % dela.
@@ -840,7 +840,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-01-23-sobota/ob
 
 **Prizori** (skupaj 11 s):
 
-1. 2.2 s · Investitor ob 21.47: *»Samo hitro vprašanje«* · Ti si na kavču
+1. 2.2 s · 📷 Armaturne palice na gradbišču · Investitor ob 21.47: *»Samo hitro vprašanje«* · Ti si na kavču
 2. 3.4 s · Kaj narediš
 3. 2.8 s · Zakaj pisno? · Ker se čez tri mesece nihče ne spomni klica.
 4. 2.6 s · Delovni čas velja *tudi zate* · Pošlji nekomu, ki dobiva klice ponoči. · zidar.optisejv.si
@@ -1061,7 +1061,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-01-30-sobota/ob
 
 **Strani:**
 
-1. Šablona · Kako reči *ne* stranki · Vljudno in jasno
+1. 📷 Roke tipkajo na prenosniku · Šablona · Kako reči *ne* stranki · Vljudno in jasno
 2. Ko je cena prenizka · »Za to ceno lahko naredim …, celoto pa za …«
 3. Ko je rok nemogoč · »Rok … je izvedljiv, … pa ne brez kakovosti.«
 4. Ko ni tvoje delo · »To ni moje področje, priporočam …«
