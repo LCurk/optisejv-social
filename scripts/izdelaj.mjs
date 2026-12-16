@@ -367,10 +367,12 @@ const mapaDneva = (d) => path.join(poDnevih, `${d}-${DNI[datumX(d).getUTCDay()]}
 const poDnevih = path.join(mapa, "po-dnevih");
 fs.rmSync(path.join(mapa, "izhod"), { recursive: true, force: true });
 const objaveDneva = {};
-for (const o of podatki.objave) (objaveDneva[o.datum] ??= []).push(o);
+// Objava s poljem »mapa« je dodana pozneje: ima svojo mapo in ne preimenuje obstoječih.
+for (const o of podatki.objave) if (!o.mapa) (objaveDneva[o.datum] ??= []).push(o);
 const zgodbeDneva = {};
 if (!TIKTOK) for (const z of podatki.zgodbe ?? []) (zgodbeDneva[z.datum] ??= []).push(z);
 const imeObjave = (o) => {
+  if (o.mapa) return o.mapa;
   const v = objaveDneva[o.datum];
   return v.length > 1 ? `objava-${v.indexOf(o) + 1}` : "objava";
 };
@@ -382,6 +384,7 @@ const imeZgodbe = (z) => {
 const ura = (o) => {
   if (!TIKTOK) return o.ura;
   if (o.tiktok_ura) return o.tiktok_ura;
+  if (o.mapa) return "21:00";
   const v = objaveDneva[o.datum];
   return v.length > 1 ? ["12:00", "16:00", "20:00", "21:00"][v.indexOf(o)] : "19:00";
 };

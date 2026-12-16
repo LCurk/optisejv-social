@@ -329,6 +329,62 @@
       "serija": "Orodje tedna"
     },
     {
+      "id": "bfd01-studio",
+      "datum": "2026-12-17",
+      "ura": "20:30",
+      "aplikacija": "studio",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "zvok": "Hiter, ritmičen zvok.",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "POV",
+          "naslov": "Stranka: *»Od januarja pa res začnem«*",
+          "podnaslov": "Petič",
+          "trajanje": 2.2,
+          "foto": "studio-dvorana-2"
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Kaj narediš že zdaj",
+          "tocke": [
+            "ponudiš januarski paket v predprodaji",
+            "termin rezerviraš z datumom",
+            "prvi obisk potrdiš po sporočilu"
+          ],
+          "trajanje": 3.4
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Zakaj zdaj?",
+          "odgovor": "Ker se 2. januarja odloči 50 drugih.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Januar se proda *decembra*",
+          "besedilo": "Pošlji lastnici studia.",
+          "cta": "studio.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "opis": "Stranka: »Od januarja pa res začnem« 👀\n\nPetič.\n\nKaj narediš že zdaj:\n• ponudiš januarski paket v predprodaji\n• termin rezerviraš z datumom\n• prvi obisk potrdiš po sporočilu\n\nZakaj zdaj? Ker se 2. januarja odloči 50 drugih.\n\n🔖 Shrani si za pozneje. Pošlji lastnici studia.\n\nstudio.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#studio",
+        "#januar",
+        "#pilates",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Stranka: »Od januarja pa res začnem«. Petič.",
+      "mapa": "objava-vecer"
+    },
+    {
       "id": "08-freelancer-urna-postavka",
       "datum": "2026-12-18",
       "ura": "07:30",
@@ -394,6 +450,76 @@
       "serija": "Nasvet"
     },
     {
+      "id": "bfd02-freelancer",
+      "datum": "2026-12-18",
+      "ura": "20:30",
+      "aplikacija": "freelancer",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "carousel",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Shrani si",
+          "naslov": "Rdeče zastavice *decembrskih* strank",
+          "podnaslov": "Pred prazniki",
+          "foto": "miza-laptop"
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "»Do 24. mora biti gotovo«",
+          "besedilo": "Brief dobiš 20.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "»Račun pošlji januarja«",
+          "besedilo": "In plača marca.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "»Samo še ena novoletna kartica«",
+          "besedilo": "Brez cene.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "4",
+          "naslov": "»Saj ste tudi med prazniki dosegljivi?«",
+          "besedilo": "Nisi.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "5",
+          "naslov": "»Proračun je porabljen«",
+          "besedilo": "Delo pa bi vseeno.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani *pred zadnjim tednom*",
+          "besedilo": "Označi freelancerja, ki dela 23. decembra.",
+          "cta": "freelancer.optisejv.si"
+        }
+      ],
+      "opis": "Rdeče zastavice decembrskih strank 👀\n\nPred prazniki.\n\n1. »Do 24. mora biti gotovo«: Brief dobiš 20.\n\n2. »Račun pošlji januarja«: In plača marca.\n\n3. »Samo še ena novoletna kartica«: Brez cene.\n\n4. »Saj ste tudi med prazniki dosegljivi?«: Nisi.\n\n5. »Proračun je porabljen«: Delo pa bi vseeno.\n\n🔖 Shrani si, da ne iščeš znova. Označi freelancerja, ki dela 23. decembra.\n\nfreelancer.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#freelancer",
+        "#december",
+        "#stranke",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Rdeče zastavice decembrskih strank. Pred prazniki.",
+      "mapa": "objava-vecer"
+    },
+    {
       "id": "11-satje-nalepka-medu",
       "datum": "2026-12-19",
       "ura": "10:00",
@@ -450,6 +576,62 @@
       ],
       "alt": "Carousel: šest obveznih podatkov na nalepki medu in posnetek zaslona aplikacije Satje.",
       "serija": "Nasvet"
+    },
+    {
+      "id": "bfd03-satje",
+      "datum": "2026-12-19",
+      "ura": "20:30",
+      "aplikacija": "satje",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "zvok": "Hiter, ritmičen zvok.",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Nepopularno mnenje",
+          "naslov": "Med *ni* poceni darilo",
+          "podnaslov": "In ga ne prodajaj kot takega",
+          "trajanje": 2.2,
+          "foto": "med-kozarci"
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Kaj kupec v resnici kupi",
+          "tocke": [
+            "darilo, ki ga ne vrže stran",
+            "nekaj domačega iz okolice",
+            "zgodbo o čebelarju"
+          ],
+          "trajanje": 3.4
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Kaj dodaš?",
+          "odgovor": "Lepo etiketo in kartico s kraji panjev.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Darilo z *zgodbo*",
+          "besedilo": "Pošlji čebelarju pred sejmom.",
+          "cta": "satje.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "opis": "Med ni poceni darilo 👀\n\nIn ga ne prodajaj kot takega.\n\nKaj kupec v resnici kupi:\n• darilo, ki ga ne vrže stran\n• nekaj domačega iz okolice\n• zgodbo o čebelarju\n\nKaj dodaš? Lepo etiketo in kartico s kraji panjev.\n\n🔖 Shrani si za pozneje. Pošlji čebelarju pred sejmom.\n\nsatje.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#med",
+        "#darilo",
+        "#čebelarstvo",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Med ni poceni darilo. In ga ne prodajaj kot takega.",
+      "mapa": "objava-vecer"
     },
     {
       "id": "06-studio-cena-karte",
@@ -520,6 +702,66 @@
       "serija": "Nasvet"
     },
     {
+      "id": "bfd04-studio",
+      "datum": "2026-12-20",
+      "ura": "20:30",
+      "aplikacija": "studio",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "carousel",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Šablona",
+          "naslov": "Sporočilo o *prazničnem* urniku",
+          "podnaslov": "Kopiraj in pošlji strankam",
+          "foto": "studio-dvorana-2"
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Uvod",
+          "tocke": [
+            "»Med prazniki vadimo po prilagojenem urniku.«"
+          ],
+          "trajanje": 3.0
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Urnik",
+          "tocke": [
+            "»Vadbe od … do … odpadejo.«",
+            "»Zadnja vadba v letu: …«"
+          ],
+          "trajanje": 3.0
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Paketi",
+          "tocke": [
+            "»Veljavnost kart podaljšamo za praznične dni.«"
+          ],
+          "trajanje": 3.0
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani in *pošlji danes*",
+          "besedilo": "Pošlji lastniku studia.",
+          "cta": "studio.optisejv.si"
+        }
+      ],
+      "opis": "Sporočilo o prazničnem urniku 👀\n\nKopiraj in pošlji strankam.\n\nUvod:\n• »Med prazniki vadimo po prilagojenem urniku.«\n\nUrnik:\n• »Vadbe od … do … odpadejo.«\n• »Zadnja vadba v letu: …«\n\nPaketi:\n• »Veljavnost kart podaljšamo za praznične dni.«\n\n🔖 Shrani si, da ne iščeš znova. Pošlji lastniku studia.\n\nstudio.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#studio",
+        "#prazniki",
+        "#urnik",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Sporočilo o prazničnem urniku. Kopiraj in pošlji strankam.",
+      "mapa": "objava-vecer"
+    },
+    {
       "id": "09-freelancer-prag-ddv",
       "datum": "2026-12-21",
       "ura": "12:00",
@@ -576,6 +818,62 @@
       ],
       "alt": "Carousel o pragovih za DDV za samostojne podjetnike: 60.000 in 66.000 evrov.",
       "serija": "Nasvet"
+    },
+    {
+      "id": "bfd05-freelancer",
+      "datum": "2026-12-21",
+      "ura": "20:30",
+      "aplikacija": "freelancer",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "zvok": "Hiter, ritmičen zvok.",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Brez filtra",
+          "naslov": "Decembra izstaviš račun, *januarja si brez denarja*",
+          "podnaslov": "Klasika",
+          "trajanje": 2.2,
+          "foto": "miza-laptop"
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Kaj narediš do 31.",
+          "tocke": [
+            "izstaviš vse račune za december",
+            "opomniš vse, ki zamujajo",
+            "preveriš, koliko imaš na računu za januar"
+          ],
+          "trajanje": 3.4
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Zakaj?",
+          "odgovor": "Januarja stranke plačujejo počasi.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Zapri leto *z računi*",
+          "besedilo": "Pošlji freelancerju, ki odlaša z računi.",
+          "cta": "freelancer.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "opis": "Decembra izstaviš račun, januarja si brez denarja 👀\n\nKlasika.\n\nKaj narediš do 31.:\n• izstaviš vse račune za december\n• opomniš vse, ki zamujajo\n• preveriš, koliko imaš na računu za januar\n\nZakaj? Januarja stranke plačujejo počasi.\n\n🔖 Shrani si za pozneje. Pošlji freelancerju, ki odlaša z računi.\n\nfreelancer.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#freelancer",
+        "#račun",
+        "#december",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Decembra izstaviš račun, januarja si brez denarja. Klasika.",
+      "mapa": "objava-vecer"
     },
     {
       "id": "05-studio-neprihodi",
@@ -660,6 +958,65 @@
       "serija": "Nasvet"
     },
     {
+      "id": "bfd06-studio",
+      "datum": "2026-12-22",
+      "ura": "20:30",
+      "aplikacija": "studio",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "carousel",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Test",
+          "naslov": "Je tvoj studio pripravljen *na januar*?",
+          "podnaslov": "Štiri vprašanja",
+          "foto": "studio-dvorana-2"
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Imaš januarski urnik objavljen?",
+          "odgovor": "Ljudje se odločajo zdaj.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Ima nova stranka jasen prvi korak?",
+          "odgovor": "Brez klica in čakanja.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Imaš čakalno vrsto?",
+          "odgovor": "Januarja bo polno.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Veš, kdo ni prišel od oktobra?",
+          "odgovor": "Njim pošlji vabilo.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani in *preveri*",
+          "besedilo": "Pošlji inštruktorici.",
+          "cta": "studio.optisejv.si"
+        }
+      ],
+      "opis": "Je tvoj studio pripravljen na januar? 👀\n\nŠtiri vprašanja.\n\nImaš januarski urnik objavljen? Ljudje se odločajo zdaj.\n\nIma nova stranka jasen prvi korak? Brez klica in čakanja.\n\nImaš čakalno vrsto? Januarja bo polno.\n\nVeš, kdo ni prišel od oktobra? Njim pošlji vabilo.\n\n🔖 Shrani si, da ne iščeš znova. Pošlji inštruktorici.\n\nstudio.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#studio",
+        "#januar",
+        "#joga",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Je tvoj studio pripravljen na januar?. Štiri vprašanja.",
+      "mapa": "objava-vecer"
+    },
+    {
       "id": "12-ritem-prazniki",
       "datum": "2026-12-23",
       "ura": "19:00",
@@ -723,6 +1080,130 @@
       "serija": "Nasvet"
     },
     {
+      "id": "bfd07-ritem",
+      "datum": "2026-12-23",
+      "ura": "20:30",
+      "aplikacija": "ritem",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "zvok": "Hiter, ritmičen zvok.",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "POV",
+          "naslov": "Kdo v vašem paru kupi *vsa darila*?",
+          "podnaslov": "Bodi iskren",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Kaj to vključuje",
+          "tocke": [
+            "seznam za vse sorodnike",
+            "nakup in zavijanje",
+            "spomniti partnerja, da se podpiše"
+          ],
+          "trajanje": 3.4
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Kaj pomaga drugo leto?",
+          "odgovor": "Seznam razdelita že novembra.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Darila so *tudi opravilo*",
+          "besedilo": "Označi tistega, ki je zavil vse.",
+          "cta": "ritem.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "opis": "Kdo v vašem paru kupi vsa darila? 👀\n\nBodi iskren.\n\nKaj to vključuje:\n• seznam za vse sorodnike\n• nakup in zavijanje\n• spomniti partnerja, da se podpiše\n\nKaj pomaga drugo leto? Seznam razdelita že novembra.\n\n🔖 Shrani si za pozneje. Označi tistega, ki je zavil vse.\n\nritem.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#par",
+        "#darila",
+        "#prazniki",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Kdo v vašem paru kupi vsa darila?. Bodi iskren.",
+      "mapa": "objava-vecer"
+    },
+    {
+      "id": "bfd08-optisejv",
+      "datum": "2026-12-24",
+      "ura": "20:30",
+      "aplikacija": "optisejv",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "carousel",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Shrani si",
+          "naslov": "Božični večer *brez dela*",
+          "podnaslov": "Pet pravil za samostojne"
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Telefon na tiho",
+          "besedilo": "Stranke bodo preživele.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Samodejni odgovor",
+          "besedilo": "Z datumom vrnitve.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Brez »samo hitro«",
+          "besedilo": "Tudi za tvoje.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "4",
+          "naslov": "Računalnik v omari",
+          "besedilo": "Dobesedno.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "5",
+          "naslov": "Jutri isto",
+          "besedilo": "Dan samostojnosti je praznik.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani in *ugasni*",
+          "besedilo": "Pošlji nekomu, ki dela tudi danes.",
+          "cta": "portal.optisejv.si"
+        }
+      ],
+      "opis": "Božični večer brez dela 👀\n\nPet pravil za samostojne.\n\n1. Telefon na tiho: Stranke bodo preživele.\n\n2. Samodejni odgovor: Z datumom vrnitve.\n\n3. Brez »samo hitro«: Tudi za tvoje.\n\n4. Računalnik v omari: Dobesedno.\n\n5. Jutri isto: Dan samostojnosti je praznik.\n\n🔖 Shrani si, da ne iščeš znova. Pošlji nekomu, ki dela tudi danes.\n\nportal.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#božič",
+        "#samostojni",
+        "#počitek",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Božični večer brez dela. Pet pravil za samostojne.",
+      "mapa": "objava-vecer"
+    },
+    {
       "id": "13-vesel-bozic",
       "datum": "2026-12-25",
       "ura": "10:00",
@@ -746,6 +1227,61 @@
       ],
       "alt": "Zasnežena slovenska vas s cerkvijo in voščilo OptiSejv: Vesel božič.",
       "serija": "Praznik"
+    },
+    {
+      "id": "bfd09-optisejv",
+      "datum": "2026-12-26",
+      "ura": "20:30",
+      "aplikacija": "optisejv",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "zvok": "Hiter, ritmičen zvok.",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Dan samostojnosti",
+          "naslov": "Samostojnost je *tudi v delu*",
+          "podnaslov": "Slovenske aplikacije za slovenski posel",
+          "trajanje": 2.2
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Kar si zaslužiš",
+          "tocke": [
+            "svoje račune",
+            "svoje stranke",
+            "svoj čas"
+          ],
+          "trajanje": 3.4
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Kaj je cilj?",
+          "odgovor": "Manj papirjev, več prostega časa.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Vse najboljše, *Slovenija*",
+          "besedilo": "Deli z nekom, ki ima svoj posel.",
+          "cta": "portal.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "opis": "Samostojnost je tudi v delu 👀\n\nSlovenske aplikacije za slovenski posel.\n\nKar si zaslužiš:\n• svoje račune\n• svoje stranke\n• svoj čas\n\nKaj je cilj? Manj papirjev, več prostega časa.\n\n🔖 Shrani si za pozneje. Deli z nekom, ki ima svoj posel.\n\nportal.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#dansamostojnosti",
+        "#slovenija",
+        "#podjetništvo",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Samostojnost je tudi v delu. Slovenske aplikacije za slovenski posel.",
+      "mapa": "objava-vecer"
     },
     {
       "id": "07-studio-rezervacije-telefon",
@@ -799,6 +1335,64 @@
       ],
       "alt": "Posnetka zaslona aplikacije Studio na telefonu: rezervacije stranke in prisotnost.",
       "serija": "Orodje tedna"
+    },
+    {
+      "id": "bfd10-studio",
+      "datum": "2026-12-27",
+      "ura": "20:30",
+      "aplikacija": "studio",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "zvok": "Hiter, ritmičen zvok.",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Mit ali resnica",
+          "naslov": "»Januarske stranke *odnehajo*«",
+          "podnaslov": "Ne vse",
+          "trajanje": 2.2,
+          "foto": "studio-dvorana-2"
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Res odnehajo?",
+          "odgovor": "Mnoge, če nimajo stalnega termina.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Kaj jih zadrži?",
+          "odgovor": "Stalen dan, stalna ura, stalna skupina.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "In po treh tednih?",
+          "odgovor": "Opomnik, da jih pogrešaš.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Navada *zadrži stranko*",
+          "besedilo": "Pošlji lastnici studia.",
+          "cta": "studio.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "opis": "»Januarske stranke odnehajo« 👀\n\nNe vse.\n\nRes odnehajo? Mnoge, če nimajo stalnega termina.\n\nKaj jih zadrži? Stalen dan, stalna ura, stalna skupina.\n\nIn po treh tednih? Opomnik, da jih pogrešaš.\n\n🔖 Shrani si za pozneje. Pošlji lastnici studia.\n\nstudio.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#studio",
+        "#januar",
+        "#stranke",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "»Januarske stranke odnehajo«. Ne vse.",
+      "mapa": "objava-vecer"
     },
     {
       "id": "14-zidar-situacija",
@@ -875,6 +1469,76 @@
       "serija": "Nasvet"
     },
     {
+      "id": "bfd11-zidar",
+      "datum": "2026-12-28",
+      "ura": "20:30",
+      "aplikacija": "zidar",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "carousel",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Shrani si",
+          "naslov": "Zima na gradbišču: *kaj zdaj*",
+          "podnaslov": "Ko je prepozno za beton",
+          "foto": "opeka"
+        },
+        {
+          "tip": "korak",
+          "stevilka": "1",
+          "naslov": "Ponudbe za pomlad",
+          "besedilo": "Stranke se odločajo zdaj.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "2",
+          "naslov": "Pregled orodja",
+          "besedilo": "Servis, preden ga rabiš.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "3",
+          "naslov": "Neplačani računi",
+          "besedilo": "Opomin pred novim letom.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "4",
+          "naslov": "Dnevniki",
+          "besedilo": "Uredi zapiske leta.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "korak",
+          "stevilka": "5",
+          "naslov": "Notranja dela",
+          "besedilo": "Ko je zunaj mraz.",
+          "trajanje": 2.5
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani za *zimske dni*",
+          "besedilo": "Pošlji obrtniku.",
+          "cta": "zidar.optisejv.si"
+        }
+      ],
+      "opis": "Zima na gradbišču: kaj zdaj 👀\n\nKo je prepozno za beton.\n\n1. Ponudbe za pomlad: Stranke se odločajo zdaj.\n\n2. Pregled orodja: Servis, preden ga rabiš.\n\n3. Neplačani računi: Opomin pred novim letom.\n\n4. Dnevniki: Uredi zapiske leta.\n\n5. Notranja dela: Ko je zunaj mraz.\n\n🔖 Shrani si, da ne iščeš znova. Pošlji obrtniku.\n\nzidar.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#gradbeništvo",
+        "#zima",
+        "#obrtnik",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Zima na gradbišču: kaj zdaj. Ko je prepozno za beton.",
+      "mapa": "objava-vecer"
+    },
+    {
       "id": "10-freelancer-predstavitev",
       "datum": "2026-12-29",
       "ura": "18:00",
@@ -930,6 +1594,62 @@
       ],
       "alt": "Reel s posnetki zaslona aplikacije Freelancer: pregled in seznam za ukrepanje.",
       "serija": "Orodje tedna"
+    },
+    {
+      "id": "bfd12-freelancer",
+      "datum": "2026-12-29",
+      "ura": "20:30",
+      "aplikacija": "freelancer",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "reel",
+      "kratek": true,
+      "govor": true,
+      "zvok": "Hiter, ritmičen zvok.",
+      "prizori": [
+        {
+          "tip": "hook",
+          "nadnaslov": "Nepopularno mnenje",
+          "naslov": "Novoletna zaobljuba *naj bo cena*",
+          "podnaslov": "Ne fitnes",
+          "trajanje": 2.2,
+          "foto": "miza-laptop"
+        },
+        {
+          "tip": "seznam",
+          "naslov": "Kaj si obljubiš",
+          "tocke": [
+            "višjo urno postavko od januarja",
+            "avans pri vsakem novem projektu",
+            "nobenega »hitrega vprašanja« zastonj"
+          ],
+          "trajanje": 3.4
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "Kdaj povedati strankam?",
+          "odgovor": "Zdaj, z datumom veljavnosti.",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Nova cena, *novo leto*",
+          "besedilo": "Pošlji freelancerju, ki se ne upa.",
+          "cta": "freelancer.optisejv.si",
+          "trajanje": 2.6
+        }
+      ],
+      "opis": "Novoletna zaobljuba naj bo cena 👀\n\nNe fitnes.\n\nKaj si obljubiš:\n• višjo urno postavko od januarja\n• avans pri vsakem novem projektu\n• nobenega »hitrega vprašanja« zastonj\n\nKdaj povedati strankam? Zdaj, z datumom veljavnosti.\n\n🔖 Shrani si za pozneje. Pošlji freelancerju, ki se ne upa.\n\nfreelancer.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#freelancer",
+        "#cena",
+        "#novoleto",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Novoletna zaobljuba naj bo cena. Ne fitnes.",
+      "mapa": "objava-vecer"
     },
     {
       "id": "15-ritem-varcevalni-cilj",
@@ -988,6 +1708,64 @@
       ],
       "alt": "Carousel z izračunom varčevalnega cilja za par: 2.400 evrov v devetih mesecih.",
       "serija": "Orodje tedna"
+    },
+    {
+      "id": "bfd13-ritem",
+      "datum": "2026-12-30",
+      "ura": "20:30",
+      "aplikacija": "ritem",
+      "steber": "Brez filtra",
+      "serija": "Brez filtra",
+      "vrsta": "carousel",
+      "strani": [
+        {
+          "tip": "naslov",
+          "nadnaslov": "Test",
+          "naslov": "Kdo v vašem paru *…*",
+          "podnaslov": "Novoletna izdaja"
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "… ve, kje so okraski?",
+          "odgovor": "Ti ali partner?",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "… organizira silvestrovanje?",
+          "odgovor": "Ti ali partner?",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "… pospravi 1. januarja?",
+          "odgovor": "Ti ali partner?",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "vprasanje",
+          "vprasanje": "… prvi zaspi ob polnoči?",
+          "odgovor": "Ti ali partner?",
+          "trajanje": 2.8
+        },
+        {
+          "tip": "shrani",
+          "naslov": "Shrani in *igrajta jutri*",
+          "besedilo": "Označi partnerja in preštej.",
+          "cta": "ritem.optisejv.si"
+        }
+      ],
+      "opis": "Kdo v vašem paru … 👀\n\nNovoletna izdaja.\n\n… ve, kje so okraski? Ti ali partner?\n\n… organizira silvestrovanje? Ti ali partner?\n\n… pospravi 1. januarja? Ti ali partner?\n\n… prvi zaspi ob polnoči? Ti ali partner?\n\n🔖 Shrani si, da ne iščeš znova. Označi partnerja in preštej.\n\nritem.optisejv.si",
+      "kljucniki": [
+        "#optisejv",
+        "#par",
+        "#silvestrovo",
+        "#igra",
+        "#brezfiltra",
+        "#shrani"
+      ],
+      "alt": "Kdo v vašem paru …. Novoletna izdaja.",
+      "mapa": "objava-vecer"
     },
     {
       "id": "16-srecno-2027",

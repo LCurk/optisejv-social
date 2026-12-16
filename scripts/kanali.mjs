@@ -63,18 +63,19 @@ function prevediOpis(opis, nadomestek) {
 function ure(objave, tiktok) {
   // Ista pravila kot izdelaj.mjs: TikTok zvečer, več objav na dan razporedi čez dan.
   const naDan = {};
-  for (const o of objave) (naDan[o.datum] ??= []).push(o);
+  for (const o of objave) if (!o.mapa) (naDan[o.datum] ??= []).push(o);
   return (o) => {
     if (!tiktok) return o.ura;
     if (o.tiktok_ura) return o.tiktok_ura;
+    if (o.mapa) return "21:00";
     const v = naDan[o.datum];
     return v.length > 1 ? ["12:00", "16:00", "20:00", "21:00"][v.indexOf(o)] : "19:00";
   };
 }
 function imeObjaveZa(objave) {
   const naDan = {};
-  for (const o of objave) (naDan[o.datum] ??= []).push(o);
-  return (o) => (naDan[o.datum].length > 1 ? `objava-${naDan[o.datum].indexOf(o) + 1}` : "objava");
+  for (const o of objave) if (!o.mapa) (naDan[o.datum] ??= []).push(o);
+  return (o) => o.mapa ?? (naDan[o.datum].length > 1 ? `objava-${naDan[o.datum].indexOf(o) + 1}` : "objava");
 }
 // Javne povezave do datotek v tem repozitoriju (javen na GitHubu), za uvoz v Metricool in Buffer.
 // jsDelivr (CDN za GitHub) vrne pravilno vrsto vsebine (video/mp4, application/pdf), raw.githubusercontent.com pa ne. Meja: 20 MB na datoteko.
@@ -276,11 +277,11 @@ for (const mesec of meseci) {
     )
     .sort((a, b) => a.datum.localeCompare(b.datum));
   const liNaDan = {};
-  for (const o of li) (liNaDan[o.datum] ??= []).push(o);
+  for (const o of li) if (!o.mapa) (liNaDan[o.datum] ??= []).push(o);
   const liIme = (o) =>
-    liNaDan[o.datum].length > 1 ? `objava-${liNaDan[o.datum].indexOf(o) + 1}` : "objava";
+    o.mapa ?? (liNaDan[o.datum].length > 1 ? `objava-${liNaDan[o.datum].indexOf(o) + 1}` : "objava");
   const liUra = (o) =>
-    liNaDan[o.datum].length > 1
+    o.mapa ? "16:00" : liNaDan[o.datum].length > 1
       ? ["08:00", "12:00", "16:00"][liNaDan[o.datum].indexOf(o)]
       : "08:00";
   let liPlan = `# LinkedIn · stran podjetja OptiSejv · ${podatki.mesec}\n\nUstvarjeno z \`node scripts/kanali.mjs ${mesec}\` iz istih objav kot Instagram. Ne urejaj ročno.\n\n`;

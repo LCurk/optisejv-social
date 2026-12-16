@@ -53,10 +53,10 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   for (const mesec of fs.readdirSync(path.join(koren, "instagram")).filter((m) => /^\d{4}-\d{2}$/.test(m))) {
     const { objave } = JSON.parse(fs.readFileSync(path.join(koren, "instagram", mesec, "objave.json"), "utf8"));
     const naDan = {};
-    for (const o of objave) (naDan[o.datum] ??= []).push(o);
+    for (const o of objave) if (!o.mapa) (naDan[o.datum] ??= []).push(o);
     for (const o of objave) {
       if (o.vrsta !== "reel" || o.video) continue;
-      const ime = naDan[o.datum].length > 1 ? `objava-${naDan[o.datum].indexOf(o) + 1}` : "objava";
+      const ime = o.mapa ?? (naDan[o.datum].length > 1 ? `objava-${naDan[o.datum].indexOf(o) + 1}` : "objava");
       for (const kanal of ["instagram", "tiktok"]) {
         const dni = path.join(koren, kanal, mesec, "po-dnevih");
         if (!fs.existsSync(dni)) continue;

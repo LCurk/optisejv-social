@@ -26,3 +26,35 @@ Podrobna pravila določata uredba o informiranju o živilih in direktiva o medu.
 
 #optisejv #čebelarstvo #med
 ```
+
+---
+
+# YouTube Shorts · sobota 19. 12. ob 17:30
+
+1. YouTube Studio → **Ustvari** → **Naloži videoposnetke** → `tiktok/2026-12/po-dnevih/2026-12-19-sobota/objava-vecer/reel.mp4`. Pokončen video do 60 s YouTube sam objavi kot Short.
+2. **Naslov:** Med ni poceni darilo #shorts
+3. **Opis:** spodaj. Povezava v opisu Shorta ni klikljiva, zato v **Povezani videoposnetek** izberi daljši video ali podcast, ko ga imaš.
+4. **Občinstvo:** »Ne, ni za otroke«.
+5. Video že ima glasbo v ozadju (brez avtorskih pravic). Lahko jo zamenjaš z zvokom iz knjižnice YouTube.
+6. Objavi ob 17:30.
+
+**Opis:**
+
+```text
+Med ni poceni darilo 👀
+
+In ga ne prodajaj kot takega.
+
+Kaj kupec v resnici kupi:
+• darilo, ki ga ne vrže stran
+• nekaj domačega iz okolice
+• zgodbo o čebelarju
+
+Kaj dodaš? Lepo etiketo in kartico s kraji panjev.
+
+🔖 Shrani si za pozneje. Pošlji čebelarju pred sejmom.
+
+satje.optisejv.si
+
+#optisejv #med #darilo
+```

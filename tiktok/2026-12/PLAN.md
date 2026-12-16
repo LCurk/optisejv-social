@@ -220,6 +220,44 @@ Narejeno za pilates, joga in barre studie. Demo z izmišljenimi podatki odpreš 
 
 ---
 
+## <a id="bfd01-studio"></a>četrtek 17. 12. ob 21:00 · Reel · STUDIO
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2026-12-17-četrtek/objava-vecer/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 11 s):
+
+1. 2.2 s · 📷 Svetla dvorana za vadbo z okni · Stranka: *»Od januarja pa res začnem«* · Petič
+2. 3.4 s · Kaj narediš že zdaj
+3. 2.8 s · Zakaj zdaj? · Ker se 2. januarja odloči 50 drugih.
+4. 2.6 s · Januar se proda *decembra* · Pošlji lastnici studia. · studio.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, ritmičen zvok.
+
+**Opis** (v `opis.txt`):
+
+```text
+Stranka: »Od januarja pa res začnem« 👀
+
+Petič.
+
+Kaj narediš že zdaj:
+• ponudiš januarski paket v predprodaji
+• termin rezerviraš z datumom
+• prvi obisk potrdiš po sporočilu
+
+Zakaj zdaj? Ker se 2. januarja odloči 50 drugih.
+
+🔖 Shrani si za pozneje. Pošlji lastnici studia.
+
+studio.optisejv.si
+
+#optisejv #studio #januar #pilates #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Stranka: »Od januarja pa res začnem«. Petič.
+
+---
+
 ## <a id="08-freelancer-urna-postavka"></a>petek 18. 12. ob 19:00 · Reel · FREELANCER
 
 Steber: Nasvet · serija »Nasvet« · `po-dnevih/2026-12-18-petek/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
@@ -257,6 +295,48 @@ Kalkulator urne postavke je brezplačen, povezava v profilu.
 
 ---
 
+## <a id="bfd02-freelancer"></a>petek 18. 12. ob 21:00 · Carousel · FREELANCER
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2026-12-18-petek/objava-vecer/`: `01.jpg` … `07.jpg`
+
+**Strani:**
+
+1. 📷 Pisalna miza z računalnikom in skodelico · Shrani si · Rdeče zastavice *decembrskih* strank · Pred prazniki
+2. »Do 24. mora biti gotovo« · 1 · Brief dobiš 20.
+3. »Račun pošlji januarja« · 2 · In plača marca.
+4. »Samo še ena novoletna kartica« · 3 · Brez cene.
+5. »Saj ste tudi med prazniki dosegljivi?« · 4 · Nisi.
+6. »Proračun je porabljen« · 5 · Delo pa bi vseeno.
+7. Shrani *pred zadnjim tednom* · Označi freelancerja, ki dela 23. decembra. · freelancer.optisejv.si
+
+**Opis** (v `opis.txt`):
+
+```text
+Rdeče zastavice decembrskih strank 👀
+
+Pred prazniki.
+
+1. »Do 24. mora biti gotovo«: Brief dobiš 20.
+
+2. »Račun pošlji januarja«: In plača marca.
+
+3. »Samo še ena novoletna kartica«: Brez cene.
+
+4. »Saj ste tudi med prazniki dosegljivi?«: Nisi.
+
+5. »Proračun je porabljen«: Delo pa bi vseeno.
+
+🔖 Shrani si, da ne iščeš znova. Označi freelancerja, ki dela 23. decembra.
+
+freelancer.optisejv.si
+
+#optisejv #freelancer #december #stranke #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Rdeče zastavice decembrskih strank. Pred prazniki.
+
+---
+
 ## <a id="11-satje-nalepka-medu"></a>sobota 19. 12. ob 19:00 · Carousel · SATJE
 
 Steber: Nasvet · serija »Nasvet« · `po-dnevih/2026-12-19-sobota/objava/`: `01.jpg` … `05.jpg`
@@ -290,6 +370,44 @@ Podrobna pravila določata uredba o informiranju o živilih in direktiva o medu.
 ```
 
 **Nadomestno besedilo (alt):** Carousel: šest obveznih podatkov na nalepki medu in posnetek zaslona aplikacije Satje.
+
+---
+
+## <a id="bfd03-satje"></a>sobota 19. 12. ob 21:00 · Reel · SATJE
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2026-12-19-sobota/objava-vecer/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 11 s):
+
+1. 2.2 s · 📷 Kozarec medu s satjem · Med *ni* poceni darilo · In ga ne prodajaj kot takega
+2. 3.4 s · Kaj kupec v resnici kupi
+3. 2.8 s · Kaj dodaš? · Lepo etiketo in kartico s kraji panjev.
+4. 2.6 s · Darilo z *zgodbo* · Pošlji čebelarju pred sejmom. · satje.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, ritmičen zvok.
+
+**Opis** (v `opis.txt`):
+
+```text
+Med ni poceni darilo 👀
+
+In ga ne prodajaj kot takega.
+
+Kaj kupec v resnici kupi:
+• darilo, ki ga ne vrže stran
+• nekaj domačega iz okolice
+• zgodbo o čebelarju
+
+Kaj dodaš? Lepo etiketo in kartico s kraji panjev.
+
+🔖 Shrani si za pozneje. Pošlji čebelarju pred sejmom.
+
+satje.optisejv.si
+
+#optisejv #med #darilo #čebelarstvo #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Med ni poceni darilo. In ga ne prodajaj kot takega.
 
 ---
 
@@ -330,6 +448,46 @@ Ne začni pri cenah konkurence, ampak pri svojih stroških:
 
 ---
 
+## <a id="bfd04-studio"></a>nedelja 20. 12. ob 21:00 · Carousel · STUDIO
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2026-12-20-nedelja/objava-vecer/`: `01.jpg` … `05.jpg`
+
+**Strani:**
+
+1. 📷 Svetla dvorana za vadbo z okni · Šablona · Sporočilo o *prazničnem* urniku · Kopiraj in pošlji strankam
+2. Uvod · »Med prazniki vadimo po prilagojenem urniku.«
+3. Urnik · »Vadbe od … do … odpadejo.« · »Zadnja vadba v letu: …«
+4. Paketi · »Veljavnost kart podaljšamo za praznične dni.«
+5. Shrani in *pošlji danes* · Pošlji lastniku studia. · studio.optisejv.si
+
+**Opis** (v `opis.txt`):
+
+```text
+Sporočilo o prazničnem urniku 👀
+
+Kopiraj in pošlji strankam.
+
+Uvod:
+• »Med prazniki vadimo po prilagojenem urniku.«
+
+Urnik:
+• »Vadbe od … do … odpadejo.«
+• »Zadnja vadba v letu: …«
+
+Paketi:
+• »Veljavnost kart podaljšamo za praznične dni.«
+
+🔖 Shrani si, da ne iščeš znova. Pošlji lastniku studia.
+
+studio.optisejv.si
+
+#optisejv #studio #prazniki #urnik #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Sporočilo o prazničnem urniku. Kopiraj in pošlji strankam.
+
+---
+
 ## <a id="09-freelancer-prag-ddv"></a>ponedeljek 21. 12. ob 19:00 · Carousel · FREELANCER
 
 Steber: Nasvet · serija »Nasvet« · `po-dnevih/2026-12-21-ponedeljek/objava/`: `01.jpg` … `06.jpg`
@@ -361,6 +519,44 @@ Brezplačni kalkulator praga za DDV je v profilu.
 ```
 
 **Nadomestno besedilo (alt):** Carousel o pragovih za DDV za samostojne podjetnike: 60.000 in 66.000 evrov.
+
+---
+
+## <a id="bfd05-freelancer"></a>ponedeljek 21. 12. ob 21:00 · Reel · FREELANCER
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2026-12-21-ponedeljek/objava-vecer/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 11 s):
+
+1. 2.2 s · 📷 Pisalna miza z računalnikom in skodelico · Decembra izstaviš račun, *januarja si brez denarja* · Klasika
+2. 3.4 s · Kaj narediš do 31.
+3. 2.8 s · Zakaj? · Januarja stranke plačujejo počasi.
+4. 2.6 s · Zapri leto *z računi* · Pošlji freelancerju, ki odlaša z računi. · freelancer.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, ritmičen zvok.
+
+**Opis** (v `opis.txt`):
+
+```text
+Decembra izstaviš račun, januarja si brez denarja 👀
+
+Klasika.
+
+Kaj narediš do 31.:
+• izstaviš vse račune za december
+• opomniš vse, ki zamujajo
+• preveriš, koliko imaš na računu za januar
+
+Zakaj? Januarja stranke plačujejo počasi.
+
+🔖 Shrani si za pozneje. Pošlji freelancerju, ki odlaša z računi.
+
+freelancer.optisejv.si
+
+#optisejv #freelancer #račun #december #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Decembra izstaviš račun, januarja si brez denarja. Klasika.
 
 ---
 
@@ -408,6 +604,45 @@ Cel članek: povezava v profilu.
 
 ---
 
+## <a id="bfd06-studio"></a>torek 22. 12. ob 21:00 · Carousel · STUDIO
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2026-12-22-torek/objava-vecer/`: `01.jpg` … `06.jpg`
+
+**Strani:**
+
+1. 📷 Svetla dvorana za vadbo z okni · Test · Je tvoj studio pripravljen *na januar*? · Štiri vprašanja
+2. 
+3. 
+4. 
+5. 
+6. Shrani in *preveri* · Pošlji inštruktorici. · studio.optisejv.si
+
+**Opis** (v `opis.txt`):
+
+```text
+Je tvoj studio pripravljen na januar? 👀
+
+Štiri vprašanja.
+
+Imaš januarski urnik objavljen? Ljudje se odločajo zdaj.
+
+Ima nova stranka jasen prvi korak? Brez klica in čakanja.
+
+Imaš čakalno vrsto? Januarja bo polno.
+
+Veš, kdo ni prišel od oktobra? Njim pošlji vabilo.
+
+🔖 Shrani si, da ne iščeš znova. Pošlji inštruktorici.
+
+studio.optisejv.si
+
+#optisejv #studio #januar #joga #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Je tvoj studio pripravljen na januar?. Štiri vprašanja.
+
+---
+
 ## <a id="12-ritem-prazniki"></a>sreda 23. 12. ob 19:00 · Carousel · RITEM
 
 Steber: Nasvet · serija »Nasvet« · `po-dnevih/2026-12-23-sreda/objava/`: `01.jpg` … `07.jpg`
@@ -444,6 +679,86 @@ Označi nekoga, s komer morata to urediti še letos 😉
 
 ---
 
+## <a id="bfd07-ritem"></a>sreda 23. 12. ob 21:00 · Reel · RITEM
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2026-12-23-sreda/objava-vecer/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 11 s):
+
+1. 2.2 s · Kdo v vašem paru kupi *vsa darila*? · Bodi iskren
+2. 3.4 s · Kaj to vključuje
+3. 2.8 s · Kaj pomaga drugo leto? · Seznam razdelita že novembra.
+4. 2.6 s · Darila so *tudi opravilo* · Označi tistega, ki je zavil vse. · ritem.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, ritmičen zvok.
+
+**Opis** (v `opis.txt`):
+
+```text
+Kdo v vašem paru kupi vsa darila? 👀
+
+Bodi iskren.
+
+Kaj to vključuje:
+• seznam za vse sorodnike
+• nakup in zavijanje
+• spomniti partnerja, da se podpiše
+
+Kaj pomaga drugo leto? Seznam razdelita že novembra.
+
+🔖 Shrani si za pozneje. Označi tistega, ki je zavil vse.
+
+ritem.optisejv.si
+
+#optisejv #par #darila #prazniki #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Kdo v vašem paru kupi vsa darila?. Bodi iskren.
+
+---
+
+## <a id="bfd08-optisejv"></a>četrtek 24. 12. ob 21:00 · Carousel · OPTISEJV
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2026-12-24-četrtek/objava-vecer/`: `01.jpg` … `07.jpg`
+
+**Strani:**
+
+1. Shrani si · Božični večer *brez dela* · Pet pravil za samostojne
+2. Telefon na tiho · 1 · Stranke bodo preživele.
+3. Samodejni odgovor · 2 · Z datumom vrnitve.
+4. Brez »samo hitro« · 3 · Tudi za tvoje.
+5. Računalnik v omari · 4 · Dobesedno.
+6. Jutri isto · 5 · Dan samostojnosti je praznik.
+7. Shrani in *ugasni* · Pošlji nekomu, ki dela tudi danes. · portal.optisejv.si
+
+**Opis** (v `opis.txt`):
+
+```text
+Božični večer brez dela 👀
+
+Pet pravil za samostojne.
+
+1. Telefon na tiho: Stranke bodo preživele.
+
+2. Samodejni odgovor: Z datumom vrnitve.
+
+3. Brez »samo hitro«: Tudi za tvoje.
+
+4. Računalnik v omari: Dobesedno.
+
+5. Jutri isto: Dan samostojnosti je praznik.
+
+🔖 Shrani si, da ne iščeš znova. Pošlji nekomu, ki dela tudi danes.
+
+portal.optisejv.si
+
+#optisejv #božič #samostojni #počitek #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Božični večer brez dela. Pet pravil za samostojne.
+
+---
+
 ## <a id="13-vesel-bozic"></a>petek 25. 12. ob 19:00 · Slika · OPTISEJV
 
 Steber: Zgodbe · serija »Praznik« · `po-dnevih/2026-12-25-petek/objava/`: `01.jpg`
@@ -465,6 +780,44 @@ Hvala, da ste z nami že od prvih dni.
 ```
 
 **Nadomestno besedilo (alt):** Zasnežena slovenska vas s cerkvijo in voščilo OptiSejv: Vesel božič.
+
+---
+
+## <a id="bfd09-optisejv"></a>sobota 26. 12. ob 21:00 · Reel · OPTISEJV
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2026-12-26-sobota/objava-vecer/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 11 s):
+
+1. 2.2 s · Samostojnost je *tudi v delu* · Slovenske aplikacije za slovenski posel
+2. 3.4 s · Kar si zaslužiš
+3. 2.8 s · Kaj je cilj? · Manj papirjev, več prostega časa.
+4. 2.6 s · Vse najboljše, *Slovenija* · Deli z nekom, ki ima svoj posel. · portal.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, ritmičen zvok.
+
+**Opis** (v `opis.txt`):
+
+```text
+Samostojnost je tudi v delu 👀
+
+Slovenske aplikacije za slovenski posel.
+
+Kar si zaslužiš:
+• svoje račune
+• svoje stranke
+• svoj čas
+
+Kaj je cilj? Manj papirjev, več prostega časa.
+
+🔖 Shrani si za pozneje. Deli z nekom, ki ima svoj posel.
+
+portal.optisejv.si
+
+#optisejv #dansamostojnosti #slovenija #podjetništvo #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Samostojnost je tudi v delu. Slovenske aplikacije za slovenski posel.
 
 ---
 
@@ -493,6 +846,44 @@ Demo z izmišljenimi podatki je v profilu.
 ```
 
 **Nadomestno besedilo (alt):** Posnetka zaslona aplikacije Studio na telefonu: rezervacije stranke in prisotnost.
+
+---
+
+## <a id="bfd10-studio"></a>nedelja 27. 12. ob 21:00 · Reel · STUDIO
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2026-12-27-nedelja/objava-vecer/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 13 s):
+
+1. 2.2 s · 📷 Svetla dvorana za vadbo z okni · »Januarske stranke *odnehajo*« · Ne vse
+2. 2.8 s · Res odnehajo? · Mnoge, če nimajo stalnega termina.
+3. 2.8 s · Kaj jih zadrži? · Stalen dan, stalna ura, stalna skupina.
+4. 2.8 s · In po treh tednih? · Opomnik, da jih pogrešaš.
+5. 2.6 s · Navada *zadrži stranko* · Pošlji lastnici studia. · studio.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, ritmičen zvok.
+
+**Opis** (v `opis.txt`):
+
+```text
+»Januarske stranke odnehajo« 👀
+
+Ne vse.
+
+Res odnehajo? Mnoge, če nimajo stalnega termina.
+
+Kaj jih zadrži? Stalen dan, stalna ura, stalna skupina.
+
+In po treh tednih? Opomnik, da jih pogrešaš.
+
+🔖 Shrani si za pozneje. Pošlji lastnici studia.
+
+studio.optisejv.si
+
+#optisejv #studio #januar #stranke #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** »Januarske stranke odnehajo«. Ne vse.
 
 ---
 
@@ -535,6 +926,48 @@ Brezplačni kalkulator situacije je v profilu. Zidar pa situacijo sestavi iz knj
 
 ---
 
+## <a id="bfd11-zidar"></a>ponedeljek 28. 12. ob 21:00 · Carousel · ZIDAR
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2026-12-28-ponedeljek/objava-vecer/`: `01.jpg` … `07.jpg`
+
+**Strani:**
+
+1. 📷 Opečni zid · Shrani si · Zima na gradbišču: *kaj zdaj* · Ko je prepozno za beton
+2. Ponudbe za pomlad · 1 · Stranke se odločajo zdaj.
+3. Pregled orodja · 2 · Servis, preden ga rabiš.
+4. Neplačani računi · 3 · Opomin pred novim letom.
+5. Dnevniki · 4 · Uredi zapiske leta.
+6. Notranja dela · 5 · Ko je zunaj mraz.
+7. Shrani za *zimske dni* · Pošlji obrtniku. · zidar.optisejv.si
+
+**Opis** (v `opis.txt`):
+
+```text
+Zima na gradbišču: kaj zdaj 👀
+
+Ko je prepozno za beton.
+
+1. Ponudbe za pomlad: Stranke se odločajo zdaj.
+
+2. Pregled orodja: Servis, preden ga rabiš.
+
+3. Neplačani računi: Opomin pred novim letom.
+
+4. Dnevniki: Uredi zapiske leta.
+
+5. Notranja dela: Ko je zunaj mraz.
+
+🔖 Shrani si, da ne iščeš znova. Pošlji obrtniku.
+
+zidar.optisejv.si
+
+#optisejv #gradbeništvo #zima #obrtnik #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Zima na gradbišču: kaj zdaj. Ko je prepozno za beton.
+
+---
+
 ## <a id="10-freelancer-predstavitev"></a>torek 29. 12. ob 19:00 · Reel · FREELANCER
 
 Steber: Predstavitev aplikacije · serija »Orodje tedna« · `po-dnevih/2026-12-29-torek/objava/`: `reel.mp4`, naslovnica `naslovnica.jpg`
@@ -562,6 +995,44 @@ Za samostojne podjetnike in freelancerje, ki delajo po urah ali projektih. Demo 
 ```
 
 **Nadomestno besedilo (alt):** Reel s posnetki zaslona aplikacije Freelancer: pregled in seznam za ukrepanje.
+
+---
+
+## <a id="bfd12-freelancer"></a>torek 29. 12. ob 21:00 · Reel · FREELANCER
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2026-12-29-torek/objava-vecer/`: `reel.mp4`, naslovnica `naslovnica.jpg`
+
+**Prizori** (skupaj 11 s):
+
+1. 2.2 s · 📷 Pisalna miza z računalnikom in skodelico · Novoletna zaobljuba *naj bo cena* · Ne fitnes
+2. 3.4 s · Kaj si obljubiš
+3. 2.8 s · Kdaj povedati strankam? · Zdaj, z datumom veljavnosti.
+4. 2.6 s · Nova cena, *novo leto* · Pošlji freelancerju, ki se ne upa. · freelancer.optisejv.si
+
+**Zvok:** naša glasba v ozadju (`glasba/odlocna.m4a`). Pri ročni objavi jo lahko zamenjaš: Hiter, ritmičen zvok.
+
+**Opis** (v `opis.txt`):
+
+```text
+Novoletna zaobljuba naj bo cena 👀
+
+Ne fitnes.
+
+Kaj si obljubiš:
+• višjo urno postavko od januarja
+• avans pri vsakem novem projektu
+• nobenega »hitrega vprašanja« zastonj
+
+Kdaj povedati strankam? Zdaj, z datumom veljavnosti.
+
+🔖 Shrani si za pozneje. Pošlji freelancerju, ki se ne upa.
+
+freelancer.optisejv.si
+
+#optisejv #freelancer #cena #novoleto #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Novoletna zaobljuba naj bo cena. Ne fitnes.
 
 ---
 
@@ -594,6 +1065,45 @@ Svoj cilj vpišita v brezplačni kalkulator varčevalnega cilja (povezava v prof
 ```
 
 **Nadomestno besedilo (alt):** Carousel z izračunom varčevalnega cilja za par: 2.400 evrov v devetih mesecih.
+
+---
+
+## <a id="bfd13-ritem"></a>sreda 30. 12. ob 21:00 · Carousel · RITEM
+
+Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2026-12-30-sreda/objava-vecer/`: `01.jpg` … `06.jpg`
+
+**Strani:**
+
+1. Test · Kdo v vašem paru *…* · Novoletna izdaja
+2. 
+3. 
+4. 
+5. 
+6. Shrani in *igrajta jutri* · Označi partnerja in preštej. · ritem.optisejv.si
+
+**Opis** (v `opis.txt`):
+
+```text
+Kdo v vašem paru … 👀
+
+Novoletna izdaja.
+
+… ve, kje so okraski? Ti ali partner?
+
+… organizira silvestrovanje? Ti ali partner?
+
+… pospravi 1. januarja? Ti ali partner?
+
+… prvi zaspi ob polnoči? Ti ali partner?
+
+🔖 Shrani si, da ne iščeš znova. Označi partnerja in preštej.
+
+ritem.optisejv.si
+
+#optisejv #par #silvestrovo #igra #brezfiltra #shrani
+```
+
+**Nadomestno besedilo (alt):** Kdo v vašem paru …. Novoletna izdaja.
 
 ---
 
