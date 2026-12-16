@@ -19,3 +19,4 @@ Na LinkedInu so objave za podjetja in samostojne (brez aplikacij za pare), najve
 | torek 22. 6. 08:00 | video SATJE: Je tvoj med prevlažen? | `po-dnevih/2027-06-22-torek/` |
 | petek 25. 6. 08:00 | slika OPTISEJV: Vse najboljše, Slovenija | `po-dnevih/2027-06-25-petek/` |
 | ponedeljek 28. 6. 08:00 | dokument CIMER: Nov cimer? Dogovor prvi dan | `po-dnevih/2027-06-28-ponedeljek/` |
+| sreda 30. 6. 08:00 | video CIMER: Cimer: »Jaz sem pa kupil toaletni papir« | `po-dnevih/2027-06-30-sreda/` |

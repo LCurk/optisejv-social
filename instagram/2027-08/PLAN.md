@@ -54,7 +54,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-08-01-nedelja/o
 
 **Strani:**
 
-1. Shrani si · Poletje brez stresa *za freelancerje* · Pred dopustom
+1. 📷 Pisalna miza z računalnikom in skodelico · Shrani si · Poletje brez stresa *za freelancerje* · Pred dopustom
 2. Napovej odsotnost · 1 · Mesec prej, vsem strankam.
 3. Izstavi račune · 2 · Pred odhodom.
 4. Samodejni odgovor · 3 · Z datumom vrnitve.
@@ -171,7 +171,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-08-04-sreda/obj
 
 **Prizori** (skupaj 11 s):
 
-1. 2.2 s · Točiš med, *kuhinja je lepljiva* · Do stropa
+1. 2.2 s · 📷 Poslikane panjske končnice · Točiš med, *kuhinja je lepljiva* · Do stropa
 2. 3.4 s · Kaj pomaga
 3. 2.8 s · Najboljši nasvet? · Točiš z nekom. Dva sta hitrejša kot eden.
 4. 2.6 s · Lepljivo, a *vredno* · Označi pomočnika pri točenju. · satje.optisejv.si
@@ -247,7 +247,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-08-06-petek/obj
 
 **Strani:**
 
-1. Test · Si že *pravi čebelar*? · Če prepoznaš tri, si
+1. 📷 Panji na kamniti terasi · Test · Si že *pravi čebelar*? · Če prepoznaš tri, si
 2. 
 3. 
 4. 
@@ -312,7 +312,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-08-08-nedelja/o
 
 **Prizori** (skupaj 11 s):
 
-1. 2.2 s · Avgust je *najpomembnejši mesec* · Ne maj
+1. 2.2 s · 📷 Kozarec medu s satjem · Avgust je *najpomembnejši mesec* · Ne maj
 2. 3.4 s · Zakaj avgust
 3. 2.8 s · Kaj zamudiš, če čakaš? · Zimo.
 4. 2.6 s · Zima se začne *avgusta* · Pošlji čebelarju na dopustu. · satje.optisejv.si
@@ -650,7 +650,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-08-18-sreda/obj
 
 **Strani:**
 
-1. Shrani si · Kako napolniti *jutranje termine* · Ki so vedno prazni
+1. 📷 Svetla dvorana za vadbo z okni · Shrani si · Kako napolniti *jutranje termine* · Ki so vedno prazni
 2. Krajša vadba · 1 · 45 minut pred službo.
 3. Nižja cena · 2 · Za termine pred osmo.
 4. Stalna skupina · 3 · Iste obraze motivira.
@@ -728,7 +728,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-08-20-petek/obj
 
 **Prizori** (skupaj 11 s):
 
-1. 2.2 s · Popust *uniči* tvoj paket · Dodaj vrednost
+1. 2.2 s · 📷 Prazna dvorana za vadbo z žogami · Popust *uniči* tvoj paket · Dodaj vrednost
 2. 3.4 s · Namesto popusta
 3. 2.8 s · Zakaj? · Cena ostane, stranka dobi več.
 4. 2.6 s · Dodaj, *ne odštevaj* · Pošlji lastnici studia. · studio.optisejv.si
@@ -792,7 +792,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-08-22-nedelja/o
 
 **Strani:**
 
-1. Test · Ali tvoj studio *raste*? · Štiri vprašanja
+1. 📷 Svetla dvorana za vadbo z okni · Test · Ali tvoj studio *raste*? · Štiri vprašanja
 2. 
 3. 
 4. 
@@ -905,7 +905,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-08-25-sreda/obj
 
 **Strani:**
 
-1. Shrani si · Kaj mora imeti *ponudba* · Da ne bo spora
+1. 📷 Vezanje armature z rokavicami · Shrani si · Kaj mora imeti *ponudba* · Da ne bo spora
 2. Popis del · 1 · Kaj je in kaj ni v ceni.
 3. Material · 2 · Kdo ga kupi in kateri.
 4. Rok · 3 · Z rezervo za vreme.
@@ -988,7 +988,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-08-27-petek/obj
 
 **Prizori** (skupaj 12 s):
 
-1. 2.2 s · »Zmenimo se za *keš*« je past · Za obe strani
+1. 2.2 s · 📷 Betoniranje na gradbišču s črpalkami · »Zmenimo se za *keš*« je past · Za obe strani
 2. 3.4 s · Kaj izgubi investitor
 3. 3.4 s · Kaj izgubiš ti
 4. 2.6 s · Račun ščiti *oba* · Pošlji nekomu, ki gradi hišo. · zidar.optisejv.si
@@ -1054,7 +1054,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-08-29-nedelja/o
 
 **Strani:**
 
-1. Shrani si · Poletje na gradbišču · Pet pravil za vročino
+1. 📷 Armaturne palice na gradbišču · Shrani si · Poletje na gradbišču · Pet pravil za vročino
 2. Začni ob šestih · 1 · Najtežje delo do enajstih.
 3. Beton zalivaj · 2 · Ne pusti ga na soncu.
 4. Senca in voda · 3 · Za vsakega delavca.

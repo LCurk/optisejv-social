@@ -121,7 +121,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-06-02-sreda/obj
 
 **Prizori** (skupaj 11 s):
 
-1. 2.2 s · Petek, 17.00. *»Lahko do ponedeljka?«* · Spet
+1. 2.2 s · 📷 Prenosnik na mizi od zgoraj · Petek, 17.00. *»Lahko do ponedeljka?«* · Spet
 2. 3.4 s · Kaj odgovoriš
 3. 2.8 s · Kaj se zgodi? · Stranka nenadoma ni več tako v naglici.
 4. 2.6 s · Nujnost *ima ceno* · Pošlji nekomu, ki dela vikende. · freelancer.optisejv.si
@@ -193,7 +193,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-06-04-petek/obj
 
 **Strani:**
 
-1. Šablona · Opomin za *zamujeno plačilo* · Tri stopnje
+1. 📷 Roke tipkajo na prenosniku · Šablona · Opomin za *zamujeno plačilo* · Tri stopnje
 2. Dan po roku · »Prijazen opomnik: račun … je zapadel …«
 3. Teden po roku · »Prosim za plačilo do … Sicer obračunam zamudne obresti.«
 4. Mesec po roku · »Zadnji poziv pred izterjavo.«
@@ -261,7 +261,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-06-06-nedelja/o
 
 **Prizori** (skupaj 11 s):
 
-1. 2.2 s · Dopust je *strošek posla* · Vključi ga v ceno
+1. 2.2 s · 📷 Pisalna miza z računalnikom in skodelico · Dopust je *strošek posla* · Vključi ga v ceno
 2. 3.4 s · Kaj mora pokriti urna postavka
 3. 2.8 s · Kaj, če ne? · Dopust plačaš sam sebi z dolgom.
 4. 2.6 s · Načrtuj dopust *v ceni* · Pošlji freelancerju, ki ni bil na dopustu tri leta. · freelancer.optisejv.si
@@ -365,7 +365,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-06-09-sreda/obj
 
 **Strani:**
 
-1. Šablona · Kaj reči kupcu, ki *se pogaja* · Brez zadrege
+1. 📷 Kozarec medu s satjem · Šablona · Kaj reči kupcu, ki *se pogaja* · Brez zadrege
 2. Ko reče »predrago« · »Med je iz panjev v …, točen letos.« · »Lahko vzamete manjši kozarec.«
 3. Ko primerja s trgovino · »Ta med poznate po imenu in kraju.«
 4. Ko kupi · »Prazen kozarec prinesite nazaj.«
@@ -442,7 +442,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-06-11-petek/obj
 
 **Prizori** (skupaj 11 s):
 
-1. 2.2 s · Brez zapiskov *nimaš čebelarstva* · Imaš loterijo
+1. 2.2 s · 📷 Panji ob robu gozda · Brez zapiskov *nimaš čebelarstva* · Imaš loterijo
 2. 3.4 s · Kaj zapisovati
 3. 2.8 s · Zakaj? · Ker drugo leto veš, katero družino razmnožiti.
 4. 2.6 s · Zapisi so *tvoj spomin* · Pošlji nekomu, ki vse »ve na pamet«. · satje.optisejv.si
@@ -514,7 +514,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-06-13-nedelja/o
 
 **Strani:**
 
-1. Shrani si · Poletna paša: *kontrolni seznam* · Pred selitvijo panjev
+1. 📷 Čebela na spomladanskem žafranu · Shrani si · Poletna paša: *kontrolni seznam* · Pred selitvijo panjev
 2. Dovolj prostora · 1 · Dodaj naklad.
 3. Voda · 2 · Pri stojišču.
 4. Prezračevanje · 3 · Med prevozom.
@@ -868,7 +868,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-06-23-sreda/obj
 
 **Prizori** (skupaj 11 s):
 
-1. 2.2 s · Pet minut pred vadbo: *»Ne morem priti«* · Tretjič ta mesec
+1. 2.2 s · 📷 Prazna dvorana za vadbo z žogami · Pet minut pred vadbo: *»Ne morem priti«* · Tretjič ta mesec
 2. 3.4 s · Kaj pomaga
 3. 2.8 s · Bodo stranke jezne? · Redne ne. Te so vesele prostega mesta.
 4. 2.6 s · Pravila *ščitijo vse* · Pošlji lastniku studia. · studio.optisejv.si
@@ -965,7 +965,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-06-26-sobota/ob
 
 **Strani:**
 
-1. Šablona · Sporočilo strankam o *novih pravilih* · Kopiraj in prilagodi
+1. 📷 Svetla dvorana za vadbo z okni · Šablona · Sporočilo strankam o *novih pravilih* · Kopiraj in prilagodi
 2. Uvod · »Da bi več vas prišlo na vadbe, uvajamo …«
 3. Pravilo · »Odpoved je možna do … ur pred vadbo.«
 4. Zakaj · »Prosto mesto dobi nekdo s čakalne vrste.«

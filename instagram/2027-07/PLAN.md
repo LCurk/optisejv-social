@@ -267,7 +267,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-07-07-sreda/obj
 
 **Prizori** (skupaj 13 s):
 
-1. 2.2 s · »Poleti studio *mora biti prazen*« · Ni nujno
+1. 2.2 s · 📷 Prazna dvorana za vadbo z žogami · »Poleti studio *mora biti prazen*« · Ni nujno
 2. 2.8 s · Res manj strank? · Da, a ne nič.
 3. 2.8 s · Kaj deluje? · Poletni paket in vadbe zunaj.
 4. 2.8 s · Kaj še? · Krajši urnik, isti zaslužek na uro.
@@ -337,7 +337,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-07-09-petek/obj
 
 **Strani:**
 
-1. Lestvica · Zakaj stranke *odidejo* · Najpogostejši razlogi
+1. 📷 Svetla dvorana za vadbo z okni · Lestvica · Zakaj stranke *odidejo* · Najpogostejši razlogi
 2. Neugoden urnik · 5 · Ni termina po službi.
 3. Zapleteni paketi · 4 · Ne ve, kaj kupi.
 4. Polne vadbe · 3 · Nikoli ni mesta.
@@ -405,7 +405,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-07-11-nedelja/o
 
 **Prizori** (skupaj 11 s):
 
-1. 2.2 s · Stranka, ki ne pride tri tedne, *je že odšla* · Če je ne pokličeš
+1. 2.2 s · 📷 Prazna dvorana za vadbo z žogami · Stranka, ki ne pride tri tedne, *je že odšla* · Če je ne pokličeš
 2. 3.4 s · Kaj narediš
 3. 2.8 s · Deluje? · Bolje kot nova reklama.
 4. 2.6 s · Pokliči, *preden odide* · Pošlji lastniku studia. · studio.optisejv.si
@@ -514,7 +514,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-07-14-sreda/obj
 
 **Prizori** (skupaj 11 s):
 
-1. 2.2 s · Gradbeni dnevnik ni *birokracija* · To je tvoj alibi
+1. 2.2 s · 📷 Armaturne palice na gradbišču · Gradbeni dnevnik ni *birokracija* · To je tvoj alibi
 2. 3.4 s · Kaj zapišeš vsak dan
 3. 2.8 s · Kdaj ti pride prav? · Ko nekdo trdi, da »se ni nič delalo«.
 4. 2.6 s · Pet minut na dan, *mirna glava* · Pošlji vodji gradbišča. · zidar.optisejv.si
@@ -588,7 +588,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-07-16-petek/obj
 
 **Strani:**
 
-1. Test · Ali si *preveč poceni*? · Če veljajo trije, dvigni ceno
+1. 📷 Žleb mešalnika med zlivanjem betona · Test · Ali si *preveč poceni*? · Če veljajo trije, dvigni ceno
 2. 
 3. 
 4. 
@@ -653,7 +653,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-07-18-nedelja/o
 
 **Prizori** (skupaj 11 s):
 
-1. 2.2 s · Prvi dan na gradbišču, *nič ni dogovorjeno* · Ključi, elektrika, voda?
+1. 2.2 s · 📷 Opečni zid · Prvi dan na gradbišču, *nič ni dogovorjeno* · Ključi, elektrika, voda?
 2. 3.4 s · Vprašaj pred prvim dnem
 3. 2.8 s · Kaj se zgodi sicer? · Prvi dan izgubiš s telefoniranjem.
 4. 2.6 s · Kontrolni seznam *pred začetkom* · Pošlji ekipi pred ponedeljkom. · zidar.optisejv.si
@@ -1009,7 +1009,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-07-28-sreda/obj
 
 **Strani:**
 
-1. Test · Ali si freelancer ali *zaposlen brez pravic*? · Bodi iskren
+1. 📷 Prenosnik na mizi od zgoraj · Test · Ali si freelancer ali *zaposlen brez pravic*? · Bodi iskren
 2. 
 3. 
 4. 
@@ -1083,7 +1083,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-07-30-petek/obj
 
 **Prizori** (skupaj 11 s):
 
-1. 2.2 s · Najboljša stranka je *tista, ki jo že imaš* · Ne nova
+1. 2.2 s · 📷 Roke tipkajo na prenosniku · Najboljša stranka je *tista, ki jo že imaš* · Ne nova
 2. 3.4 s · Kaj narediš
 3. 2.8 s · Zakaj? · Zaupanje že imaš. Prodaja je lažja.
 4. 2.6 s · Pokliči *staro stranko* · Pošlji nekomu, ki išče nove stranke. · freelancer.optisejv.si

@@ -80,7 +80,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-05-02-nedelja/o
 
 **Strani:**
 
-1. Lestvica · Najdražje napake na *prenovi* · Od majhnih do bolečih
+1. 📷 Opečni zid · Lestvica · Najdražje napake na *prenovi* · Od majhnih do bolečih
 2. Ni zaščite tal · 5 · Nov parket z madeži barve.
 3. Ni popisa · 4 · Spor o tem, kaj je bilo v ceni.
 4. Ni rezerve v roku · 3 · Selitev pade v vodo.
@@ -230,7 +230,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-05-06-četrtek/
 
 **Prizori** (skupaj 11 s):
 
-1. 2.2 s · Če ne veš, *koliko delaš*, ne veš, koliko zaslužiš · Merjenje ur ni nadzor
+1. 2.2 s · 📷 Roke tipkajo na prenosniku · Če ne veš, *koliko delaš*, ne veš, koliko zaslužiš · Merjenje ur ni nadzor
 2. 3.4 s · Kaj izveš
 3. 2.8 s · Kdo meri? · Tisti, ki hoče dvigniti ceno.
 4. 2.6 s · Ure so *podatek* · Pošlji nekomu, ki »ne rabi časovnika«. · freelancer.optisejv.si
@@ -294,7 +294,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-05-08-sobota/ob
 
 **Strani:**
 
-1. Lestvica · Kako freelancerji *izgubijo denar* · Od majhnega do velikega
+1. 📷 Pisalna miza z računalnikom in skodelico · Lestvica · Kako freelancerji *izgubijo denar* · Od majhnega do velikega
 2. Brez avansa · 5 · Projekt odpade po mesecu dela.
 3. Ne štejejo ur · 4 · Projekt je trajal dvakrat dlje.
 4. Neskončni popravki · 3 · Brez meje v ponudbi.
@@ -442,7 +442,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-05-12-sreda/obj
 
 **Prizori** (skupaj 11 s):
 
-1. 2.2 s · Če ne tehtaš panja, *ugibaš* · Teža pove vse
+1. 2.2 s · 📷 Kozarec medu s satjem · Če ne tehtaš panja, *ugibaš* · Teža pove vse
 2. 3.4 s · Kaj pove teža
 3. 2.8 s · Kako pogosto? · Enkrat na teden je dovolj.
 4. 2.6 s · Zapiši težo, *ne ugibaj* · Pošlji čebelarju z več panji. · satje.optisejv.si
@@ -515,7 +515,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-05-14-petek/obj
 
 **Strani:**
 
-1. Lestvica · Najpogostejše napake *začetnika* · Vsi smo jih naredili
+1. 📷 Panji ob robu gozda · Lestvica · Najpogostejše napake *začetnika* · Vsi smo jih naredili
 2. Preveč pregledov · 5 · Čebele potrebujejo mir.
 3. Brez zapiskov · 4 · Ne spomniš se, kateri panj je kaj.
 4. Pozno zatiranje varoje · 3 · Družina ne preživi zime.
@@ -595,7 +595,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-05-16-nedelja/o
 
 **Prizori** (skupaj 11 s):
 
-1. 2.2 s · Maj, roj na *sosedovi češnji* · Ob osmih zjutraj
+1. 2.2 s · 📷 Čebela na spomladanskem žafranu · Maj, roj na *sosedovi češnji* · Ob osmih zjutraj
 2. 3.4 s · Kaj imaš pripravljeno
 3. 2.8 s · Kaj pomaga naslednjič? · Pregled matičnikov vsak teden v maju.
 4. 2.6 s · Roj je *opozorilo* · Pošlji čebelarju pred majem. · satje.optisejv.si
@@ -699,7 +699,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-05-19-sreda/obj
 
 **Strani:**
 
-1. Shrani si · Cena medu: *ne podcenjuj se* · Kaj mora pokriti
+1. 📷 Poslikane panjske končnice · Shrani si · Cena medu: *ne podcenjuj se* · Kaj mora pokriti
 2. Kozarci in etikete · 1 · Strošek na kozarec.
 3. Zdravila in satnice · 2 · Na panj na leto.
 4. Prevoz na pašo · 3 · Gorivo in čas.
@@ -801,7 +801,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-05-22-sobota/ob
 
 **Prizori** (skupaj 11 s):
 
-1. 2.2 s · Panjske končnice niso *samo okras* · So naša zgodba
+1. 2.2 s · 📷 Panji na kamniti terasi · Panjske končnice niso *samo okras* · So naša zgodba
 2. 3.4 s · Kaj povedo
 3. 2.8 s · Kaj z njimi danes? · Pokaži jih kupcem. Zgodba prodaja.
 4. 2.6 s · Dediščina, ki *prodaja* · Pošlji nekomu, ki ima čebelnjak. · satje.optisejv.si
@@ -975,7 +975,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-05-27-četrtek/
 
 **Prizori** (skupaj 11 s):
 
-1. 2.2 s · Avans ni *nezaupanje* · Avans je red
+1. 2.2 s · 📷 Vezanje armature z rokavicami · Avans ni *nezaupanje* · Avans je red
 2. 3.4 s · Kaj pokrije avans
 3. 2.8 s · Kdo se ga boji? · Tisti, ki ne namerava plačati.
 4. 2.6 s · Avans *zaščiti* oba · Pošlji kolegu, ki dela brez avansa. · zidar.optisejv.si
@@ -1039,7 +1039,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-05-29-sobota/ob
 
 **Strani:**
 
-1. Šablona · Opomin za *neplačan račun* · Vljudno, a jasno
+1. 📷 Betoniranje na gradbišču s črpalkami · Šablona · Opomin za *neplačan račun* · Vljudno, a jasno
 2. Prvi opomin · »Račun št. … z rokom … še ni poravnan.« · »Prosim za plačilo do …«
 3. Drugi opomin · »Ker plačila nismo prejeli, obračunamo zamudne obresti.«
 4. Zadnji · »Če plačila ne prejmemo do …, zadevo predamo izterjavi.«

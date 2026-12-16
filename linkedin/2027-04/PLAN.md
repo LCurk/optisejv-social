@@ -7,6 +7,7 @@ Na LinkedInu so objave za podjetja in samostojne (brez aplikacij za pare), najve
 | Dan | Objava | Mapa |
 | --- | --- | --- |
 | četrtek 1. 4. 08:00 | video OPTISEJV: To ni šala | `po-dnevih/2027-04-01-četrtek/` |
+| petek 2. 4. 08:00 | dokument ZIDAR: Sporočilo za dodatna dela | `po-dnevih/2027-04-02-petek/` |
 | sreda 7. 4. 08:00 | video ZIDAR: Koliko kubikov betona naročiti? | `po-dnevih/2027-04-07-sreda/` |
 | četrtek 8. 4. 08:00 | video ZIDAR: Zidar v 10 sekundah | `po-dnevih/2027-04-08-četrtek/` |
 | petek 9. 4. 08:00 | video SATJE: Ali paša medi? | `po-dnevih/2027-04-09-petek/` |

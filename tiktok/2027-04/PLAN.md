@@ -86,7 +86,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-04-02-petek/obj
 
 **Strani:**
 
-1. Šablona · Sporočilo za *dodatna dela* · Kopiraj in pošlji
+1. 📷 Žleb mešalnika med zlivanjem betona · Šablona · Sporočilo za *dodatna dela* · Kopiraj in pošlji
 2. Pred začetkom · »Pri delu smo naleteli na …« · »Predlagam rešitev: …«
 3. Cena in rok · »Dodatno delo stane … € brez DDV« · »Rok se podaljša za … dni«
 4. Potrditev · »Prosim za pisno potrditev do …« · »Brez potrditve dela ne izvedemo.«
@@ -166,7 +166,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-04-04-nedelja/o
 
 **Prizori** (skupaj 13 s):
 
-1. 2.2 s · »Saj se dogovorimo *ustno*« · Najdražji stavek na gradbišču
+1. 2.2 s · 📷 Opečni zid · »Saj se dogovorimo *ustno*« · Najdražji stavek na gradbišču
 2. 2.8 s · Ustni dogovor velja? · Velja, a ga ne dokažeš.
 3. 2.8 s · Kaj pomaga? · Fotografija, datum in kratek zapis po vsakem dogovoru.
 4. 2.8 s · Koliko časa vzame? · Dve minuti na dan.
@@ -362,7 +362,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-04-10-sobota/ob
 
 **Strani:**
 
-1. Shrani si · Fotografiraj to, *preden zapreš* · Seznam za vsako gradbišče
+1. 📷 Vezanje armature z rokavicami · Shrani si · Fotografiraj to, *preden zapreš* · Seznam za vsako gradbišče
 2. Napeljave v steni · 1 · Elektrika, voda, odtoki z metrom ob strani.
 3. Hidroizolacija · 2 · Pred ploščicami, vsi koti.
 4. Armatura · 3 · Pred betoniranjem.
@@ -545,7 +545,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-04-15-četrtek/
 
 **Prizori** (skupaj 11 s):
 
-1. 2.2 s · Obrtnik, ki *ne odgovori*, izgubi posel · Ne zaradi cene
+1. 2.2 s · 📷 Betoniranje na gradbišču s črpalkami · Obrtnik, ki *ne odgovori*, izgubi posel · Ne zaradi cene
 2. 3.4 s · Kaj stranke res ocenjujejo
 3. 2.8 s · In cena? · Šele četrta.
 4. 2.6 s · Hiter odgovor je *reklama* · Pošlji obrtniku, ki ne vrača klicev. · zidar.optisejv.si
@@ -609,7 +609,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-04-17-sobota/ob
 
 **Strani:**
 
-1. Shrani si · Primopredaja *brez prepira* · Seznam za zadnji dan
+1. 📷 Armaturne palice na gradbišču · Shrani si · Primopredaja *brez prepira* · Seznam za zadnji dan
 2. Skupni ogled · 1 · Investitor in izvajalec, ista ura.
 3. Zapisnik napak · 2 · Vsaka napaka s fotografijo in rokom.
 4. Podpis · 3 · Brez podpisa ni primopredaje.
@@ -982,7 +982,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-04-29-četrtek/
 
 **Prizori** (skupaj 11 s):
 
-1. 2.2 s · »Še to steno bi *prestavili*« · Teden pred koncem
+1. 2.2 s · 📷 Žleb mešalnika med zlivanjem betona · »Še to steno bi *prestavili*« · Teden pred koncem
 2. 3.4 s · Kaj naredi profesionalec
 3. 2.8 s · Kaj naredi amater? · Prestavi steno in čaka plačilo.
 4. 2.6 s · Vsaka sprememba ima *ceno* · Označi nekoga, ki rad prestavlja stene. · zidar.optisejv.si

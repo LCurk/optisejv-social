@@ -150,7 +150,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-02-04-četrtek/
 
 **Prizori** (skupaj 11 s):
 
-1. 2.2 s · Brezplačna prva vadba *ne prinese strank* · Prinese radovedneže
+1. 2.2 s · 📷 Prazna dvorana za vadbo z žogami · Brezplačna prva vadba *ne prinese strank* · Prinese radovedneže
 2. 3.4 s · Kaj deluje bolje
 3. 2.8 s · Zakaj? · Kdor plača, pride znova.
 4. 2.6 s · Brezplačno *ni vabilo* · Pošlji lastnici studia. · studio.optisejv.si
@@ -223,7 +223,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-02-06-sobota/ob
 
 **Strani:**
 
-1. Shrani si · Rdeče zastavice *studia* · Ki odženejo stranke
+1. 📷 Svetla dvorana za vadbo z okni · Shrani si · Rdeče zastavice *studia* · Ki odženejo stranke
 2. Rezervacija po telefonu · 1 · Ob 22h ne dobi nikogar.
 3. Ni čakalne vrste · 2 · Prosta mesta ostanejo prazna.
 4. Ni pravil odpovedi · 3 · Prazni termini.
@@ -556,7 +556,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-02-16-torek/obj
 
 **Prizori** (skupaj 11 s):
 
-1. 2.2 s · Med iz trgovine ni *tvoja konkurenca* · Tvoja zgodba je
+1. 2.2 s · 📷 Panji na kamniti terasi · Med iz trgovine ni *tvoja konkurenca* · Tvoja zgodba je
 2. 3.4 s · Kaj kupec plača pri tebi
 3. 2.8 s · Kaj torej prodajaš? · Zaupanje v kozarcu.
 4. 2.6 s · Povej, *od kod* je med · Pošlji čebelarju, ki se boji nizkih cen. · satje.optisejv.si
@@ -672,7 +672,7 @@ Steber: Brez filtra · serija »Brez filtra« · `po-dnevih/2027-02-20-sobota/ob
 
 **Strani:**
 
-1. Shrani si · Rdeče zastavice *v panju* · Kdaj ukrepati takoj
+1. 📷 Kozarec medu s satjem · Shrani si · Rdeče zastavice *v panju* · Kdaj ukrepati takoj
 2. Ni zalege · 1 · Matica morda manjka.
 3. Raztresena zalega · 2 · Preveri bolezni.
 4. Mrtve čebele pred panjem · 3 · Več kot običajno.

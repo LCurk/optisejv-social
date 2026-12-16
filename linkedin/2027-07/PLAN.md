@@ -7,6 +7,7 @@ Na LinkedInu so objave za podjetja in samostojne (brez aplikacij za pare), najve
 | Dan | Objava | Mapa |
 | --- | --- | --- |
 | četrtek 1. 7. 08:00 | video FREELANCER: Popust, ki te stane | `po-dnevih/2027-07-01-četrtek/` |
+| petek 2. 7. 08:00 | dokument CIMER: Rdeče zastavice cimra | `po-dnevih/2027-07-02-petek/` |
 | ponedeljek 5. 7. 08:00 | dokument STUDIO: Poletni urnik brez prekrivanj | `po-dnevih/2027-07-05-ponedeljek/` |
 | torek 6. 7. 08:00 | video STUDIO: Bo karta propadla na dopustu? | `po-dnevih/2027-07-06-torek/` |
 | četrtek 8. 7. 08:00 | video STUDIO: Do kdaj velja ta karta? | `po-dnevih/2027-07-08-četrtek/` |

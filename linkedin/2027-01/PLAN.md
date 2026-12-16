@@ -13,6 +13,7 @@ Na LinkedInu so objave za podjetja in samostojne (brez aplikacij za pare), najve
 | torek 12. 1. 08:00 | video FREELANCER: Dve številki, ki ju mora poznati vsak s.p. | `po-dnevih/2027-01-12-torek/` |
 | četrtek 14. 1. 08:00 | video OPTISEJV: Katera aplikacija je zate? | `po-dnevih/2027-01-14-četrtek/` |
 | ponedeljek 18. 1. 08:00 | video ZIDAR: Fotografija, ki vzdrži spor | `po-dnevih/2027-01-18-ponedeljek/` |
+| torek 19. 1. 08:00 | video ZIDAR: Najcenejša ponudba je najdražja | `po-dnevih/2027-01-19-torek/` |
 | sreda 20. 1. 08:00 | dokument OPTISEJV: Znanje za tvoj poklic, brezplačno | `po-dnevih/2027-01-20-sreda/` |
 | ponedeljek 25. 1. 08:00 | video FREELANCER: E-računi od 2028: kaj se spremeni zate? | `po-dnevih/2027-01-25-ponedeljek/` |
 | torek 26. 1. 08:00 | video FREELANCER: Ne začni dela brez tega | `po-dnevih/2027-01-26-torek/` |
