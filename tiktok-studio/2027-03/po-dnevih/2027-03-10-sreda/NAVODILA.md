@@ -1,0 +1,31 @@
+# Sreda, 10. 3. 2027
+
+Danes: video ob 19:00.
+
+## 19:00 · NASVET ZA STUDIO
+
+**Presledek med vadbami** · mapa `1900-presledek-med-vadbami/`
+
+1. TikTok → **+** → **Naloži** → izberi `1900-presledek-med-vadbami/video.mp4` (31 s).
+2. **Zvok:** video ima našo glasbo v ozadju (`studio-mirno`, brez avtorskih pravic). Pri ročni objavi jo lahko utišaš in dodaš priljubljen zvok.
+3. **Naslovnica:** »Uredi naslovnico« → izberi prvi kader.
+4. **Opis:** kopiraj iz `1900-presledek-med-vadbami/opis.txt` (spodaj je isto).
+5. Objavi ob 19:00. Isti video lahko objaviš še kot Instagram Reel in YouTube Short.
+6. Prvo uro odgovarjaj na komentarje.
+
+**Opis:**
+
+```text
+Presledek med vadbami je pomemben ⏱️
+
+1️⃣ Pet do deset minut
+2️⃣ Misli na inštruktorja
+3️⃣ Aplikacija opozori na konflikte
+
+studio.optisejv.si
+
+#pilatesstudio #urnik #studiomanager #nasvet #optisejv
+
+📷 Shixart1985, cc by 2.0
+📷 Clubpilatesbrest, cc by 4.0
+```
