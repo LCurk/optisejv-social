@@ -1,0 +1,380 @@
+{
+ "dvorana": {
+  "vrsta": "tema",
+  "vir": "commons",
+  "opis": "Svetla dvorana za vadbo z okni",
+  "naslov": "File:Yoga Room - 01 RAW-Export (Sergej Majboroda via Poly Haven).png",
+  "avtor": "Sergej Majboroda",
+  "licenca": "cc0",
+  "povezava": "https://commons.wikimedia.org/wiki/File:Yoga_Room_-_01_RAW-Export_(Sergej_Majboroda_via_Poly_Haven).png",
+  "razmerje": "tall",
+  "izvor_id": "studio-dvorana-2"
+ },
+ "dvorana2": {
+  "vrsta": "tema",
+  "vir": "commons",
+  "opis": "Prazna dvorana za vadbo z žogami",
+  "naslov": "File:Yoga Room - 03 RAW-Export (Sergej Majboroda via Poly Haven).png",
+  "avtor": "Sergej Majboroda",
+  "licenca": "cc0",
+  "povezava": "https://commons.wikimedia.org/wiki/File:Yoga_Room_-_03_RAW-Export_(Sergej_Majboroda_via_Poly_Haven).png",
+  "razmerje": "tall",
+  "izvor_id": "studio-dvorana"
+ },
+ "laptop": {
+  "vrsta": "tema",
+  "vir": "commons",
+  "opis": "Pisalna miza z računalnikom in skodelico",
+  "naslov": "File:Working at a desk with a laptop coffee cup and a plant on a white surface.jpg",
+  "avtor": "Shixart1985",
+  "licenca": "by 2.0",
+  "povezava": "https://commons.wikimedia.org/wiki/File:Working_at_a_desk_with_a_laptop_coffee_cup_and_a_plant_on_a_white_surface.jpg",
+  "razmerje": "tall",
+  "izvor_id": "miza-laptop"
+ },
+ "zima": {
+  "vrsta": "narava",
+  "vir": "openverse",
+  "isci": "Julian Alps winter",
+  "razmerje": "tall",
+  "opis": "Julijske Alpe pozimi, zasneženi vrhovi",
+  "openverse_id": "ef279383-5d0e-4406-bf36-05cf53c41a42",
+  "naslov": "Winter at Pokljuka in Julian Alps",
+  "avtor": "Dreamy Pixel",
+  "licenca": "by 4.0",
+  "povezava": "https://commons.wikimedia.org/w/index.php?curid=65728463",
+  "izvor_id": "alpe-zima"
+ },
+ "gozd": {
+  "vrsta": "narava",
+  "vir": "openverse",
+  "isci": "Pohorje",
+  "razmerje": "tall",
+  "opis": "Razgled s Pohorja",
+  "openverse_id": "567e3796-df69-4fb6-af5e-88df40c6a820",
+  "naslov": "Pohorje from Razglednik",
+  "avtor": "Janezdrilc",
+  "licenca": "cc0 1.0",
+  "povezava": "https://commons.wikimedia.org/w/index.php?curid=48684548",
+  "izvor_id": "pohorje-gozd"
+ },
+ "potica": {
+  "vrsta": "narava",
+  "vir": "openverse",
+  "isci": "potica",
+  "razmerje": "tall",
+  "opis": "Velikonočna potica",
+  "openverse_id": "29cb1be4-b3ad-49ce-beae-330415d367ef",
+  "naslov": "Velika noč - jedila hren šunka pirhi potica",
+  "avtor": "Klemen Brumec",
+  "licenca": "cc0 1.0",
+  "povezava": "https://commons.wikimedia.org/w/index.php?curid=25366544",
+  "izvor_id": "potica"
+ },
+ "jutro": {
+  "vrsta": "narava",
+  "vir": "openverse",
+  "isci": "Triglav from Bohinj",
+  "razmerje": "tall",
+  "opis": "Slap Savica nad Bohinjem",
+  "naslov": "The Slap Savica",
+  "avtor": "Michael Gäbler",
+  "licenca": "by 3.0",
+  "povezava": "https://commons.wikimedia.org/w/index.php?curid=8919796",
+  "openverse_id": "524b4d17-ac52-4cdf-8d50-deaf2248c0b7",
+  "izvor_id": "triglav-jutro"
+ },
+ "mesto": {
+  "vrsta": "narava",
+  "vir": "openverse",
+  "isci": "Ljubljana castle",
+  "razmerje": "tall",
+  "opis": "Ljubljanski grad",
+  "openverse_id": "279aaa7c-e08f-4ebd-8306-257e4727a203",
+  "naslov": "Ljubljana Castle",
+  "avtor": "Rampensau",
+  "licenca": "by 3.0",
+  "povezava": "https://commons.wikimedia.org/w/index.php?curid=3702705",
+  "izvor_id": "ljubljana-grad"
+ },
+ "pomlad": {
+  "vrsta": "narava",
+  "vir": "openverse",
+  "isci": "Goriška Brda vineyards",
+  "razmerje": "wide",
+  "opis": "Griči Goriških brd spomladi",
+  "openverse_id": "af70d3b7-ce45-4d87-be95-c1a8e5695acf",
+  "naslov": "Goriška Brda, Slovenia vineyards",
+  "avtor": "neiljs",
+  "licenca": "by 2.0",
+  "povezava": "https://commons.wikimedia.org/w/index.php?curid=27172902",
+  "izvor_id": "brda-pomlad"
+ },
+ "preseren": {
+  "vrsta": "narava",
+  "vir": "openverse",
+  "isci": "Prešeren monument Ljubljana",
+  "razmerje": "tall",
+  "opis": "Prešernov spomenik v Ljubljani",
+  "openverse_id": "3547150c-8a28-41ba-9282-002d6f2d5cc5",
+  "naslov": "Franciscan Church of the Annunciation - Cerkev Marijinega oznanjenja (52931050892)",
+  "avtor": "George M. Groutas from Limassol, Cyprus, Cyprus",
+  "licenca": "by 2.0",
+  "povezava": "https://commons.wikimedia.org/w/index.php?curid=132674073",
+  "izvor_id": "preseren-ljubljana"
+ },
+ "zima2": {
+  "vrsta": "narava",
+  "vir": "openverse",
+  "isci": "Lake Bohinj winter",
+  "razmerje": "tall",
+  "opis": "Bohinjsko jezero pozimi",
+  "openverse_id": "7c7ba945-4402-4dee-a1ad-9859f7059bf2",
+  "naslov": "Lake Bohinj on a crystal clear winter morning",
+  "avtor": "Dreamy Pixel",
+  "licenca": "by 4.0",
+  "povezava": "https://commons.wikimedia.org/w/index.php?curid=47838329",
+  "izvor_id": "bohinj-zima"
+ },
+ "vas": {
+  "vrsta": "narava",
+  "vir": "openverse",
+  "isci": "Slovenia snow",
+  "razmerje": "tall",
+  "opis": "Blejsko jezero s cerkvijo na otoku",
+  "openverse_id": "2b916c63-0689-4bf0-95e2-54da754b84fe",
+  "naslov": "File:Bled lake and Assumption of Mary Pilgrimage Church, Slovenia (3335520140).jpg",
+  "avtor": "Mirci",
+  "licenca": "by 2.0",
+  "povezava": "https://commons.wikimedia.org/w/index.php?curid=32660096",
+  "izvor_id": "vas-sneg"
+ },
+ "miza": {
+  "vrsta": "tema",
+  "vir": "commons",
+  "opis": "Prenosnik na mizi od zgoraj",
+  "naslov": "File:Laptop on a desk (Unsplash).jpg",
+  "avtor": "Aleksi Tappura a",
+  "licenca": "cc0",
+  "povezava": "https://commons.wikimedia.org/wiki/File:Laptop_on_a_desk_(Unsplash).jpg",
+  "razmerje": "tall",
+  "izvor_id": "miza-zgoraj"
+ },
+ "tipkanje": {
+  "vrsta": "tema",
+  "vir": "commons",
+  "opis": "Roke tipkajo na prenosniku",
+  "naslov": "File:Woman in professional attire typing on laptop with handcuffs on desk near coffee cup in modern office setting.jpg",
+  "avtor": "Shixart1985",
+  "licenca": "by 2.0",
+  "povezava": "https://commons.wikimedia.org/wiki/File:Woman_in_professional_attire_typing_on_laptop_with_handcuffs_on_desk_near_coffee_cup_in_modern_office_setting.jpg",
+  "razmerje": "tall",
+  "izvor_id": "miza-tipkanje"
+ },
+ "zvezek": {
+  "opis": "ZAČASNO",
+  "vir": "test"
+ },
+ "kava": {
+  "opis": "ZAČASNO",
+  "vir": "test"
+ },
+ "pilates": {
+  "opis": "ZAČASNO",
+  "vir": "test"
+ },
+ "reformer": {
+  "opis": "ZAČASNO",
+  "vir": "test"
+ },
+ "telefon": {
+  "opis": "ZAČASNO",
+  "vir": "test"
+ },
+ "recepcija": {
+  "opis": "ZAČASNO",
+  "vir": "test"
+ },
+ "rastline": {
+  "opis": "ZAČASNO",
+  "vir": "test"
+ },
+ "joga": {
+  "opis": "ZAČASNO",
+  "vir": "test"
+ },
+ "roze": {
+  "opis": "ZAČASNO",
+  "vir": "test"
+ },
+ "bozic": {
+  "opis": "ZAČASNO",
+  "vir": "test"
+ },
+ "ognjemet": {
+  "opis": "ZAČASNO",
+  "vir": "test"
+ },
+ "denar": {
+  "opis": "ZAČASNO",
+  "vir": "test"
+ },
+ "voda": {
+  "opis": "ZAČASNO",
+  "vir": "test"
+ },
+ "srce": {
+  "opis": "ZAČASNO",
+  "vir": "test"
+ },
+ "kurent": {
+  "opis": "ZAČASNO",
+  "vir": "test"
+ },
+ "pirhi": {
+  "opis": "ZAČASNO",
+  "vir": "test"
+ },
+ "skupina": {
+  "opis": "ZAČASNO",
+  "vir": "test"
+ },
+ "raztezanje": {
+  "opis": "ZAČASNO",
+  "vir": "test"
+ },
+ "barre": {
+  "opis": "ZAČASNO",
+  "vir": "test"
+ },
+ "pilates-1": {
+  "vrsta": "tema",
+  "vir": "commons",
+  "opis": "Vadba pilatesa",
+  "naslov": "File:Pilates 01.jpg",
+  "avtor": "J. Vílchez",
+  "licenca": "pdm",
+  "povezava": "https://commons.wikimedia.org/wiki/File:Pilates_01.jpg",
+  "razmerje": "wide"
+ },
+ "reformer-1": {
+  "vrsta": "tema",
+  "vir": "commons",
+  "opis": "Pilates studio z reformerji",
+  "naslov": "File:Pilates reformer.jpg",
+  "avtor": "Maddi Bazzocco",
+  "licenca": "cc0",
+  "povezava": "https://commons.wikimedia.org/wiki/File:Pilates_reformer.jpg",
+  "razmerje": "wide"
+ },
+ "recepcija-1": {
+  "vrsta": "tema",
+  "vir": "commons",
+  "opis": "Recepcija pilates studia",
+  "naslov": "File:Club Pilates Brest kergaradec acceuil.jpg",
+  "avtor": "Clubpilatesbrest",
+  "licenca": "cc by 4.0",
+  "povezava": "https://commons.wikimedia.org/wiki/File:Club_Pilates_Brest_kergaradec_acceuil.jpg",
+  "razmerje": "wide"
+ },
+ "voda-1": {
+  "vrsta": "tema",
+  "vir": "commons",
+  "opis": "Garderoba in oprema studia",
+  "naslov": "File:Club Pilates Brest kergaradec vestaire.jpg",
+  "avtor": "Clubpilatesbrest",
+  "licenca": "cc by 4.0",
+  "povezava": "https://commons.wikimedia.org/wiki/File:Club_Pilates_Brest_kergaradec_vestaire.jpg",
+  "razmerje": "tall"
+ },
+ "joga-1": {
+  "vrsta": "tema",
+  "vir": "commons",
+  "opis": "Vadba na podlogi",
+  "naslov": "File:Woman on a yoga mat next to a window doing lower back exercises - 50401795697.jpg",
+  "avtor": "Nenad Stojkovic",
+  "licenca": "cc by 2.0",
+  "povezava": "https://commons.wikimedia.org/wiki/File:Woman_on_a_yoga_mat_next_to_a_window_doing_lower_back_exercises_-_50401795697.jpg",
+  "razmerje": "wide"
+ },
+ "telefon-1": {
+  "vrsta": "tema",
+  "vir": "commons",
+  "opis": "Ženska s pametnim telefonom",
+  "naslov": "File:Woman uses smartphone while sitting on workout mat in living room.jpg",
+  "avtor": "Shixart1985",
+  "licenca": "cc by 2.0",
+  "povezava": "https://commons.wikimedia.org/wiki/File:Woman_uses_smartphone_while_sitting_on_workout_mat_in_living_room.jpg",
+  "razmerje": "tall"
+ },
+ "kava-1": {
+  "vrsta": "tema",
+  "vir": "commons",
+  "opis": "Kava in telefon",
+  "naslov": "File:Woman sitting in cafe enjoying coffee and using smartphone while laptop rests on table.jpg",
+  "avtor": "Shixart1985",
+  "licenca": "cc by 2.0",
+  "povezava": "https://commons.wikimedia.org/wiki/File:Woman_sitting_in_cafe_enjoying_coffee_and_using_smartphone_while_laptop_rests_on_table.jpg",
+  "razmerje": "wide"
+ },
+ "zvezek-1": {
+  "vrsta": "tema",
+  "vir": "commons",
+  "opis": "Zvezek in telefon",
+  "naslov": "File:Woman sits on a chair holding a smartphone and a notebook closeup.jpg",
+  "avtor": "Shixart1985",
+  "licenca": "cc by 2.0",
+  "povezava": "https://commons.wikimedia.org/wiki/File:Woman_sits_on_a_chair_holding_a_smartphone_and_a_notebook_closeup.jpg",
+  "razmerje": "wide"
+ },
+ "laptop-1": {
+  "vrsta": "tema",
+  "vir": "commons",
+  "opis": "Delo za računalnikom",
+  "naslov": "File:Middle-aged woman using a smartphone with laptop.jpg",
+  "avtor": "Shixart1985",
+  "licenca": "cc by 2.0",
+  "povezava": "https://commons.wikimedia.org/wiki/File:Middle-aged_woman_using_a_smartphone_with_laptop.jpg",
+  "razmerje": "wide"
+ },
+ "bozic-1": {
+  "vrsta": "tema",
+  "vir": "commons",
+  "opis": "Božično drevo",
+  "naslov": "File:A1 Christmas Tree photo.jpg",
+  "avtor": "William Warby",
+  "licenca": "cc by 2.0",
+  "povezava": "https://commons.wikimedia.org/wiki/File:A1_Christmas_Tree_photo.jpg",
+  "razmerje": "tall"
+ },
+ "ognjemet-1": {
+  "vrsta": "tema",
+  "vir": "commons",
+  "opis": "Ognjemet",
+  "naslov": "File:250523 Japantag fireworks.jpg",
+  "avtor": "Iuliabac",
+  "licenca": "cc by 4.0",
+  "povezava": "https://commons.wikimedia.org/wiki/File:250523_Japantag_fireworks.jpg",
+  "razmerje": "tall"
+ },
+ "pirhi-1": {
+  "vrsta": "tema",
+  "vir": "commons",
+  "opis": "Velikonočna jajca",
+  "naslov": "File:02016 0155 Bunte Osterei, Sanoker Osterkirmes.jpg",
+  "avtor": "Silar",
+  "licenca": "cc by 3.0",
+  "povezava": "https://commons.wikimedia.org/wiki/File:02016_0155_Bunte_Osterei,_Sanoker_Osterkirmes.jpg",
+  "razmerje": "tall"
+ },
+ "denar-1": {
+  "vrsta": "tema",
+  "vir": "commons",
+  "opis": "Evrski kovanci",
+  "naslov": "File:Euro coins (01).jpg",
+  "avtor": "Lukasz Kobus - European Commission",
+  "licenca": "cc by 4.0",
+  "povezava": "https://commons.wikimedia.org/wiki/File:Euro_coins_(01).jpg",
+  "razmerje": "wide"
+ }
+}

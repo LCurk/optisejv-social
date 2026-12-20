@@ -1,0 +1,1328 @@
+{
+ "mesec": "2027-01",
+ "objave": [
+  {
+   "id": "S270101-19",
+   "datum": "2027-01-01",
+   "ura": "19:00",
+   "steber": "praznik",
+   "naslov": "Prvi dan leta",
+   "glasba": "studio-prazniki",
+   "mapa": "1900-prvi-dan-leta",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "1. januar: ljudje *se odločajo*",
+     "p": "Ali bo jutri na tvojem urniku prostor zanje?",
+     "f": "jutro"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Nove stranke *iščejo studio*",
+     "b": "Pogledajo urnik, preberejo pravila in rezervirajo. Če tega ne najdejo, gredo k drugemu.",
+     "f": "telefon"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Odločitev *traja minuto*",
+     "b": "Zato mora biti urnik jasen in rezervacija hitra.",
+     "f": "kava"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "studio-rezervacije",
+     "n": "V Studiu je to *tri dotike*",
+     "b": "Dan, vadba, potrditev. Ob tem vidi še rok za odpoved.",
+     "izrez": [
+      0,
+      70,
+      436,
+      560
+     ],
+     "oz": [
+      [
+       44,
+       278,
+       330,
+       36
+      ]
+     ]
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Ti pa *spiš*",
+     "b": "Rezervacija ne potrebuje tebe. Stranka se vpiše, ko se odloči.",
+     "f": "joga"
+    },
+    {
+     "t": "cta",
+     "n": "Srečno 2027",
+     "b": "Bodi pripravljen, ko se odločijo."
+    }
+   ],
+   "opis": "1. januar, dan, ko se mnogi odločijo za vadbo 🎆\n\nStranka, ki zjutraj najde jasen urnik in rezervira v treh dotikih, pride. Ostali odidejo drugam.\n\nstudio.optisejv.si",
+   "kljucniki": [
+    "#novoleto",
+    "#pilatesstudio",
+    "#studiomanager",
+    "#2027",
+    "#optisejv"
+   ],
+   "praznik": "Novo leto, 1. dan v letu"
+  },
+  {
+   "id": "S270102-11",
+   "datum": "2027-01-02",
+   "ura": "11:00",
+   "steber": "stranka",
+   "naslov": "Moja prva vadba",
+   "glasba": "studio-lofi",
+   "mapa": "1100-moja-prva-vadba",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Prva vadba v pilatesu? *Tako začneš*",
+     "p": "Brez zadrege in brez klica.",
+     "f": "pilates"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Odpri *javni urnik studia*",
+     "b": "Vidiš vadbe, inštruktorje in prosta mesta, še preden se registriraš.",
+     "f": "telefon"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Registriraj se *in potrdi pogoje*",
+     "b": "Če studio zahteva zdravstveno izjavo, jo izpolniš v aplikaciji.",
+     "f": "zvezek"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Rezerviraj *uvodno vadbo*",
+     "b": "Nekateri studii najprej želijo, da prideš na uvodno vadbo.",
+     "f": "reformer"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "studio-rezervacije",
+     "n": "Rezervacija *je v telefonu*",
+     "b": "Vidiš datum, uro, vadbo in prostor.",
+     "izrez": [
+      0,
+      70,
+      436,
+      560
+     ],
+     "oz": [
+      [
+       44,
+       200,
+       330,
+       90
+      ]
+     ]
+    },
+    {
+     "t": "cta",
+     "n": "Najdi studio, ki uporablja Studio",
+     "b": "Povej svoji trenerki."
+    }
+   ],
+   "opis": "Prva vadba pilatesa brez zadrege 💪\n\n1️⃣ Odpreš javni urnik\n2️⃣ Se registriraš\n3️⃣ Rezerviraš uvodno vadbo\n\nVse v telefonu. Vprašaj svoj studio, ali že uporablja Studio.",
+   "kljucniki": [
+    "#pilates",
+    "#prvavadba",
+    "#novoleto",
+    "#zdravje",
+    "#optisejv"
+   ]
+  },
+  {
+   "id": "S270104-19",
+   "datum": "2027-01-04",
+   "ura": "19:00",
+   "steber": "demo",
+   "naslov": "Urnik na spletni strani studia",
+   "glasba": "studio-jutro",
+   "mapa": "1900-urnik-na-spletni-strani-studia",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Imaš spletno stran, ki *ni povezana z urnikom*?",
+     "p": "Vgradi urnik v petih minutah.",
+     "f": "laptop"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Javni urnik *je že pripravljen*",
+     "b": "Vidi ga vsakdo, brez prijave in brez imen strank.",
+     "f": "telefon"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Vgradiš ga *na svojo stran*",
+     "b": "Dovoliš svojo domeno, studio pa pripravi kodo za vgradnjo.",
+     "f": "laptop"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Rezervacija *ostane v aplikaciji*",
+     "b": "Stranka klikne na vadbo in se prijavi ali registrira.",
+     "f": "recepcija"
+    },
+    {
+     "t": "seznam",
+     "n": "Na javnem urniku vidiš",
+     "tocke": [
+      "čas in vrsto vadbe",
+      "inštruktorja in prostor",
+      "prosta mesta in oznako polno"
+     ],
+     "f": "rastline"
+    },
+    {
+     "t": "cta",
+     "n": "Urnik, ki je vedno posodobljen",
+     "b": "Stran ne zahteva ročnega popravljanja."
+    }
+   ],
+   "opis": "Spletna stran studia s starim urnikom je izgubljena stranka 🌐\n\nV Studiu vgradiš javni urnik na svojo stran. Vedno je posodobljen, osebnih podatkov strank pa nikoli ne vidi nihče.\n\nstudio.optisejv.si",
+   "kljucniki": [
+    "#pilatesstudio",
+    "#spletnastran",
+    "#urnik",
+    "#studiomanager",
+    "#optisejv"
+   ]
+  },
+  {
+   "id": "S270106-19",
+   "datum": "2027-01-06",
+   "ura": "19:00",
+   "steber": "praznik",
+   "naslov": "Trije kralji, tri vloge",
+   "glasba": "studio-prazniki",
+   "mapa": "1900-trije-kralji-tri-vloge",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "*Trije kralji*, trije obiskovalci",
+     "p": "Vsak v Studiu vidi svoj prostor.",
+     "f": "zima2"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "*Lastnica* vidi vse",
+     "b": "Urnik, stranke, pakete, izplačila in nastavitve.",
+     "f": "recepcija"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "*Inštruktor* vidi svoje",
+     "b": "Svoje termine, prisotnost in ure, brez zneskov.",
+     "f": "pilates"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "*Stranka* vidi samo sebe",
+     "b": "Urnik, rezervacije, pakete in profil.",
+     "f": "telefon"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "studio-zaslon",
+     "n": "V demu preklopiš *med vlogami*",
+     "b": "Poglej kot: lastnica, inštruktorica, stranka.",
+     "izrez": [
+      1085,
+      40,
+      320,
+      40
+     ],
+     "oz": [
+      [
+       1085,
+       45,
+       315,
+       32
+      ]
+     ]
+    },
+    {
+     "t": "cta",
+     "n": "Tri vloge, en studio",
+     "b": "Preizkusi vse tri."
+    }
+   ],
+   "opis": "Na Svete tri kralje: trije obiskovalci, trije pogledi 👑\n\nLastnica, inštruktor, stranka. Vsak v Studiu vidi samo svoje.\n\nV demu preklopiš med vlogami z enim klikom: studio.optisejv.si",
+   "kljucniki": [
+    "#trijekralji",
+    "#pilatesstudio",
+    "#studiomanager",
+    "#demo",
+    "#optisejv"
+   ],
+   "praznik": "Sveti trije kralji"
+  },
+  {
+   "id": "S270108-19",
+   "datum": "2027-01-08",
+   "ura": "19:00",
+   "steber": "nasvet",
+   "naslov": "Kako obdržati nove stranke",
+   "glasba": "studio-vecer",
+   "mapa": "1900-kako-obdrzati-nove-stranke",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Večina novih strank *odneha v enem tednu*",
+     "p": "Tako jih obdržiš.",
+     "f": "raztezanje"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "*Dan po prvi vadbi* jim piši",
+     "b": "Kratko sporočilo: Kako je bilo? Kaj bi radi izboljšali?",
+     "f": "telefon"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Pomagaj jim *izbrati urnik*",
+     "b": "Stranka, ki ima fiksen termin v tednu, pride dlje.",
+     "f": "zvezek"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Naslednja vadba *naj bo rezervirana*",
+     "b": "Rezervacija vnaprej je zaveza, ki jo stranka težko prezre.",
+     "f": "kava"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "studio-zaslon",
+     "n": "V Studiu vidiš, *kdo je nov*",
+     "b": "Stranke, ki čakajo, in tiste, ki so prvič rezervirale.",
+     "izrez": [
+      280,
+      200,
+      1120,
+      130
+     ],
+     "oz": [
+      [
+       848,
+       200,
+       252,
+       126
+      ]
+     ]
+    },
+    {
+     "t": "cta",
+     "n": "Nove stranke ne smejo izginiti",
+     "b": "Pripravljeno za januar."
+    }
+   ],
+   "opis": "8. januar je po neuradnem izročilu dan, ko mnogi odnehajo novoletne zaobljube 🙈\n\nTvoja naloga: da jim ne dovoliš.\n\n1️⃣ Dan po prvi vadbi jim piši\n2️⃣ Pomagaj izbrati stalni termin\n3️⃣ Rezerviraj naslednjo vadbo že danes\n\nstudio.optisejv.si",
+   "kljucniki": [
+    "#novoletnezaobljube",
+    "#pilatesstudio",
+    "#studiomanager",
+    "#stranke",
+    "#optisejv"
+   ],
+   "praznik": "Dan odnehanja zaobljub"
+  },
+  {
+   "id": "S270110-11",
+   "datum": "2027-01-10",
+   "ura": "11:00",
+   "steber": "lastnica",
+   "naslov": "Nedeljski večer lastnice",
+   "glasba": "studio-lofi",
+   "mapa": "1100-nedeljski-vecer-lastnice",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Nedeljski večer. *Urnik za prihodnji teden.*",
+     "p": "Se ti stiska v prsih?",
+     "f": "zvezek"
+    },
+    {
+     "t": "seznam",
+     "n": "Kaj vse še moraš",
+     "tocke": [
+      "preveriti inštruktorje",
+      "odgovoriti strankam",
+      "popraviti urnik v zvezku"
+     ],
+     "f": "kava",
+     "minus": true
+    },
+    {
+     "t": "pp",
+     "prej": "Dve uri pred računalnikom, da urnik sploh nastane",
+     "po": "Termine *ponoviš v nekaj klikih*, konflikte pokaže aplikacija"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "studio-urnik",
+     "n": "Ponovitve *namesto prepisovanja*",
+     "b": "Vsak termin lahko ponavljaš do datuma ali do števila ponovitev.",
+     "izrez": [
+      273,
+      205,
+      507,
+      595
+     ],
+     "oz": []
+    },
+    {
+     "t": "tocka",
+     "st": "✓",
+     "n": "Nedelja *je spet tvoja*",
+     "b": "Urnik je gotov, preden vstaneš s kavča.",
+     "f": "joga"
+    },
+    {
+     "t": "cta",
+     "n": "Konec nedeljskega stresa",
+     "b": "Preizkusi urnik v demu."
+    }
+   ],
+   "opis": "Nedeljski večer in urnik, ki ga je treba narediti za cel teden 😩\n\nV Studiu termine ponoviš, aplikacija pa opozori na konflikte. Nedelja je spet tvoja.\n\nstudio.optisejv.si",
+   "kljucniki": [
+    "#pilatesstudio",
+    "#podjetnica",
+    "#nedelja",
+    "#studiomanager",
+    "#optisejv"
+   ]
+  },
+  {
+   "id": "S270112-19",
+   "datum": "2027-01-12",
+   "ura": "19:00",
+   "steber": "demo",
+   "naslov": "Zdravstvena izjava",
+   "glasba": "studio-jutro",
+   "mapa": "1900-zdravstvena-izjava",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Stranka ima *težave s hrbtenico*. Veš to?",
+     "p": "Preden pride na prvo vadbo?",
+     "f": "stopala"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Izjava *ob prvi pridružitvi*",
+     "b": "Če vrsta vadbe zahteva izjavo, jo stranka izpolni sama.",
+     "f": "zvezek"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Podatki so *ločeni od profila*",
+     "b": "Zdravstveni podatki imajo strožja pravila dostopa.",
+     "f": "laptop"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Inštruktor ve, *kaj mora vedeti*",
+     "b": "Lastnik odloči, kdo vidi kaj. Administrator ne vidi vsega.",
+     "f": "pilates"
+    },
+    {
+     "t": "seznam",
+     "n": "Vsaka privolitev je",
+     "tocke": [
+      "časovno zabeležena",
+      "vezana na različico besedila",
+      "stranka jo lahko umakne"
+     ],
+     "f": "rastline"
+    },
+    {
+     "t": "cta",
+     "n": "Skrbno z občutljivimi podatki",
+     "b": "Studio ima vgrajeno varstvo."
+    }
+   ],
+   "opis": "Zdravstvena izjava stranke pilatesa ni formalnost 🩺\n\nStudio jo lahko zahteva ob pridružitvi. Podatki so ločeni od profila, privolitve pa zabeležene s časom in različico.\n\nstudio.optisejv.si",
+   "kljucniki": [
+    "#pilatesstudio",
+    "#zdravstvenaizjava",
+    "#gdpr",
+    "#studiomanager",
+    "#optisejv"
+   ]
+  },
+  {
+   "id": "S270113-19",
+   "datum": "2027-01-13",
+   "ura": "19:00",
+   "steber": "nasvet",
+   "naslov": "Kako določiti ceno paketa",
+   "glasba": "studio-mirno",
+   "mapa": "1900-kako-dolociti-ceno-paketa",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Koliko naj stane *10 obiskov*?",
+     "p": "Tri napake pri ceni paketa.",
+     "f": "denar"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Cena *brez izračuna*",
+     "b": "Najprej izračunaj, koliko te stane ena vadba: inštruktor, prostor, oprema.",
+     "f": "zvezek"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Paket *je cenejši od posamezne*",
+     "b": "Ampak ne za več kot 25 do 30 odstotkov, sicer učiš stranke čakati.",
+     "f": "pilates"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Brez *veljavnosti*",
+     "b": "Paket brez roka je za studio nepredvidljiv. Določi veljavnost.",
+     "f": "kava"
+    },
+    {
+     "t": "seznam",
+     "n": "V Studiu za paket nastaviš",
+     "tocke": [
+      "naziv in ceno",
+      "število obiskov",
+      "veljavnost in dovoljene vadbe"
+     ],
+     "f": "laptop"
+    },
+    {
+     "t": "cta",
+     "n": "Cena, ki se izide",
+     "b": "Izračunaj tudi z orodjem na portalu."
+    }
+   ],
+   "opis": "Cena paketa ni občutek 🧮\n\n1️⃣ Najprej izračunaj stroške ene vadbe\n2️⃣ Paket naj bo cenejši, ne preveč\n3️⃣ Vedno nastavi veljavnost\n\nV Studiu paket določiš z ceno, številom obiskov in veljavnostjo.",
+   "kljucniki": [
+    "#pilatesstudio",
+    "#cenapaketa",
+    "#studiomanager",
+    "#podjetnistvo",
+    "#optisejv"
+   ]
+  },
+  {
+   "id": "S270115-19",
+   "datum": "2027-01-15",
+   "ura": "19:00",
+   "steber": "instruktor",
+   "naslov": "Moj urnik v koledarju",
+   "glasba": "studio-energija",
+   "mapa": "1900-moj-urnik-v-koledarju",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Urnik inštruktorice je *v telefonu*",
+     "p": "V isti aplikaciji, v kateri že imaš koledar.",
+     "f": "telefon"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "*Naročnina* na koledar",
+     "b": "V profilu dobiš povezavo, ki jo dodaš v Google ali Apple koledar.",
+     "f": "laptop"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Termini *se posodabljajo sami*",
+     "b": "Spremeni se ura ali prostor? V koledarju se spremeni tudi tebi.",
+     "f": "kava"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Brez *dvojnih vnosov*",
+     "b": "Nič prepisovanja, nič spraševanja v pogovoru.",
+     "f": "pilates"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "studio-zaslon",
+     "n": "Tvoje ure *so tudi pri roki*",
+     "b": "Vidiš, koliko vadb si vodila in koliko ur je zapisanih.",
+     "izrez": [
+      0,
+      540,
+      240,
+      120
+     ],
+     "oz": [
+      [
+       16,
+       580,
+       207,
+       46
+      ]
+     ]
+    },
+    {
+     "t": "cta",
+     "n": "Za inštruktorje brez zmede",
+     "b": "Preizkusi kot inštruktor v demu."
+    }
+   ],
+   "opis": "Inštruktorica, ki ne ve, kdaj vodi vadbo, je neprijetna za vse 🗓️\n\nV Studiu se naročiš na svoj urnik v koledarju telefona. Če se čas spremeni, se spremeni tudi v koledarju.\n\nstudio.optisejv.si",
+   "kljucniki": [
+    "#pilatesinstruktor",
+    "#koledar",
+    "#pilates",
+    "#studiomanager",
+    "#optisejv"
+   ]
+  },
+  {
+   "id": "S270117-19",
+   "datum": "2027-01-17",
+   "ura": "19:00",
+   "steber": "demo",
+   "naslov": "Uvoz strank iz Excela",
+   "glasba": "studio-jutro",
+   "mapa": "1900-uvoz-strank-iz-excela",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Imaš *300 strank* v Excelu?",
+     "p": "Prenesi jih v Studio v nekaj minutah.",
+     "f": "zvezek"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Naloži *datoteko*",
+     "b": "CSV ali Excel: ime, priimek, e-pošta, telefon.",
+     "f": "laptop"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Dodaj *pakete in obiske*",
+     "b": "Vsaka stranka ohrani preostale obiske in veljavnost.",
+     "f": "recepcija"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Stranka se *poveže ob registraciji*",
+     "b": "Z istim e-naslovom se kartica poveže z njenim računom.",
+     "f": "telefon"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "studio-zaslon",
+     "n": "Vsak uvoz *ima zapis*",
+     "b": "Vidiš, kdo je uvoz izvedel in kdaj.",
+     "izrez": [
+      944,
+      350,
+      456,
+      550
+     ],
+     "oz": [
+      [
+       964,
+       420,
+       420,
+       80
+      ]
+     ]
+    },
+    {
+     "t": "cta",
+     "n": "Prehod brez izgub",
+     "b": "Podatki so tvoji."
+    }
+   ],
+   "opis": "Selitev iz Excela v Studio ne pomeni, da začneš znova 📥\n\nUvoziš stranke, njihove pakete in preostale obiske. Ko se stranka registrira z istim e-naslovom, se kartica poveže z njenim računom.\n\nstudio.optisejv.si",
+   "kljucniki": [
+    "#pilatesstudio",
+    "#excel",
+    "#uvoz",
+    "#studiomanager",
+    "#optisejv"
+   ]
+  },
+  {
+   "id": "S270118-19",
+   "datum": "2027-01-18",
+   "ura": "19:00",
+   "steber": "praznik",
+   "naslov": "Modri ponedeljek",
+   "glasba": "studio-lofi",
+   "mapa": "1900-modri-ponedeljek",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "*Modri ponedeljek*: najbolj žalosten dan?",
+     "p": "Pravijo, da je tretji ponedeljek v januarju tak.",
+     "f": "zima"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Dan, ko *se stranke težko zberejo*",
+     "b": "Mrzlo, temno, januar. Vadba je zadnje, kar jim pride na misel.",
+     "f": "zima2"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Ti jim daš *razlog*",
+     "b": "Ponudi jutranjo vadbo ob kavi ali večerno ob sveči.",
+     "f": "kava"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Odpri *dodatne termine*",
+     "b": "Če so večerni polni, dodaj ob 20.00 in čakalna lista bo hvaležna.",
+     "f": "pilates"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "studio-urnik",
+     "n": "Nov termin *je dodan v sekundah*",
+     "b": "Z gumbom Nov termin.",
+     "izrez": [
+      1020,
+      50,
+      145,
+      55
+     ],
+     "oz": [
+      [
+       1025,
+       55,
+       135,
+       45
+      ]
+     ]
+    },
+    {
+     "t": "cta",
+     "n": "Pripravi vadbo za modri ponedeljek",
+     "b": "Preizkusi v demu."
+    }
+   ],
+   "opis": "Danes naj bi bil najbolj modri dan v letu 💙 (pravijo)\n\nIn zato je prav, da imaš na urniku vadbo, ob kateri se bodo stranke počutile bolje.\n\nstudio.optisejv.si",
+   "kljucniki": [
+    "#modriponedeljek",
+    "#pilates",
+    "#pilatesstudio",
+    "#studiomanager",
+    "#optisejv"
+   ],
+   "praznik": "Modri ponedeljek"
+  },
+  {
+   "id": "S270119-19",
+   "datum": "2027-01-19",
+   "ura": "19:00",
+   "steber": "lastnica",
+   "naslov": "Neprihodi",
+   "glasba": "studio-energija",
+   "mapa": "1900-neprihodi",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Stranka se *ni pojavila*. Spet.",
+     "p": "Prosto mesto, ki bi ga lahko imela druga.",
+     "f": "reformer"
+    },
+    {
+     "t": "seznam",
+     "n": "Neprihod stane",
+     "tocke": [
+      "mesto, ki ga je pustila prazno",
+      "obisk iz paketa",
+      "živce lastnice"
+     ],
+     "f": "dvorana",
+     "minus": true
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Jasno *pravilo*",
+     "b": "Če se stranka ne odjavi do roka, se obisk porabi.",
+     "f": "zvezek"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "*Opomnik* pred vadbo",
+     "b": "Stranka dobi opomnik po e-pošti dan prej.",
+     "f": "telefon"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "studio-prisotnost",
+     "n": "Neprihod *označi inštruktorica*",
+     "b": "En dotik, obisk se porabi po pravilih.",
+     "izrez": [
+      20,
+      560,
+      400,
+      180
+     ],
+     "oz": [
+      [
+       216,
+       650,
+       160,
+       50
+      ]
+     ]
+    },
+    {
+     "t": "cta",
+     "n": "Manj praznih mest",
+     "b": "Pravila nastaviš ti."
+    }
+   ],
+   "opis": "Neprihodi so skrita izguba vsakega studia 💸\n\nJasno pravilo, opomnik po e-pošti in označevanje neprihoda v telefonu. Obisk se porabi po pravilih, ki jih nastaviš ti.\n\nstudio.optisejv.si",
+   "kljucniki": [
+    "#neprihod",
+    "#pilatesstudio",
+    "#studiomanager",
+    "#podjetnica",
+    "#optisejv"
+   ]
+  },
+  {
+   "id": "S270121-19",
+   "datum": "2027-01-21",
+   "ura": "19:00",
+   "steber": "demo",
+   "naslov": "Pravila odpovedi",
+   "glasba": "studio-jutro",
+   "mapa": "1900-pravila-odpovedi",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Stranka odpove *eno uro prej*. Kaj zdaj?",
+     "p": "Pravilo naj odloči namesto tebe.",
+     "f": "voda"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Rok *za brezplačno odpoved*",
+     "b": "Na primer 12 ur pred vadbo. Prikazan je pri vsaki rezervaciji.",
+     "f": "zvezek"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Pozna odpoved *ima posledico*",
+     "b": "Obisk se porabi, obdrži ali stranka dobi opozorilo.",
+     "f": "pilates"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Neprihod *je drugačen*",
+     "b": "Zanj nastaviš svoje pravilo.",
+     "f": "reformer"
+    },
+    {
+     "t": "seznam",
+     "n": "Nastaviš za studio",
+     "tocke": [
+      "rok odpovedi",
+      "pozna odpoved",
+      "neprihod"
+     ],
+     "f": "rastline"
+    },
+    {
+     "t": "cta",
+     "n": "Nič več prepirov",
+     "b": "Pravilo velja za vse enako."
+    }
+   ],
+   "opis": "Kdo je kriv, če stranka odpove eno uro pred vadbo? Pravilo 📏\n\nV nastavitvah studia določiš rok odpovedi, kaj se zgodi ob pozni odpovedi in kaj ob neprihodu. Studio vsem pove isto.\n\nstudio.optisejv.si",
+   "kljucniki": [
+    "#pravilaodpovedi",
+    "#pilatesstudio",
+    "#studiomanager",
+    "#pilates",
+    "#optisejv"
+   ]
+  },
+  {
+   "id": "S270122-19",
+   "datum": "2027-01-22",
+   "ura": "19:00",
+   "steber": "stranka",
+   "naslov": "Moj paket",
+   "glasba": "studio-vecer",
+   "mapa": "1900-moj-paket",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Koliko obiskov *imam še*?",
+     "p": "Ne sprašuj. Poglej v telefonu.",
+     "f": "telefon"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Profil *pokaže pakete*",
+     "b": "Preostali obiski in veljavnost.",
+     "f": "kava"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "studio-rezervacije",
+     "n": "Paket je *na dnu seznama rezervacij*",
+     "b": "Vidiš, koliko vadb še imaš.",
+     "izrez": [
+      0,
+      780,
+      436,
+      150
+     ],
+     "oz": []
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Opozorilo *pred iztekom*",
+     "b": "Paket, ki se izteka, ne bo presenečenje.",
+     "f": "zvezek"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Zamrzni, *če si bolna*",
+     "b": "Če studio omogoča, paket zamrzneš in ne izgubiš obiskov.",
+     "f": "joga"
+    },
+    {
+     "t": "cta",
+     "n": "Kontrola je tvoja",
+     "b": "Preizkusi kot stranka."
+    }
+   ],
+   "opis": "Koliko obiskov imaš še v paketu? 🧾\n\nV Studiu vidiš preostale obiske in veljavnost v profilu. Brez spraševanja trenerke.\n\nstudio.optisejv.si",
+   "kljucniki": [
+    "#pilates",
+    "#paketvadb",
+    "#pilatesstudio",
+    "#stranka",
+    "#optisejv"
+   ]
+  },
+  {
+   "id": "S270124-11",
+   "datum": "2027-01-24",
+   "ura": "11:00",
+   "steber": "praznik",
+   "naslov": "Dan izobraževanja",
+   "glasba": "studio-mirno",
+   "mapa": "1100-dan-izobrazevanja",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "24. januar: *dan izobraževanja*",
+     "p": "Tudi inštruktorji se učijo.",
+     "f": "knjiga"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Vsak inštruktor *ima kompetence*",
+     "b": "Reformer, pilates na blazini, barre. Vsak zna to, kar zna.",
+     "f": "pilates"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Studio *opozori*, če jih ni",
+     "b": "Nov termin s pravo vrsto vadbe, a brez kompetence? Dobiš opozorilo.",
+     "f": "reformer"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Zamenjava *pomeni pravi izbor*",
+     "b": "Predlogi zamenjave upoštevajo kompetence in proste termine.",
+     "f": "kava"
+    },
+    {
+     "t": "cta",
+     "n": "Pravi inštruktor za pravo vadbo",
+     "b": "Studio pazi namesto tebe."
+    }
+   ],
+   "opis": "24. januar je mednarodni dan izobraževanja 📚\n\nV Studiu ima vsak inštruktor kompetence, aplikacija pa te opozori, če mu daš vadbo, ki je še ne vodi.\n\nstudio.optisejv.si",
+   "kljucniki": [
+    "#danizobrazevanja",
+    "#pilatesinstruktor",
+    "#pilates",
+    "#studiomanager",
+    "#optisejv"
+   ],
+   "praznik": "Mednarodni dan izobraževanja"
+  },
+  {
+   "id": "S270126-19",
+   "datum": "2027-01-26",
+   "ura": "19:00",
+   "steber": "nasvet",
+   "naslov": "Kdaj je studio prazen",
+   "glasba": "studio-lofi",
+   "mapa": "1900-kdaj-je-studio-prazen",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Kdaj je tvoj studio *najbolj prazen*?",
+     "p": "Če veš, ga lahko napolniš.",
+     "f": "dvorana2"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Poglej *zasedenost*",
+     "b": "Pri vsakem terminu vidiš, koliko mest je zasedenih.",
+     "f": "reformer"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Najšibkejši *termini*",
+     "b": "Zjutraj med tednom? Popoldan v petek? Poišči vzorec.",
+     "f": "zvezek"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Spremeni *eno stvar*",
+     "b": "Zamenjaj ime vadbe, uro ali inštruktorja in spremljaj dva tedna.",
+     "f": "kava"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "studio-pregled",
+     "n": "Zasedenost *je na pregledu*",
+     "b": "Vsaka vadba ima merilo prijavljenih.",
+     "izrez": [
+      275,
+      318,
+      500,
+      480
+     ],
+     "oz": [
+      [
+       620,
+       395,
+       140,
+       20
+      ]
+     ]
+    },
+    {
+     "t": "cta",
+     "n": "Odločaj po številkah",
+     "b": "Ne po občutku."
+    }
+   ],
+   "opis": "Prazne termine opaziš, če jih primerjaš 📊\n\n1️⃣ Poglej zasedenost\n2️⃣ Poišči najšibkejše termine\n3️⃣ Spremeni eno stvar naenkrat\n\nStudio ti pokaže zasedenost vsake vadbe.",
+   "kljucniki": [
+    "#pilatesstudio",
+    "#zasedenost",
+    "#studiomanager",
+    "#podjetnica",
+    "#optisejv"
+   ]
+  },
+  {
+   "id": "S270127-19",
+   "datum": "2027-01-27",
+   "ura": "19:00",
+   "steber": "vprasanje",
+   "naslov": "Koliko stane in ali rabim kartico",
+   "glasba": "studio-jutro",
+   "mapa": "1900-koliko-stane-in-ali-rabim-kartico",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "»Koliko stane? *Rabim kartico?*«",
+     "p": "Najpogostejši vprašanji lastnic studiev.",
+     "f": "recepcija"
+    },
+    {
+     "t": "stat",
+     "stat": "30",
+     "n": "dni brezplačno, brez kartice",
+     "b": "Studio ustvariš sam, nič ne plačaš, dokler ne veš, da ti paše.",
+     "nad": "Brez tveganja",
+     "f": "joga"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Demo *brez prijave*",
+     "b": "Preklopiš med vlogami in vse preizkusiš.",
+     "f": "laptop"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Podatke *uvoziš*",
+     "b": "Stranke in pakete iz Excela.",
+     "f": "zvezek"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Če ne *ustreza*, odideš",
+     "b": "Podatke izvoziš in greš.",
+     "f": "kava"
+    },
+    {
+     "t": "cta",
+     "n": "Preizkusi brez tveganja",
+     "b": "Odpri demo."
+    }
+   ],
+   "opis": "Koliko stane in ali rabim kartico? 🤔\n\n30 dni brezplačno, brez kartice. Poleg tega je na voljo demo brez prijave.\n\nstudio.optisejv.si",
+   "kljucniki": [
+    "#pilatesstudio",
+    "#studiomanager",
+    "#brezplacno",
+    "#demo",
+    "#optisejv"
+   ]
+  },
+  {
+   "id": "S270129-19",
+   "datum": "2027-01-29",
+   "ura": "19:00",
+   "steber": "demo",
+   "naslov": "Vrste vadb",
+   "glasba": "studio-energija",
+   "mapa": "1900-vrste-vadb",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Pilates na blazini, reformer, barre. *Kako jih urediš?*",
+     "p": "Vsaka ima svoja pravila.",
+     "f": "barre"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Vsaka vadba *ima svojo vrsto*",
+     "b": "Trajanje, kapaciteta, cena in barva v koledarju.",
+     "f": "reformer"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Pravila *po vrsti*",
+     "b": "Ali zahteva zdravstveno izjavo, ali je uvodna, ali je individualna.",
+     "f": "zvezek"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Arhiviranje *namesto brisanja*",
+     "b": "Nehaš ponujati vadbo? Stare termine ohraniš.",
+     "f": "kava"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "studio-zaslon",
+     "n": "Vrste vadb *imaš v meniju*",
+     "b": "Pregled vsega, kar ponujaš.",
+     "izrez": [
+      0,
+      470,
+      240,
+      120
+     ],
+     "oz": [
+      [
+       16,
+       490,
+       207,
+       36
+      ]
+     ]
+    },
+    {
+     "t": "cta",
+     "n": "Vsaka vadba, vsa pravila",
+     "b": "Preizkusi v demu."
+    }
+   ],
+   "opis": "Pilates na blazini, reformer, barre, individualna vadba ✨\n\nVsaka vrsta ima v Studiu trajanje, kapaciteto, ceno in barvo. Vrste, ki jih ne ponujaš več, arhiviraš namesto brišeš.\n\nstudio.optisejv.si",
+   "kljucniki": [
+    "#pilates",
+    "#reformer",
+    "#barre",
+    "#studiomanager",
+    "#optisejv"
+   ]
+  },
+  {
+   "id": "S270130-11",
+   "datum": "2027-01-30",
+   "ura": "11:00",
+   "steber": "resnica",
+   "naslov": "Aplikacija je za velike studie",
+   "glasba": "studio-mirno",
+   "mapa": "1100-aplikacija-je-za-velike-studie",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "»Aplikacija je za *velike studie*«",
+     "p": "Mit ali resnica?",
+     "f": "dvorana"
+    },
+    {
+     "t": "tocka",
+     "st": "MIT",
+     "n": "Majhen studio *ne rabi sistema*",
+     "b": "Pri štirih vadbah na teden gre še v zvezek.",
+     "f": "zvezek"
+    },
+    {
+     "t": "tocka",
+     "st": "RESNICA",
+     "n": "Majhen studio *rabi sistem bolj*",
+     "b": "Lastnica je tudi inštruktorica, blagajničarka in recepcija.",
+     "f": "kava"
+    },
+    {
+     "t": "tocka",
+     "st": "PREDNOST",
+     "n": "*Ni treba*, da si velik",
+     "b": "Studio se prilagodi: en inštruktor ali deset.",
+     "f": "joga"
+    },
+    {
+     "t": "cta",
+     "n": "Začni majhen, rasti mirno",
+     "b": "Studio raste s tabo."
+    }
+   ],
+   "opis": "Majhen studio rabi sistem bolj kot velik 🌱\n\nTi si hkrati inštruktorica, recepcija in blagajna. Tvoj čas je najdražja stvar.\n\nstudio.optisejv.si",
+   "kljucniki": [
+    "#pilatesstudio",
+    "#malistudio",
+    "#mitiliresnica",
+    "#podjetnica",
+    "#optisejv"
+   ]
+  },
+  {
+   "id": "S270131-19",
+   "datum": "2027-01-31",
+   "ura": "19:00",
+   "steber": "praznik",
+   "naslov": "31. dan, mesečni pregled",
+   "glasba": "studio-vecer",
+   "mapa": "1900-31-dan-mesecni-pregled",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "31. januar. *Kaj je pokazal mesec?*",
+     "p": "Pet stvari, ki jih preveriš ob koncu meseca.",
+     "f": "zvezek"
+    },
+    {
+     "t": "seznam",
+     "n": "Mesečni pregled",
+     "tocke": [
+      "koliko novih strank",
+      "kateri termini so bili polni",
+      "kateri paketi se iztečejo",
+      "izplačila inštruktorjev"
+     ],
+     "f": "laptop"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "studio-pregled",
+     "n": "Vse to *je na pregledu*",
+     "b": "Termini, stranke in paketi, ki se iztečejo.",
+     "izrez": [
+      275,
+      178,
+      880,
+      117
+     ],
+     "oz": [
+      [
+       275,
+       178,
+       880,
+       117
+      ]
+     ]
+    },
+    {
+     "t": "tocka",
+     "st": "✓",
+     "n": "Februar *začneš s podatki*",
+     "b": "Ne z občutkom.",
+     "f": "jutro"
+    },
+    {
+     "t": "cta",
+     "n": "Mesec zaključi mirno",
+     "b": "Aplikacija zbere vse."
+    }
+   ],
+   "opis": "31. januar, čas za mesečni pregled 📅\n\nNove stranke, polni termini, paketi, ki se iztečejo, in izplačila inštruktorjev. Vse na enem mestu.\n\nstudio.optisejv.si",
+   "kljucniki": [
+    "#mesecnipregled",
+    "#pilatesstudio",
+    "#studiomanager",
+    "#januar",
+    "#optisejv"
+   ],
+   "praznik": "31. dan v letu"
+  }
+ ]
+}

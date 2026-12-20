@@ -1,0 +1,1711 @@
+{
+ "mesec": "youtube-shorts",
+ "objave": [
+  {
+   "id": "S261223-19",
+   "datum": "2026-12-23",
+   "ura": "19:00",
+   "steber": "lastnica",
+   "naslov": "Vodenje pilates, joga ali barre studia",
+   "glasba": "studio-prazniki",
+   "mapa": "1900-vodenje-pilates-joga-ali-barre-studia",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Kako *voditi studio*, da teče sam?",
+     "p": "Vodnik za studie z do deset inštruktorji.",
+     "f": "dvorana",
+     "nad": "VODNIK"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "En vir resnice",
+     "b": "Urnik, stranke in obiski na enem mestu.",
+     "f": "dvorana"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Stranke rezervirajo same",
+     "b": "Ti vidiš le izjeme.",
+     "f": "dvorana"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Pravila zapisana",
+     "b": "Enaka za vse.",
+     "f": "dvorana"
+    },
+    {
+     "t": "stat",
+     "stat": "6",
+     "n": "urnik, rezervacije, paketi, pravila, stranke, ure",
+     "b": "Vodnik jih opiše po vrsti.",
+     "nad": "Področij vodenja studia",
+     "f": "dvorana"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "studio-zaslon",
+     "n": "Pregled lastnice v Studiu",
+     "b": "Vse, kar potrebuje pozornost, na enem mestu.",
+     "izrez": [
+      0,
+      0,
+      1440,
+      900
+     ],
+     "oz": []
+    },
+    {
+     "t": "cta",
+     "n": "Preberi celoten članek",
+     "b": "Portal OptiSejv, razdelek Studio: vodenje pilates studia",
+     "cta": "portal.optisejv.si/studio"
+    }
+   ],
+   "opis": "Kako voditi studio, da teče sam? Rezervacije v sporočilih, urnik v Excelu in obiski na papirju pomenijo več različic istega podatka. Vodnik na portalu OptiSejv: https://portal.optisejv.si/studio/vodnik/vodenje-pilates-studia\nStudio za pilates, jogo in barre: studio.optisejv.si, 30 dni brezplačno, brez kartice.",
+   "kljucniki": [
+    "#pilatesstudio",
+    "#vodenjestudia",
+    "#studio",
+    "#podjetnistvo",
+    "#optisejv",
+    "#shorts"
+   ],
+   "povezava": "https://portal.optisejv.si/studio/vodnik/vodenje-pilates-studia",
+   "vrsta": "vodnik"
+  },
+  {
+   "id": "S261230-19",
+   "datum": "2026-12-30",
+   "ura": "19:00",
+   "steber": "lastnica",
+   "naslov": "Kako zmanjšati neprihode na vadbe",
+   "glasba": "studio-energija",
+   "mapa": "1900-kako-zmanjsati-neprihode-na-vadbe",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Prazno mesto na *polni vadbi*",
+     "p": "Dvojna izguba. Sedem ukrepov proti neprihodom.",
+     "f": "skupina",
+     "nad": "ČLANEK"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Opomnik dan prej",
+     "b": "Z gumbom za odpoved.",
+     "f": "skupina"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Odpoved z enim klikom",
+     "b": "Brez klica in razlage.",
+     "f": "dvorana"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Čakalna lista",
+     "b": "Mesto zapolni sama.",
+     "f": "skupina"
+    },
+    {
+     "t": "stat",
+     "stat": "1 klik",
+     "n": "nato uvedi posledice",
+     "b": "Težja odpoved pomeni več neprihodov.",
+     "nad": "Najprej olajšaj odpoved",
+     "f": "skupina"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "studio-rezervacije",
+     "n": "Stranka vidi rezervacije in rok odpovedi",
+     "b": "Opomnik in odpoved v enem koraku.",
+     "izrez": [
+      0,
+      70,
+      436,
+      560
+     ],
+     "oz": []
+    },
+    {
+     "t": "cta",
+     "n": "Preberi celoten članek",
+     "b": "Portal OptiSejv, razdelek Studio: manj neprihodov na vadbe",
+     "cta": "portal.optisejv.si/studio"
+    }
+   ],
+   "opis": "Prazno mesto na polni vadbi Večina neprihodov ni namerna: stranka pozabi ali ji je odpoved preveč zapletena. Članek na portalu OptiSejv: https://portal.optisejv.si/studio/clanki/manj-neprihodov-na-vadbe\nStudio za pilates, jogo in barre: studio.optisejv.si, 30 dni brezplačno, brez kartice.",
+   "kljucniki": [
+    "#pilatesstudio",
+    "#neprihodi",
+    "#rezervacije",
+    "#cakalnalista",
+    "#optisejv",
+    "#shorts"
+   ],
+   "povezava": "https://portal.optisejv.si/studio/clanki/manj-neprihodov-na-vadbe",
+   "vrsta": "clanek"
+  },
+  {
+   "id": "S270106-19",
+   "datum": "2027-01-06",
+   "ura": "19:00",
+   "steber": "nasvet",
+   "naslov": "Kalkulator cene paketa za vadbe",
+   "glasba": "studio-jutro",
+   "mapa": "1900-kalkulator-cene-paketa-za-vadbe",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Koliko stane *en obisk* v tvojem studiu?",
+     "p": "Izračunaj ceno obiska, karte in neomejene vadbe.",
+     "f": "pilates",
+     "nad": "BREZPLAČNO ORODJE"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Strošek vadbe",
+     "b": "Deli ga s številom udeležencev.",
+     "f": "pilates"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Marža",
+     "b": "Cena obiska = strošek ÷ (1 − marža).",
+     "f": "dvorana"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Karta za 10",
+     "b": "Preveri, da popust ne gre pod strošek.",
+     "f": "pilates"
+    },
+    {
+     "t": "stat",
+     "stat": "9,81 €",
+     "n": "na obisk pri 8 udeležencih",
+     "b": "Strošek vadbe 60 €, marža 35 %, popust na karti.",
+     "nad": "Primer: karta za 10 obiskov",
+     "f": "pilates"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "portal-kalkulator-cene-paketa",
+     "n": "Orodje na portalu",
+     "b": "Vpiši svoje številke. Brez prijave.",
+     "izrez": null,
+     "oz": []
+    },
+    {
+     "t": "cta",
+     "n": "Izračunaj za svoj studio",
+     "b": "Portal OptiSejv, razdelek Studio: kalkulator cene paketa",
+     "cta": "portal.optisejv.si/studio"
+    }
+   ],
+   "opis": "Koliko stane en obisk v tvojem studiu? Cene paketov pogosto določimo po občutku, ne po stroških ene vadbe. Brezplačno orodje na portalu OptiSejv: https://portal.optisejv.si/studio/orodja/kalkulator-cene-paketa\nStudio za pilates, jogo in barre: studio.optisejv.si, 30 dni brezplačno, brez kartice.",
+   "kljucniki": [
+    "#pilatesstudio",
+    "#cenapaketa",
+    "#vodenjestudia",
+    "#studiotips",
+    "#optisejv",
+    "#shorts"
+   ],
+   "povezava": "https://portal.optisejv.si/studio/orodja/kalkulator-cene-paketa",
+   "vrsta": "orodje"
+  },
+  {
+   "id": "S270113-19",
+   "datum": "2027-01-13",
+   "ura": "19:00",
+   "steber": "lastnica",
+   "naslov": "Urnik studia brez prekrivanj",
+   "glasba": "studio-energija",
+   "mapa": "1900-urnik-studia-brez-prekrivanj",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Dve vadbi, *ena dvorana*?",
+     "p": "Pet korakov do urnika brez prekrivanj.",
+     "f": "dvorana",
+     "nad": "ČLANEK"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Termin se ponavlja",
+     "b": "Vnesi ga enkrat.",
+     "f": "dvorana"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Tri prekrivanja",
+     "b": "Inštruktor, prostor, naprava.",
+     "f": "dvorana"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Najprej polni termini",
+     "b": "Ob 7., 17.30 in 19.",
+     "f": "dvorana"
+    },
+    {
+     "t": "stat",
+     "stat": "3",
+     "n": "inštruktor, prostor in naprava",
+     "b": "Med vadbama v dvorani pusti čas za prehod.",
+     "nad": "Vrste prekrivanj",
+     "f": "dvorana"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "studio-urnik",
+     "n": "Tedenski urnik v Studiu",
+     "b": "Inštruktor, prostor in zasedenost vsake vadbe.",
+     "izrez": [
+      273,
+      205,
+      507,
+      595
+     ],
+     "oz": []
+    },
+    {
+     "t": "cta",
+     "n": "Preberi celoten članek",
+     "b": "Portal OptiSejv, razdelek Studio: urnik brez prekrivanj",
+     "cta": "portal.optisejv.si/studio"
+    }
+   ],
+   "opis": "Dve vadbi, ena dvorana? Urnik v preglednici ne opozori na prekrivanje, dokler ne pridejo stranke. Članek na portalu OptiSejv: https://portal.optisejv.si/studio/clanki/urnik-brez-prekrivanj\nStudio za pilates, jogo in barre: studio.optisejv.si, 30 dni brezplačno, brez kartice.",
+   "kljucniki": [
+    "#pilatesstudio",
+    "#urnik",
+    "#vodenjestudia",
+    "#studiotips",
+    "#optisejv",
+    "#shorts"
+   ],
+   "povezava": "https://portal.optisejv.si/studio/clanki/urnik-brez-prekrivanj",
+   "vrsta": "clanek"
+  },
+  {
+   "id": "S270120-19",
+   "datum": "2027-01-20",
+   "ura": "19:00",
+   "steber": "lastnica",
+   "naslov": "Pravila odpovedi rezervacije",
+   "glasba": "studio-mirno",
+   "mapa": "1900-pravila-odpovedi-rezervacije",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Odpoved ob *22h zvečer*",
+     "p": "Kakšna pravila potrebuje tvoj studio?",
+     "f": "recepcija",
+     "nad": "ČLANEK"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Rok odpovedi",
+     "b": "12 ur za večino skupin, 24 za naprave.",
+     "f": "recepcija"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Posledica",
+     "b": "Pozna odpoved in neprihod porabita obisk.",
+     "f": "dvorana"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Čakalna lista",
+     "b": "Mesto dobi prvi v vrsti.",
+     "f": "recepcija"
+    },
+    {
+     "t": "stat",
+     "stat": "12 ur",
+     "n": "za brezplačno odpoved",
+     "b": "Za reformer pogosto 24 ur.",
+     "nad": "Običajen rok",
+     "f": "recepcija"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "studio-rezervacije",
+     "n": "Čakalna lista v aplikaciji",
+     "b": "Stranka se vpiše z enim klikom.",
+     "izrez": [
+      0,
+      600,
+      436,
+      250
+     ],
+     "oz": [
+      [
+       146,
+       738,
+       224,
+       48
+      ]
+     ]
+    },
+    {
+     "t": "cta",
+     "n": "Preberi celoten članek",
+     "b": "Portal OptiSejv, razdelek Studio: pravila odpovedi rezervacije",
+     "cta": "portal.optisejv.si/studio"
+    }
+   ],
+   "opis": "Odpoved ob 22h zvečer Brez jasnega pravila vsak izjemni primer postane pogajanje. Članek na portalu OptiSejv: https://portal.optisejv.si/studio/clanki/pravila-odpovedi-rezervacije\nStudio za pilates, jogo in barre: studio.optisejv.si, 30 dni brezplačno, brez kartice.",
+   "kljucniki": [
+    "#pilatesstudio",
+    "#pravilaodpovedi",
+    "#cakalnalista",
+    "#vodenjestudia",
+    "#optisejv",
+    "#shorts"
+   ],
+   "povezava": "https://portal.optisejv.si/studio/clanki/pravila-odpovedi-rezervacije",
+   "vrsta": "clanek"
+  },
+  {
+   "id": "S270127-19",
+   "datum": "2027-01-27",
+   "ura": "19:00",
+   "steber": "lastnica",
+   "naslov": "Kalkulator izplačila inštruktorja",
+   "glasba": "studio-lofi",
+   "mapa": "1900-kalkulator-izplacila-instruktorja",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Kako plačati *inštruktorja* pošteno?",
+     "p": "Tri modeli, ena številka.",
+     "f": "joga",
+     "nad": "BREZPLAČNO ORODJE"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Na uro",
+     "b": "Predvidljivo in preprosto.",
+     "f": "joga"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Na vadbo",
+     "b": "Fiksen znesek za izvedeno vadbo.",
+     "f": "dvorana"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Delež prihodka",
+     "b": "Nagradi polne vadbe.",
+     "f": "joga"
+    },
+    {
+     "t": "stat",
+     "stat": "1.019 €",
+     "n": "pri deležu 35 % prihodka",
+     "b": "Na uro 645 €, na vadbo 800 €.",
+     "nad": "Primer: 32 vadb na mesec",
+     "f": "joga"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "portal-kalkulator-izplacila-instruktorja",
+     "n": "Orodje na portalu",
+     "b": "Vpiši svoje številke. Brez prijave.",
+     "izrez": null,
+     "oz": []
+    },
+    {
+     "t": "cta",
+     "n": "Izračunaj za svoj studio",
+     "b": "Portal OptiSejv, razdelek Studio: kalkulator izplacila instruktorja",
+     "cta": "portal.optisejv.si/studio"
+    }
+   ],
+   "opis": "Kako plačati inštruktorja pošteno? Težko je primerjati, kaj inštruktorju pripada pri uri, vadbi ali deležu. Brezplačno orodje na portalu OptiSejv: https://portal.optisejv.si/studio/orodja/kalkulator-izplacila-instruktorja\nStudio za pilates, jogo in barre: studio.optisejv.si, 30 dni brezplačno, brez kartice.",
+   "kljucniki": [
+    "#pilatesstudio",
+    "#instruktor",
+    "#placa",
+    "#vodenjestudia",
+    "#optisejv",
+    "#shorts"
+   ],
+   "povezava": "https://portal.optisejv.si/studio/orodja/kalkulator-izplacila-instruktorja",
+   "vrsta": "orodje"
+  },
+  {
+   "id": "S270203-19",
+   "datum": "2027-02-03",
+   "ura": "19:00",
+   "steber": "lastnica",
+   "naslov": "Paketi in karte za vadbe",
+   "glasba": "studio-energija",
+   "mapa": "1900-paketi-in-karte-za-vadbe",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Koliko *paketov* naj ima studio?",
+     "p": "Trije do štirje so dovolj.",
+     "f": "reformer",
+     "nad": "ČLANEK"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Trije do štirje paketi",
+     "b": "Več izbire, več vprašanj.",
+     "f": "reformer"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Cena na obisk pada",
+     "b": "A ne pod tvojo mejo.",
+     "f": "dvorana"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Veljavnost",
+     "b": "Spodbuda k rednemu prihajanju.",
+     "f": "reformer"
+    },
+    {
+     "t": "stat",
+     "stat": "3 mesece",
+     "n": "pomeni približno en obisk na teden",
+     "b": "Predolga veljavnost zmanjša rednost.",
+     "nad": "Karta za 10 obiskov",
+     "f": "reformer"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "studio-pregled",
+     "n": "Paket se izteka",
+     "b": "Opozorilo v pregledu lastnice.",
+     "izrez": [
+      798,
+      700,
+      357,
+      100
+     ],
+     "oz": []
+    },
+    {
+     "t": "cta",
+     "n": "Preberi celoten članek",
+     "b": "Portal OptiSejv, razdelek Studio: paketi in karte za vadbe",
+     "cta": "portal.optisejv.si/studio"
+    }
+   ],
+   "opis": "Koliko paketov naj ima studio? Več izbire pomeni več vprašanj, premalo premišljena cena pa izgubo. Članek na portalu OptiSejv: https://portal.optisejv.si/studio/clanki/paketi-in-karte-za-vadbe\nStudio za pilates, jogo in barre: studio.optisejv.si, 30 dni brezplačno, brez kartice.",
+   "kljucniki": [
+    "#pilatesstudio",
+    "#paketivadb",
+    "#cena",
+    "#vodenjestudia",
+    "#optisejv",
+    "#shorts"
+   ],
+   "povezava": "https://portal.optisejv.si/studio/clanki/paketi-in-karte-za-vadbe",
+   "vrsta": "clanek"
+  },
+  {
+   "id": "S270210-19",
+   "datum": "2027-02-10",
+   "ura": "19:00",
+   "steber": "lastnica",
+   "naslov": "Kalkulator zasedenosti urnika",
+   "glasba": "studio-energija",
+   "mapa": "1900-kalkulator-zasedenosti-urnika",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Koliko denarja *uhaja* prek praznih mest?",
+     "p": "Kalkulator zasedenosti urnika.",
+     "f": "dvorana",
+     "nad": "BREZPLAČNO ORODJE"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Vnesi urnik",
+     "b": "Vadbe, mesta in povprečno število udeležencev.",
+     "f": "dvorana"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Zasedenost",
+     "b": "Primer: 24 vadb, 10 mest, 7 oseb je 70 %.",
+     "f": "dvorana"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Neizkoriščeno",
+     "b": "Vidiš prosta mesta in denar na mesec.",
+     "f": "dvorana"
+    },
+    {
+     "t": "stat",
+     "stat": "70 %",
+     "n": "pomeni 72 prostih mest na teden",
+     "b": "Dobra zasedenost je med 70 in 85 %.",
+     "nad": "Primer: zasedenost urnika",
+     "f": "dvorana"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "portal-kalkulator-zasedenosti-urnika",
+     "n": "Orodje na portalu",
+     "b": "Vpiši svoje številke. Brez prijave.",
+     "izrez": null,
+     "oz": []
+    },
+    {
+     "t": "cta",
+     "n": "Izračunaj za svoj studio",
+     "b": "Portal OptiSejv, razdelek Studio: kalkulator zasedenosti urnika",
+     "cta": "portal.optisejv.si/studio"
+    }
+   ],
+   "opis": "Koliko denarja uhaja prek praznih mest? Prazna mesta so neviden strošek, ker jih ne vidiš na računu. Brezplačno orodje na portalu OptiSejv: https://portal.optisejv.si/studio/orodja/kalkulator-zasedenosti-urnika\nStudio za pilates, jogo in barre: studio.optisejv.si, 30 dni brezplačno, brez kartice.",
+   "kljucniki": [
+    "#pilatesstudio",
+    "#zasedenost",
+    "#urnik",
+    "#vodenjestudia",
+    "#optisejv",
+    "#shorts"
+   ],
+   "povezava": "https://portal.optisejv.si/studio/orodja/kalkulator-zasedenosti-urnika",
+   "vrsta": "orodje"
+  },
+  {
+   "id": "S270217-19",
+   "datum": "2027-02-17",
+   "ura": "19:00",
+   "steber": "instruktor",
+   "naslov": "Nadomeščanje inštruktorja",
+   "glasba": "studio-vecer",
+   "mapa": "1900-nadomescanje-instruktorja",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Inštruktorica zboli ob *6. zjutraj*",
+     "p": "Postopek, ki ga zmore tudi nekdo, ki ni lastnik.",
+     "f": "pilates",
+     "nad": "ČLANEK"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Zapiši znanja vnaprej",
+     "b": "Reformer, nosečniška joga, barre.",
+     "f": "pilates"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Poišči zamenjavo",
+     "b": "Z enakim znanjem in prosto.",
+     "f": "dvorana"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Obvesti stranke",
+     "b": "V istem koraku kot sprememba.",
+     "f": "pilates"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "studio-zaslon",
+     "n": "Vadba brez inštruktorja v pregledu",
+     "b": "Med zadevami, ki zahtevajo pozornost, z gumbom Dodeli.",
+     "izrez": [
+      944,
+      350,
+      456,
+      550
+     ],
+     "oz": []
+    },
+    {
+     "t": "cta",
+     "n": "Preberi celoten članek",
+     "b": "Portal OptiSejv, razdelek Studio: nadomescanje instruktorja",
+     "cta": "portal.optisejv.si/studio"
+    }
+   ],
+   "opis": "Inštruktorica zboli ob 6. zjutraj Brez zapisanih znanj in razpoložljivosti je iskanje zamenjave serija klicev. Članek na portalu OptiSejv: https://portal.optisejv.si/studio/clanki/nadomescanje-instruktorja\nStudio za pilates, jogo in barre: studio.optisejv.si, 30 dni brezplačno, brez kartice.",
+   "kljucniki": [
+    "#pilatesstudio",
+    "#nadomescanje",
+    "#instruktor",
+    "#vodenjestudia",
+    "#optisejv",
+    "#shorts"
+   ],
+   "povezava": "https://portal.optisejv.si/studio/clanki/nadomescanje-instruktorja",
+   "vrsta": "clanek"
+  },
+  {
+   "id": "S270224-19",
+   "datum": "2027-02-24",
+   "ura": "19:00",
+   "steber": "lastnica",
+   "naslov": "Generator pravil odpovedi",
+   "glasba": "studio-mirno",
+   "mapa": "1900-generator-pravil-odpovedi",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Pravila odpovedi *brez prepira*",
+     "p": "Generator besedila za tvoj studio.",
+     "f": "recepcija",
+     "nad": "BREZPLAČNO ORODJE"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Rok odpovedi",
+     "b": "Brezplačno do 12 ali 24 ur.",
+     "f": "recepcija"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Posledica",
+     "b": "Pozna odpoved porabi obisk.",
+     "f": "dvorana"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Čakalna lista",
+     "b": "Mesto dobi naslednji v vrsti.",
+     "f": "recepcija"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "portal-generator-pravil-odpovedi",
+     "n": "Orodje na portalu",
+     "b": "Vpiši svoje številke. Brez prijave.",
+     "izrez": null,
+     "oz": []
+    },
+    {
+     "t": "cta",
+     "n": "Izračunaj za svoj studio",
+     "b": "Portal OptiSejv, razdelek Studio: generator pravil odpovedi",
+     "cta": "portal.optisejv.si/studio"
+    }
+   ],
+   "opis": "Pravila odpovedi brez prepira Brez zapisanih pravil se vsaka pozna odpoved spremeni v pogovor. Brezplačno orodje na portalu OptiSejv: https://portal.optisejv.si/studio/orodja/generator-pravil-odpovedi\nStudio za pilates, jogo in barre: studio.optisejv.si, 30 dni brezplačno, brez kartice.",
+   "kljucniki": [
+    "#pilatesstudio",
+    "#pravilaodpovedi",
+    "#rezervacije",
+    "#vodenjestudia",
+    "#optisejv",
+    "#shorts"
+   ],
+   "povezava": "https://portal.optisejv.si/studio/orodja/generator-pravil-odpovedi",
+   "vrsta": "orodje"
+  },
+  {
+   "id": "S270303-19",
+   "datum": "2027-03-03",
+   "ura": "19:00",
+   "steber": "lastnica",
+   "naslov": "Kalkulator točke preloma studia",
+   "glasba": "studio-mirno",
+   "mapa": "1900-kalkulator-tocke-preloma-studia",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Koliko obiskov *pokrije stroške*?",
+     "p": "Točka preloma tvojega studia.",
+     "f": "recepcija",
+     "nad": "BREZPLAČNO ORODJE"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Fiksni stroški",
+     "b": "Najemnina in vse, kar plačaš vsak mesec.",
+     "f": "recepcija"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Stroški vadb",
+     "b": "Inštruktor in oprema za vsako vadbo.",
+     "f": "dvorana"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Rezultat",
+     "b": "Število obiskov, od katerega zaslužiš.",
+     "f": "recepcija"
+    },
+    {
+     "t": "stat",
+     "stat": "331",
+     "n": "pokrije vse stroške",
+     "b": "Fiksni stroški 1.800 €, 100 vadb po 25 €, obisk 13 €.",
+     "nad": "Primer: obiskov na mesec",
+     "f": "recepcija"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "portal-kalkulator-tocke-preloma-studia",
+     "n": "Orodje na portalu",
+     "b": "Vpiši svoje številke. Brez prijave.",
+     "izrez": null,
+     "oz": []
+    },
+    {
+     "t": "cta",
+     "n": "Izračunaj za svoj studio",
+     "b": "Portal OptiSejv, razdelek Studio: kalkulator tocke preloma studia",
+     "cta": "portal.optisejv.si/studio"
+    }
+   ],
+   "opis": "Koliko obiskov pokrije stroške? Veliko studiev ne ve, od katerega obiska naprej zaslužijo. Brezplačno orodje na portalu OptiSejv: https://portal.optisejv.si/studio/orodja/kalkulator-tocke-preloma-studia\nStudio za pilates, jogo in barre: studio.optisejv.si, 30 dni brezplačno, brez kartice.",
+   "kljucniki": [
+    "#pilatesstudio",
+    "#podjetnistvo",
+    "#financestudia",
+    "#vodenjestudia",
+    "#optisejv",
+    "#shorts"
+   ],
+   "povezava": "https://portal.optisejv.si/studio/orodja/kalkulator-tocke-preloma-studia",
+   "vrsta": "orodje"
+  },
+  {
+   "id": "S270310-19",
+   "datum": "2027-03-10",
+   "ura": "19:00",
+   "steber": "lastnica",
+   "naslov": "Obračun ur inštruktorjev",
+   "glasba": "studio-lofi",
+   "mapa": "1900-obracun-ur-instruktorjev",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Zadnji dan meseca: *Excel in koledar*?",
+     "p": "Obračun ur naj nastane iz urnika.",
+     "f": "laptop",
+     "nad": "ČLANEK"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Ure iz urnika",
+     "b": "Ne iz spomina.",
+     "f": "laptop"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Postavka po vrsti",
+     "b": "Na uro ali na vadbo.",
+     "f": "dvorana"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Izvoz za Excel",
+     "b": "Obračun enim klikom.",
+     "f": "laptop"
+    },
+    {
+     "t": "stat",
+     "stat": "642,50 €",
+     "n": "23 vadb v obračunu",
+     "b": "Pilates, reformer, nadomeščanje in pozna odpoved.",
+     "nad": "Primer: en mesec inštruktorice",
+     "f": "laptop"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "studio-zaslon",
+     "n": "Ure in izplačila v meniju",
+     "b": "Obračun nastane iz izvedenih vadb.",
+     "izrez": [
+      0,
+      230,
+      240,
+      540
+     ],
+     "oz": []
+    },
+    {
+     "t": "cta",
+     "n": "Preberi celoten članek",
+     "b": "Portal OptiSejv, razdelek Studio: obracun ur instruktorjev",
+     "cta": "portal.optisejv.si/studio"
+    }
+   ],
+   "opis": "Zadnji dan meseca: Excel in koledar? Obračun ur je pogosto ročno delo s koledarjem in kalkulatorjem. Članek na portalu OptiSejv: https://portal.optisejv.si/studio/clanki/obracun-ur-instruktorjev\nStudio za pilates, jogo in barre: studio.optisejv.si, 30 dni brezplačno, brez kartice.",
+   "kljucniki": [
+    "#pilatesstudio",
+    "#obracunur",
+    "#instruktor",
+    "#vodenjestudia",
+    "#optisejv",
+    "#shorts"
+   ],
+   "povezava": "https://portal.optisejv.si/studio/clanki/obracun-ur-instruktorjev",
+   "vrsta": "clanek"
+  },
+  {
+   "id": "S270317-19",
+   "datum": "2027-03-17",
+   "ura": "19:00",
+   "steber": "resnica",
+   "naslov": "Rezervacije prek WhatsAppa ali aplikacije",
+   "glasba": "studio-lofi",
+   "mapa": "1900-rezervacije-prek-whatsappa-ali-aplikacije",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "WhatsApp *je dovolj*, dokler ...",
+     "p": "Dokler ne začne boleti.",
+     "f": "tipkanje",
+     "nad": "ČLANEK"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Dovolj do 10 terminov",
+     "b": "Stalne stranke, malo odpovedi.",
+     "f": "tipkanje"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Boli pri odpovedih",
+     "b": "In pri štetju obiskov.",
+     "f": "dvorana"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Prehod v eni uri",
+     "b": "Stranke uvoziš iz tabele.",
+     "f": "tipkanje"
+    },
+    {
+     "t": "stat",
+     "stat": "2 uri",
+     "n": "na teden za odpovedi in štetje",
+     "b": "Če porabiš več, aplikacija vrne čas.",
+     "nad": "Meja iz članka",
+     "f": "tipkanje"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "studio-rezervacije",
+     "n": "Rezervacije stranke na telefonu",
+     "b": "Brez sporočil in tabele.",
+     "izrez": [
+      0,
+      0,
+      436,
+      930
+     ],
+     "oz": []
+    },
+    {
+     "t": "cta",
+     "n": "Preberi celoten članek",
+     "b": "Portal OptiSejv, razdelek Studio: rezervacije whatsapp ali aplikacija",
+     "cta": "portal.optisejv.si/studio"
+    }
+   ],
+   "opis": "WhatsApp je dovolj, dokler ... Veliko studiev začne z WhatsApp skupino in tabelo. To ni napaka, a ima mejo. Članek na portalu OptiSejv: https://portal.optisejv.si/studio/clanki/rezervacije-whatsapp-ali-aplikacija\nStudio za pilates, jogo in barre: studio.optisejv.si, 30 dni brezplačno, brez kartice.",
+   "kljucniki": [
+    "#pilatesstudio",
+    "#whatsapp",
+    "#rezervacije",
+    "#digitalizacija",
+    "#optisejv",
+    "#shorts"
+   ],
+   "povezava": "https://portal.optisejv.si/studio/clanki/rezervacije-whatsapp-ali-aplikacija",
+   "vrsta": "clanek"
+  },
+  {
+   "id": "S270324-19",
+   "datum": "2027-03-24",
+   "ura": "19:00",
+   "steber": "nasvet",
+   "naslov": "Kalkulator cene individualne ure",
+   "glasba": "studio-energija",
+   "mapa": "1900-kalkulator-cene-individualne-ure",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Koliko računaš za *individualno uro*?",
+     "p": "Ne pozabi na čas priprave.",
+     "f": "reformer",
+     "nad": "BREZPLAČNO ORODJE"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Čas priprave šteje",
+     "b": "Trajanje in priprava, pomnoženo z urno ceno.",
+     "f": "reformer"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Marža",
+     "b": "Cena = strošek ÷ (1 − marža).",
+     "f": "dvorana"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Par",
+     "b": "Vidiš, koliko plača vsaka oseba.",
+     "f": "reformer"
+    },
+    {
+     "t": "stat",
+     "stat": "81,25 €",
+     "n": "ko je strošek 48,75 €",
+     "b": "Ura 55 min + 10 min priprave, najem 15 €, inštruktor 30 €.",
+     "nad": "Primer: individualna ura",
+     "f": "reformer"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "portal-kalkulator-cene-individualne-ure",
+     "n": "Orodje na portalu",
+     "b": "Vpiši svoje številke. Brez prijave.",
+     "izrez": null,
+     "oz": []
+    },
+    {
+     "t": "cta",
+     "n": "Izračunaj za svoj studio",
+     "b": "Portal OptiSejv, razdelek Studio: kalkulator cene individualne ure",
+     "cta": "portal.optisejv.si/studio"
+    }
+   ],
+   "opis": "Koliko računaš za individualno uro? Individualna ura traja dlje, kot piše v urniku, saj vključuje pripravo in pospravljanje. Brezplačno orodje na portalu OptiSejv: https://portal.optisejv.si/studio/orodja/kalkulator-cene-individualne-ure\nStudio za pilates, jogo in barre: studio.optisejv.si, 30 dni brezplačno, brez kartice.",
+   "kljucniki": [
+    "#pilatesstudio",
+    "#individualnavadba",
+    "#cenastoritve",
+    "#vodenjestudia",
+    "#optisejv",
+    "#shorts"
+   ],
+   "povezava": "https://portal.optisejv.si/studio/orodja/kalkulator-cene-individualne-ure",
+   "vrsta": "orodje"
+  },
+  {
+   "id": "S270331-19",
+   "datum": "2027-03-31",
+   "ura": "19:00",
+   "steber": "lastnica",
+   "naslov": "Zadrževanje strank studia",
+   "glasba": "studio-jutro",
+   "mapa": "1900-zadrzevanje-strank-studia",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Stranka ne odide *čez noč*",
+     "p": "Znaki, da jo izgubljaš.",
+     "f": "joga",
+     "nad": "ČLANEK"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Znaki odhoda",
+     "b": "Daljši presledki in pogoste odpovedi.",
+     "f": "joga"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Opomnik pred iztekom",
+     "b": "S povezavo za nakup.",
+     "f": "dvorana"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Zamrznitev paketa",
+     "b": "Ob bolezni ali dopustu.",
+     "f": "joga"
+    },
+    {
+     "t": "stat",
+     "stat": "2 tedna",
+     "n": "je čas za sporočilo",
+     "b": "Osebni stik je najmočnejši razlog, da stranka ostane.",
+     "nad": "Brez rezervacije",
+     "f": "joga"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "studio-pregled",
+     "n": "Paket se izteka",
+     "b": "Vidiš, komu paket poteče, še preden odide.",
+     "izrez": [
+      798,
+      700,
+      357,
+      100
+     ],
+     "oz": []
+    },
+    {
+     "t": "cta",
+     "n": "Preberi celoten članek",
+     "b": "Portal OptiSejv, razdelek Studio: zadrzevanje strank studia",
+     "cta": "portal.optisejv.si/studio"
+    }
+   ],
+   "opis": "Stranka ne odide čez noč Nova stranka stane več kot obstoječa, a odhod prepoznamo prepozno. Članek na portalu OptiSejv: https://portal.optisejv.si/studio/clanki/zadrzevanje-strank-studia\nStudio za pilates, jogo in barre: studio.optisejv.si, 30 dni brezplačno, brez kartice.",
+   "kljucniki": [
+    "#pilatesstudio",
+    "#zadrzevanjestrank",
+    "#paketi",
+    "#vodenjestudia",
+    "#optisejv",
+    "#shorts"
+   ],
+   "povezava": "https://portal.optisejv.si/studio/clanki/zadrzevanje-strank-studia",
+   "vrsta": "clanek"
+  },
+  {
+   "id": "S270407-19",
+   "datum": "2027-04-07",
+   "ura": "19:00",
+   "steber": "lastnica",
+   "naslov": "Modeli plačila inštruktorjev",
+   "glasba": "studio-mirno",
+   "mapa": "1900-modeli-placila-instruktorjev",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Kako plačati *inštruktorja*?",
+     "p": "Štirje modeli in kdaj kateri.",
+     "f": "joga",
+     "nad": "ČLANEK"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Na uro ali vadbo",
+     "b": "Predvidljivo za oba.",
+     "f": "joga"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Delež prihodka",
+     "b": "Za dobro obiskane termine.",
+     "f": "dvorana"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Kombinacija",
+     "b": "Najnižji znesek in delež nad mejo.",
+     "f": "joga"
+    },
+    {
+     "t": "stat",
+     "stat": "582 €",
+     "n": "namesto 1.019 € pri 7",
+     "b": "Zato se delež splača pri stalnih, polnih terminih.",
+     "nad": "Primer: delež pri 4 udeležencih",
+     "f": "joga"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "studio-zaslon",
+     "n": "Ure in izplačila v Studiu",
+     "b": "Po uri ali po vadbi, izvoz v Excel.",
+     "izrez": [
+      0,
+      230,
+      240,
+      540
+     ],
+     "oz": []
+    },
+    {
+     "t": "cta",
+     "n": "Preberi celoten članek",
+     "b": "Portal OptiSejv, razdelek Studio: modeli placila instruktorjev",
+     "cta": "portal.optisejv.si/studio"
+    }
+   ],
+   "opis": "Kako plačati inštruktorja? Plačilo inštruktorjev je največji strošek studia za najemnino. Članek na portalu OptiSejv: https://portal.optisejv.si/studio/clanki/modeli-placila-instruktorjev\nStudio za pilates, jogo in barre: studio.optisejv.si, 30 dni brezplačno, brez kartice.",
+   "kljucniki": [
+    "#pilatesstudio",
+    "#instruktor",
+    "#placilo",
+    "#vodenjestudia",
+    "#optisejv",
+    "#shorts"
+   ],
+   "povezava": "https://portal.optisejv.si/studio/clanki/modeli-placila-instruktorjev",
+   "vrsta": "clanek"
+  },
+  {
+   "id": "S270414-19",
+   "datum": "2027-04-14",
+   "ura": "19:00",
+   "steber": "stranka",
+   "naslov": "Kalkulator veljavnosti paketa",
+   "glasba": "studio-jutro",
+   "mapa": "1900-kalkulator-veljavnosti-paketa",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Ti bo paket *pravočasno zadostoval*?",
+     "p": "Izračunaj, kdaj poteče in koliko vadb na teden.",
+     "f": "miza",
+     "nad": "BREZPLAČNO ORODJE"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Zadnji dan",
+     "b": "Prvi dan + tedni × 7 − 1.",
+     "f": "miza"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Obiski na teden",
+     "b": "Preostali obiski ÷ preostali tedni.",
+     "f": "dvorana"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Primer",
+     "b": "10 obiskov, 8 tednov, od 1. 11. do 26. 12.",
+     "f": "miza"
+    },
+    {
+     "t": "stat",
+     "stat": "26. 12.",
+     "n": "je zadnji dan paketa",
+     "b": "Osem tednov od 1. 11.",
+     "nad": "Primer: 10 obiskov",
+     "f": "miza"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "portal-kalkulator-veljavnosti-paketa",
+     "n": "Orodje na portalu",
+     "b": "Vpiši svoje številke. Brez prijave.",
+     "izrez": null,
+     "oz": []
+    },
+    {
+     "t": "cta",
+     "n": "Izračunaj za svoj studio",
+     "b": "Portal OptiSejv, razdelek Studio: kalkulator veljavnosti paketa",
+     "cta": "portal.optisejv.si/studio"
+    }
+   ],
+   "opis": "Ti bo paket pravočasno zadostoval? Stranke pogosto ne vedo, koliko vadb na teden morajo imeti, da porabijo vse obiske. Brezplačno orodje na portalu OptiSejv: https://portal.optisejv.si/studio/orodja/kalkulator-veljavnosti-paketa\nStudio za pilates, jogo in barre: studio.optisejv.si, 30 dni brezplačno, brez kartice.",
+   "kljucniki": [
+    "#pilatesstudio",
+    "#paketvadb",
+    "#redenvadba",
+    "#studiotips",
+    "#optisejv",
+    "#shorts"
+   ],
+   "povezava": "https://portal.optisejv.si/studio/orodja/kalkulator-veljavnosti-paketa",
+   "vrsta": "orodje"
+  },
+  {
+   "id": "S270421-19",
+   "datum": "2027-04-21",
+   "ura": "19:00",
+   "steber": "instruktor",
+   "naslov": "Prva vadba nove stranke",
+   "glasba": "studio-jutro",
+   "mapa": "1900-prva-vadba-nove-stranke",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Prva vadba *odloči*",
+     "p": "Ali bo stranka kupila paket.",
+     "f": "recepcija",
+     "nad": "ČLANEK"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Dan prej",
+     "b": "Kratka navodila in vprašalnik.",
+     "f": "recepcija"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Ob prihodu",
+     "b": "Pozdrav po imenu.",
+     "f": "dvorana"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Naslednji dan",
+     "b": "Sporočilo s ponudbo paketa.",
+     "f": "recepcija"
+    },
+    {
+     "t": "stat",
+     "stat": "2 tedna",
+     "n": "je čas, da stranki pišeš",
+     "b": "Pogosto izveš, kaj bi jo pripeljalo nazaj.",
+     "nad": "Brez vrnitve",
+     "f": "recepcija"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "studio-prisotnost",
+     "n": "Prisotnost na telefonu",
+     "b": "Inštruktor vidi, kdo je prišel.",
+     "izrez": [
+      0,
+      150,
+      436,
+      560
+     ],
+     "oz": []
+    },
+    {
+     "t": "cta",
+     "n": "Preberi celoten članek",
+     "b": "Portal OptiSejv, razdelek Studio: prva vadba nove stranke",
+     "cta": "portal.optisejv.si/studio"
+    }
+   ],
+   "opis": "Prva vadba odloči Nova stranka je negotova: ne pozna prostora, ljudi in vaj. Članek na portalu OptiSejv: https://portal.optisejv.si/studio/clanki/prva-vadba-nove-stranke\nStudio za pilates, jogo in barre: studio.optisejv.si, 30 dni brezplačno, brez kartice.",
+   "kljucniki": [
+    "#pilatesstudio",
+    "#prvavadba",
+    "#novestranke",
+    "#vodenjestudia",
+    "#optisejv",
+    "#shorts"
+   ],
+   "povezava": "https://portal.optisejv.si/studio/clanki/prva-vadba-nove-stranke",
+   "vrsta": "clanek"
+  },
+  {
+   "id": "S270428-19",
+   "datum": "2027-04-28",
+   "ura": "19:00",
+   "steber": "lastnica",
+   "naslov": "Pridobivanje novih strank studia",
+   "glasba": "studio-jutro",
+   "mapa": "1900-pridobivanje-novih-strank-studia",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Kako najti *nove stranke*?",
+     "p": "Osem načinov, ki stanejo malo.",
+     "f": "mesto",
+     "nad": "ČLANEK"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Google profil",
+     "b": "Z oceno po prvi vadbi.",
+     "f": "mesto"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Spletna rezervacija",
+     "b": "En klik od ogleda do vadbe.",
+     "f": "dvorana"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Priporočila",
+     "b": "Prijatelj dobi obisk brezplačno.",
+     "f": "mesto"
+    },
+    {
+     "t": "stat",
+     "stat": "10 do 20",
+     "n": "opazno izboljša vidnost",
+     "b": "Pomembno je, da prihajajo redno.",
+     "nad": "Novih ocen na Googlu",
+     "f": "mesto"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "studio-urnik",
+     "n": "Urnik z rezervacijo",
+     "b": "Vgradiš ga na svojo spletno stran.",
+     "izrez": [
+      273,
+      205,
+      507,
+      595
+     ],
+     "oz": []
+    },
+    {
+     "t": "cta",
+     "n": "Preberi celoten članek",
+     "b": "Portal OptiSejv, razdelek Studio: pridobivanje novih strank studia",
+     "cta": "portal.optisejv.si/studio"
+    }
+   ],
+   "opis": "Kako najti nove stranke? Večina strank pride iz bližine studia in prek priporočil, ne prek oglasov. Članek na portalu OptiSejv: https://portal.optisejv.si/studio/clanki/pridobivanje-novih-strank-studia\nStudio za pilates, jogo in barre: studio.optisejv.si, 30 dni brezplačno, brez kartice.",
+   "kljucniki": [
+    "#pilatesstudio",
+    "#novestranke",
+    "#marketing",
+    "#vodenjestudia",
+    "#optisejv",
+    "#shorts"
+   ],
+   "povezava": "https://portal.optisejv.si/studio/clanki/pridobivanje-novih-strank-studia",
+   "vrsta": "clanek"
+  },
+  {
+   "id": "S270505-19",
+   "datum": "2027-05-05",
+   "ura": "19:00",
+   "steber": "nasvet",
+   "naslov": "Generator opisa vadbe",
+   "glasba": "studio-jutro",
+   "mapa": "1900-generator-opisa-vadbe",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Opis vadbe *v 10 sekundah*",
+     "p": "Generator besedil za tvoj urnik.",
+     "f": "jutro",
+     "nad": "BREZPLAČNO ORODJE"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Izberi vadbo",
+     "b": "Vrsta, trajanje in nivo.",
+     "f": "jutro"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Dodaj namen",
+     "b": "Hrbet, začetniki, nosečnice.",
+     "f": "dvorana"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Kopiraj",
+     "b": "Besedilo prilepiš v urnik ali objavo.",
+     "f": "jutro"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "portal-generator-opisa-vadbe",
+     "n": "Orodje na portalu",
+     "b": "Vpiši svoje številke. Brez prijave.",
+     "izrez": null,
+     "oz": []
+    },
+    {
+     "t": "cta",
+     "n": "Izračunaj za svoj studio",
+     "b": "Portal OptiSejv, razdelek Studio: generator opisa vadbe",
+     "cta": "portal.optisejv.si/studio"
+    }
+   ],
+   "opis": "Opis vadbe v 10 sekundah Opisi vadb so pogosto predolgi, nejasni ali jih sploh ni. Brezplačno orodje na portalu OptiSejv: https://portal.optisejv.si/studio/orodja/generator-opisa-vadbe\nStudio za pilates, jogo in barre: studio.optisejv.si, 30 dni brezplačno, brez kartice.",
+   "kljucniki": [
+    "#pilatesstudio",
+    "#opisvadbe",
+    "#marketing",
+    "#studiotips",
+    "#optisejv",
+    "#shorts"
+   ],
+   "povezava": "https://portal.optisejv.si/studio/orodja/generator-opisa-vadbe",
+   "vrsta": "orodje"
+  },
+  {
+   "id": "S270512-19",
+   "datum": "2027-05-12",
+   "ura": "19:00",
+   "steber": "lastnica",
+   "naslov": "Evidenca delovnega časa v studiu",
+   "glasba": "studio-vecer",
+   "mapa": "1900-evidenca-delovnega-casa-v-studiu",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Evidenca delovnega časa *v studiu*",
+     "p": "Za koga jo vodiš in kaj mora vsebovati.",
+     "f": "laptop",
+     "nad": "ČLANEK"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Kdo",
+     "b": "Zaposleni in tisti, ki delajo po tvojem procesu.",
+     "f": "laptop"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Kaj",
+     "b": "Začetek, konec in ure za vsak dan.",
+     "f": "dvorana"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Mesečno obvestilo",
+     "b": "Do konca plačilnega dne.",
+     "f": "laptop"
+    },
+    {
+     "t": "stat",
+     "stat": "23. 4. 2025",
+     "n": "omili nekatere obveznosti",
+     "b": "Odmora ni treba več vpisovati.",
+     "nad": "ZEPDSV-B",
+     "f": "laptop"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "studio-zaslon",
+     "n": "Ure in izplačila",
+     "b": "Ure nastanejo iz urnika, ne iz spomina.",
+     "izrez": [
+      0,
+      230,
+      240,
+      540
+     ],
+     "oz": []
+    },
+    {
+     "t": "cta",
+     "n": "Preberi celoten članek",
+     "b": "Portal OptiSejv, razdelek Studio: evidenca delovnega casa v studiu",
+     "cta": "portal.optisejv.si/studio"
+    }
+   ],
+   "opis": "Evidenca delovnega časa v studiu Od leta 2024 inšpektorji za delo evidence preverjajo veliko pogosteje. Članek na portalu OptiSejv: https://portal.optisejv.si/studio/clanki/evidenca-delovnega-casa-v-studiu\nStudio za pilates, jogo in barre: studio.optisejv.si, 30 dni brezplačno, brez kartice.",
+   "kljucniki": [
+    "#pilatesstudio",
+    "#evidencadelovnegacasa",
+    "#zaposleni",
+    "#vodenjestudia",
+    "#optisejv",
+    "#shorts"
+   ],
+   "povezava": "https://portal.optisejv.si/studio/clanki/evidenca-delovnega-casa-v-studiu",
+   "vrsta": "clanek"
+  },
+  {
+   "id": "S270519-19",
+   "datum": "2027-05-19",
+   "ura": "19:00",
+   "steber": "instruktor",
+   "naslov": "Vprašalnik o zdravju vadečih",
+   "glasba": "studio-mirno",
+   "mapa": "1900-vprasalnik-o-zdravju-vadecih",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Kaj sme studio *vprašati o zdravju*?",
+     "p": "Podatki o zdravju so posebna vrsta osebnih podatkov.",
+     "f": "pilates",
+     "nad": "ČLANEK"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Samo potrebno",
+     "b": "Poškodbe, nosečnost, omejitve.",
+     "f": "pilates"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Izrecna privolitev",
+     "b": "Prostovoljna in ločena.",
+     "f": "dvorana"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Dostop",
+     "b": "Samo inštruktorji stranke.",
+     "f": "pilates"
+    },
+    {
+     "t": "stat",
+     "stat": "12 mesecev",
+     "n": "po zadnjem obisku",
+     "b": "Rok določiš sam in ga zapišeš v politiko zasebnosti.",
+     "nad": "Primer roka hrambe",
+     "f": "pilates"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "studio-prisotnost",
+     "n": "Podatki le za inštruktorje stranke",
+     "b": "Zdravstvena izjava je ločena od ostalih podatkov.",
+     "izrez": [
+      0,
+      150,
+      436,
+      560
+     ],
+     "oz": []
+    },
+    {
+     "t": "cta",
+     "n": "Preberi celoten članek",
+     "b": "Portal OptiSejv, razdelek Studio: vprasalnik o zdravju vadecih",
+     "cta": "portal.optisejv.si/studio"
+    }
+   ],
+   "opis": "Kaj sme studio vprašati o zdravju? Inštruktor mora vedeti za poškodbe, a podatki o zdravju zahtevajo privolitev po GDPR. Članek na portalu OptiSejv: https://portal.optisejv.si/studio/clanki/vprasalnik-o-zdravju-vadecih\nStudio za pilates, jogo in barre: studio.optisejv.si, 30 dni brezplačno, brez kartice.",
+   "kljucniki": [
+    "#pilatesstudio",
+    "#gdpr",
+    "#zdravje",
+    "#vodenjestudia",
+    "#optisejv",
+    "#shorts"
+   ],
+   "povezava": "https://portal.optisejv.si/studio/clanki/vprasalnik-o-zdravju-vadecih",
+   "vrsta": "clanek"
+  },
+  {
+   "id": "S270526-19",
+   "datum": "2027-05-26",
+   "ura": "19:00",
+   "steber": "vprasanje",
+   "naslov": "Mindbody alternativa za manjše studie",
+   "glasba": "studio-vecer",
+   "mapa": "1900-mindbody-alternativa-za-manjse-studie",
+   "prizori": [
+    {
+     "t": "hook",
+     "n": "Mindbody ali *manjši sistem*?",
+     "p": "Kje je boljši in kdaj ostati.",
+     "f": "mesto",
+     "nad": "ČLANEK"
+    },
+    {
+     "t": "tocka",
+     "st": "1",
+     "n": "Mindbody je močnejši",
+     "b": "Pri kartičnih plačilih in integracijah.",
+     "f": "mesto"
+    },
+    {
+     "t": "tocka",
+     "st": "2",
+     "n": "Studio je ožji",
+     "b": "V slovenščini, podatki v EU.",
+     "f": "dvorana"
+    },
+    {
+     "t": "tocka",
+     "st": "3",
+     "n": "Odloči po uporabi",
+     "b": "Kaj res uporabljaš vsak teden.",
+     "f": "mesto"
+    },
+    {
+     "t": "zaslon",
+     "zaslon": "studio-zaslon",
+     "n": "Pregled lastnice",
+     "b": "Vse, kar zahteva pozornost, na enem mestu.",
+     "izrez": [
+      0,
+      0,
+      1440,
+      900
+     ],
+     "oz": []
+    },
+    {
+     "t": "cta",
+     "n": "Preberi celoten članek",
+     "b": "Portal OptiSejv, razdelek Studio: mindbody alternativa",
+     "cta": "portal.optisejv.si/studio"
+    }
+   ],
+   "opis": "Mindbody ali manjši sistem? Veliki sistemi so močni, a manjši studio uporablja le delček funkcij. Članek na portalu OptiSejv: https://portal.optisejv.si/studio/clanki/mindbody-alternativa\nStudio za pilates, jogo in barre: studio.optisejv.si, 30 dni brezplačno, brez kartice.",
+   "kljucniki": [
+    "#pilatesstudio",
+    "#mindbody",
+    "#primerjava",
+    "#vodenjestudia",
+    "#optisejv",
+    "#shorts"
+   ],
+   "povezava": "https://portal.optisejv.si/studio/clanki/mindbody-alternativa",
+   "vrsta": "clanek"
+  }
+ ]
+}

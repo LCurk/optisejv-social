@@ -11,6 +11,11 @@ Vsebina je samo marketinško gradivo: nič zasebnega, nobenih podatkov strank.
 | `instagram/<mesec>/` | `objave.json` (vir resnice), `PLAN.md` in `po-dnevih/<datum>-<dan>/` z `NAVODILA.md`, slikami, reeli in opisi |
 | `tiktok/<mesec>/` | iste objave za TikTok (1080 × 1920) |
 | `linkedin/<mesec>/` | do 3 objave na teden, carouseli kot PDF, povezava za prvi komentar |
+| `tiktok-studio/<mesec>/` | serija **Studio** (aplikacija za pilates, jogo in barre studie): 20 TikTok videov na mesec od 20. 12. 2026 do 30. 4. 2027, `PLAN.md`, `po-dnevih/<datum>-<dan>/NAVODILA.md` in ena mapa na video (`video.mp4`, `naslovnica.jpg`, `opis.txt`). Vir: `studio/vsebina/<mesec>.mjs` |
+| `tiktok-studio/youtube-shorts/` | kratki navpični videi (približno 33 s) za vsak vodnik, članek in orodje razdelka Studio na portalu, za YouTube Shorts in TikTok |
+| `youtube-studio/` | dolgi YouTube videi (16 : 9, 2 do 3 min) za vsak vodnik, članek in orodje razdelka Studio: `<št>-<tema>/{youtube.mp4,naslovnica.jpg,opis.txt}`, `PLAN.md`, `razpored.csv` |
+| `studio/` | vsebina serije Studio: `vsebina/*.mjs` (vir besedil), `fotografije/` (fotografije iz resničnega življenja z avtorjem in licenco v `fotografije.json`), `<mesec>/objave.json` |
+| `razpored/studio/` | uvoz v Metricool za serijo Studio (`metricool-<mesec>.csv`, `metricool-youtube-shorts.csv`, `metricool-youtube-dolgi.csv`) in pregled `vse-objave.csv` |
 | `youtube/<mesec>/` | navodila za YouTube Shorts (video je v mapi TikTok) |
 | `videi/` | predstavitveni videi aplikacij z glasbo (9 : 16 in 4 : 5) |
 | `podcast/` | scenariji, posnetki (`posnetki/`) in videi epizod in odsekov (`izhod/`) |
@@ -86,10 +91,37 @@ node scripts/kanali.mjs
 
 `kanali.mjs` napiše LinkedIn, YouTube Shorts, `razpored.csv`, `razpored/vse-objave.csv` in datoteke za Metricool in Buffer. Predstavitveni videi: `node scripts/predstavitve.mjs`, glasba: `python3 scripts/glasba.py`, podcast: `python3 scripts/podcast_glas.py 1` in `node scripts/podcast.mjs 1`. Podrobnosti so v `podcast/README.md`.
 
+### Serija Studio
+
+Videi za aplikacijo Studio (studio.optisejv.si) in vodnike ter orodja na portalu. Zasloni so posnetki prave aplikacije (`zasloni/studio-*.webp`) in prava orodja na portalu (`zasloni/portal-*.webp`), fotografije so CC0, javna last ali CC BY (`studio/fotografije/`), glasba je lastna (`glasba/studio-*.m4a`, `python3 scripts/glasba-studio.py`).
+
+```bash
+node scripts/studio.mjs vsebina
+```
+
+```bash
+node scripts/studio.mjs 2027-01
+```
+
+```bash
+node scripts/studio-yt.mjs vsebina && node scripts/studio.mjs youtube-shorts
+```
+
+```bash
+node scripts/studio-yt.mjs dolgi
+```
+
+```bash
+node scripts/studio-razpored.mjs
+```
+
+Prvi ukaz iz `studio/vsebina/*.mjs` napiše `objave.json`, drugi izriše vse videe meseca (z drugim argumentom samo video z istim začetkom id-ja), tretji kratke videe za vodnik in orodja, četrti dolge YouTube videe, peti razpored za Metricool.
+
 Opis postopka in pravila vsebine so v bazi znanja portala (repozitorij `saas-portal`, stran `docs/knowledge/common/instagram.md`).
 
 ## Avtorstvo
 
 - Fotografije narave: Wikimedia Commons (CC0, CC BY); avtor in licenca sta v `instagram/fotografije/fotografije.json` in na koncu opisa objave.
 - Glas podcasta: Artur (Piper TTS, model ppisljar, podatki Artur CC BY 4.0).
-- Glasba: sintetizirana s `scripts/glasba.py`.
+- Glasba: sintetizirana s `scripts/glasba.py` in `scripts/glasba-studio.py`.
+- Fotografije serije Studio: Wikimedia Commons (CC0, javna last, CC BY); avtor in licenca sta v `studio/fotografije/fotografije.json` in na koncu opisa videa. Na fotografijah so lahko prepoznavni ljudje: pred objavo preveri pogoje posamezne datoteke ali uporabi lastne posnetke.
